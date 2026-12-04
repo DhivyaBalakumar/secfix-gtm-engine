@@ -1,0 +1,15 @@
+.venv/
+.env
+__pycache__/
+.pytest_cache/
+*.pyc
+
+# Generated state: the SQLite master list and API cache are rebuildable, and the cache is
+# large and binary. Delete it and the next run simply pays for the lookups again.
+data/state/
+
+# The run's own outputs are normally generated, not tracked -- but the brief asks for the
+# Task 1 account and contact lists as part of the submission, so outputs/task1 is committed
+# as the deliverable. Everything else under outputs/ stays out.
+outputs/*
+!outputs/task1/

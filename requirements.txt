@@ -1,0 +1,6 @@
+# The pipeline itself uses only the Python standard library: urllib for HTTP, sqlite3 for
+# state, csv/json for files. That is deliberate -- fewer moving parts for a colleague to
+# install, and nothing to break when a package changes.
+pytest>=8
+
+# Task 2 will add: anthropic, streamlit, jinja2, pillow, playwright
