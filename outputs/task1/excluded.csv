@@ -1,0 +1,1085 @@
+company_id,name,domain,country,employees_low,employees_high,industry_raw,excluded_reason,excluded_at,crm_notes,source_rows
+sanugrid.de,Sanugrid AG,sanugrid.de,DE,4,4,Cyber Security,"too small (4, ICP is 10-500)",csv,,0
+kraftnet.de,KraftNet Maschinenbau SE,kraftnet.de,DE,1,10,Einzelhandel,industry not a fit (Einzelhandel),csv,,2
+kesselmind.de,KesselMind UG (haftungsbeschränkt),kesselmind.de,DE,12,12,E-Commerce,industry not a fit (E-Commerce),csv,not interested 2024 | wrong contact,4 1456
+logigridsoftware.tech,LogiGrid Software Inc.,logigridsoftware.tech,GB,74,74,Online Shop,outside DACH (country GB),csv,not interested 2024 | wrong contact,5 788
+elbline.de,ElbLine Health GmbH & Co. KG,elbline.de,DE,8,8,Information Technology & Services,"too small (8, ICP is 10-500)",csv,wrong contact,7 1166
+helldata.nl,Helldata Health SAS,helldata.nl,NL,51,200,IT/Software,outside DACH (country NL),csv,,9
+sternhub.de,STERNHUB SE,sternhub.de,DE,656,656,Unternehmensberatung,industry not a fit (Unternehmensberatung),csv,,11
+sternwave.de,SternWave Handel UG (haftungsbeschränkt),sternwave.de,DE,4,4,IT-Dienstleistungen,"too small (4, ICP is 10-500)",csv,not interested 2024,12
+rheinwerk.ch,Rheinwerk AG,rheinwerk.ch,CH,31,31,Softwareentwicklung,existing customer (Rheinwerk AG),csv,,14
+movilabsmedia.de,Movilabs Media UG (haftungsbeschränkt),movilabsmedia.de,DE,52,52,Marketing & Advertising,industry not a fit (Marketing & Advertising),csv,,19 1396
+feincore.de,Feincore SE,feincore.de,DE,5,5,Medizintechnik,"too small (5, ICP is 10-500)",csv,,21
+wolfbit.fr,Wolfbit Inc.,wolfbit.fr,FR,7,7,software,outside DACH (country FR),csv,not interested 2024,23
+lumoline.com,LumoLine SAS,lumoline.com,US,180,180,Digitalagentur,outside DACH (country US),csv,,25
+holzcloud.ch,Holzcloud AG,holzcloud.ch,CH,,,Einzelhandel,industry not a fit (Einzelhandel),csv,not interested 2024,26
+wolfsense.com,WolfSense Engineering AG,wolfsense.com,DE,8,8,Construction,industry not a fit (Construction),csv,,27
+logimindengineering.io,Logimind Engineering SE,logimindengineering.io,DE,67,67,Digitalagentur,industry not a fit (Digitalagentur),csv,,40
+cloudsystems.ch,CloudSystems Maschinenbau GmbH,cloudsystems.ch,CH,6,6,Marketing & Advertising,industry not a fit (Marketing & Advertising),csv,,43
+feinmind.de,Feinmind SE,feinmind.de,DE,22,22,Logistik,industry not a fit (Logistik),csv,call back Q1 | not interested 2024,45 1467
+brandtforge.com,Brandtforge Inc.,brandtforge.com,US,10,10,,outside DACH (country US),csv,,46
+isarworks.io,IsarWorks GmbH,isarworks.io,DE,28,28,Digitalagentur,existing customer by name (Isarworks AG),csv,not interested 2024,47
+elbgrid.ch,Elbgrid AG,elbgrid.ch,CH,9,9,IT-Dienstleistungen,"too small (9, ICP is 10-500)",csv,call back Q1,48 2055
+stahlwave.cloud,StahlWave UG (haftungsbeschränkt),stahlwave.cloud,DE,,,Marketing,industry not a fit (Marketing),csv,hot lead (old),52
+netware.de,Netware Logistik UG (haftungsbeschränkt),netware.de,DE,18,18,Hospital & Health Care,industry not a fit (Hospital & Health Care),csv,,55
+datamind.com,Datamind Ltd,datamind.com,US,12,12,Medical Devices,outside DACH (country US),csv,,57
+quantlogic.ch,Quantlogic SA,quantlogic.ch,CH,60,60,Bauwesen,industry not a fit (Bauwesen),csv,already has ISO?,62
+codeflow.nl,CodeFlow Sp. z o.o.,codeflow.nl,NL,7,7,Logistics,outside DACH (country NL),csv,,63
+suedlogic.de,Südlogic Handel GmbH & Co. KG,suedlogic.de,DE,7,7,Fahrzeugbau,"too small (7, ICP is 10-500)",csv,,64
+bergforge.fr,BERGFORGE SP. Z O.O.,bergforge.fr,FR,60,60,Fahrzeugbau,outside DACH (country FR),csv,already has ISO?,66 193
+promindconsulting.com,ProMind Consulting Sp. z o.o.,promindconsulting.com,US,70,70,Fintech / Software,outside DACH (country US),csv,,68
+spreeforge.de,Spreeforge GmbH,spreeforge.de,DE,4,4,Online Shop,industry not a fit (Online Shop),csv,already has ISO?,74
+bausysbau.cloud,BauSys Bau SAS,bausysbau.cloud,US,49,49,IT-Dienstleistungen,outside DACH (country US),csv,hot lead (old),76 301
+bauworks.de,Bauworks UG (haftungsbeschränkt),bauworks.de,DE,15,15,Marketing & Advertising,industry not a fit (Marketing & Advertising),csv,hot lead (old),77 1182
+bergnova.de,BergNova GmbH,bergnova.de,DE,3,3,software,"too small (3, ICP is 10-500)",csv,,78
+hellcore.nl,HellCore Inc.,hellcore.nl,NL,46,46,Marketing,outside DACH (country NL),csv,,79
+autosys.de,Autosys Health GmbH,autosys.de,DE,3,3,Cyber Security,"too small (3, ICP is 10-500)",csv,,80
+holzpoint.de,Holzpoint GmbH,holzpoint.de,DE,7,7,software,"too small (7, ICP is 10-500)",csv,hot lead (old),82 849
+suedflow.de,Südflow Gmbh,suedflow.de,DE,103,103,Transport,industry not a fit (Transport),csv,,91 1853
+name:suedforge|FR,Südforge B.V.,suedforge.io,FR,13,13,Softwareentwicklung,outside DACH (country FR),csv,,41 94
+lumologic.de,LumoLogic SE,lumologic.de,DE,11,11,Computer Software,existing customer (LumoLogic SE),csv,not interested 2024,96
+feinworks.de,Feinworks Handel GmbH,feinworks.de,DE,,,Hospital & Health Care,industry not a fit (Hospital & Health Care),csv,call back Q1 | wrong contact,103 387
+mainwave.pl,Mainwave SAS,mainwave.pl,PL,1,10,Retail,outside DACH (country PL),csv,,109
+wolfcloudtechnologies.de,Wolfcloud Technologies UG (haftungsbeschränkt),wolfcloudtechnologies.de,DE,92,92,Hospital & Health Care,industry not a fit (Hospital & Health Care),csv,wrong contact,112
+talbase.ch,TalBase Bau SA,talbase.ch,CH,9,9,,"too small (9, ICP is 10-500)",csv,call back Q1,113
+bautec.de,BauTec Medizintechnik GmbH,bautec.de,DE,2,2,Softwareentwicklung,"too small (2, ICP is 10-500)",csv,not interested 2024,114
+suedpath.com,Südpath AG,suedpath.com,CH,9,9,Information Technology & Services,"too small (9, ICP is 10-500)",csv,call back Q1,116
+sanusys.com,SanuSys GmbH,sanusys.com,DE,89,89,Retail,industry not a fit (Retail),csv,,120
+nexotec.com,Nexotec GMBH & Co. KG,nexotec.com,DE,24,24,E-Commerce,industry not a fit (E-Commerce),csv,,124 2600
+innoflow.nl,INNOFLOW B.V.,innoflow.nl,NL,4,4,Software,outside DACH (country NL),csv,hot lead (old),126
+hellsystemsanalytics.tech,Hellsystems Analytics GmbH,hellsystemsanalytics.tech,DE,100,100,IT-Dienstleistungen,existing customer (Hellsystems),csv,,127
+birklogic.ch,BirkLogic AG,birklogic.ch,CH,16,16,Bauwesen,industry not a fit (Bauwesen),csv,hot lead (old) | wrong contact,128 1204
+eichline.ch,EichLine Robotics AG,eichline.ch,CH,28,28,Marketing & Advertising,industry not a fit (Marketing & Advertising),csv,already has ISO?,131 2289
+bergbit.de,BergBit GmbH,bergbit.de,DE,5,5,Software Development,"too small (5, ICP is 10-500)",csv,,132
+mainflow.de,Mainflow GmbH,mainflow.de,DE,1001,5000,Manufacturing,"too large (1001-5000, ICP is 10-500)",csv,already has ISO?,135
+suedworks.pl,Südworks Maschinenbau SAS,suedworks.pl,PL,267,267,IT,outside DACH (country PL),csv,,136
+datanova.com,DataNova SAS,datanova.com,NL,11,50,IT Services,outside DACH (country NL),csv,,137
+proline.tech,Proline Engineering UG (haftungsbeschränkt),proline.tech,DE,,,Retail,industry not a fit (Retail),csv,not interested 2024,139
+neckarflow.de,NeckarFlow Digital GmbH,neckarflow.de,DE,36,36,Consulting,industry not a fit (Consulting),csv,,140
+blauware.de,BlauWare AG,blauware.de,,57,57,E-Commerce,industry not a fit (E-Commerce),csv,not interested 2024,145
+lumocloudsystemhaus.at,Lumocloud Systemhaus SE,lumocloudsystemhaus.at,AT,,,Einzelhandel,industry not a fit (Einzelhandel),csv,hot lead (old),147
+rheinwave.at,Rheinwave GmbH,rheinwave.at,,2,2,Manufacturing,"too small (2, ICP is 10-500)",csv,wrong contact,150
+mainpath.io,Mainpath B.V.,mainpath.io,GB,96,96,Software Development,outside DACH (country GB),csv,,160
+innosoft.de,Innosoft GmbH,innosoft.de,DE,4,4,MedTech,"too small (4, ICP is 10-500)",csv,hot lead (old),161
+holzsystems.com,Holzsystems GmbH,holzsystems.com,DE,,,Logistics,industry not a fit (Logistics),csv,,162
+isarworks.de,IsarWorks GmbH & Co. KG,isarworks.de,DE,10,10,Automotive Software,existing customer (IsarWorks GmbH & Co. KG),csv,wrong contact,163 1340
+lindeworks.de,Lindeworks Robotics SE,lindeworks.de,DE,64,64,Consulting,industry not a fit (Consulting),csv,,165
+prismaworks.de,Prismaworks SE,prismaworks.de,DE,161,161,Manufacturing,existing customer (Prismaworks),csv,,167
+lumoflow.com,LumoFlow Digital Inc.,lumoflow.com,US,101,101,Unternehmensberatung,outside DACH (country US),csv,call back Q1,169
+datagrid.com,Datagrid GmbH,datagrid.com,US,20,20,Online Shop,outside DACH (country US),csv,hot lead (old),170 1622
+bytestackitservice.tech,Bytestack IT-Service GmbH,bytestackitservice.tech,DE,,,Marketing,industry not a fit (Marketing),csv,,171
+variflow.io,Variflow Ltd,variflow.io,PL,48,48,software,outside DACH (country PL),csv,,172
+kernhub.tech,Kernhub Engineering GmbH,kernhub.tech,DE,157,157,Werbeagentur,industry not a fit (Werbeagentur),csv,,173
+hellcloudmedia.de,Hellcloud Media UG (haftungsbeschränkt),hellcloudmedia.de,DE,21,21,Einzelhandel,industry not a fit (Einzelhandel),csv,,178
+holznet.de,Holznet GmbH & Co. KG,holznet.de,DE,9,9,,"too small (9, ICP is 10-500)",csv,call back Q1,180
+feldgrid.pl,Feldgrid Ltd,feldgrid.pl,PL,,,Hospital & Health Care,outside DACH (country PL),csv,,183
+talpathsoftware.com,TalPath Software Inc.,talpathsoftware.com,US,44,44,Semiconductors,outside DACH (country US),csv,,184
+fluxolink.de,FluxoLink GmbH,fluxolink.de,DE,48,48,Transport,industry not a fit (Transport),csv,wrong contact,190 1349
+innolinkmedia.fr,Innolink Media SAS,innolinkmedia.fr,FR,121,121,E-Commerce,outside DACH (country FR),csv,call back Q1,195
+holzgrid.com,Holzgrid IT-Service SAS,holzgrid.com,US,,,IT/Software,outside DACH (country US),csv,wrong contact,196
+glasflow.ch,Glasflow Logistik GmbH,glasflow.ch,CH,528,528,IT-Dienstleistungen,"too large (528, ICP is 10-500)",csv,hot lead (old),199 806
+tektowerk.de,TektoWerk UG (haftungsbeschränkt),tektowerk.de,DE,542,542,,"too large (542, ICP is 10-500)",csv,already has ISO?,201
+fluxowave.at,Fluxowave Health SE,fluxowave.at,AT,,,Marketing,industry not a fit (Marketing),csv,not interested 2024,203
+birkstack.de,Birkstack GmbH,birkstack.de,DE,4,4,E-Commerce,industry not a fit (E-Commerce),csv,already has ISO?,206
+nordhubsecurity.at,Nordhub Security GmbH,nordhubsecurity.at,AT,17,17,Logistics,industry not a fit (Logistics),csv,already has ISO?,212
+nexogrid.io,Nexogrid GmbH,nexogrid.io,DE,14,14,Logistik,industry not a fit (Logistik),csv,,215
+brandthub.ch,BrandtHub SA,brandthub.ch,CH,3,3,Softwareentwicklung,"too small (3, ICP is 10-500)",csv,already has ISO?,220 2408
+neckarminddigital.de,NeckarMind Digital GmbH,neckarminddigital.de,DE,3,3,Fahrzeugbau,"too small (3, ICP is 10-500)",csv,already has ISO?,222
+kraftnetbau.de,Kraftnet Bau GmbH & Co. KG,kraftnetbau.de,DE,596,596,Consulting,industry not a fit (Consulting),csv,call back Q1,223
+wolftec.nl,WolfTec Sp. z o.o.,wolftec.nl,NL,169,169,Einzelhandel,outside DACH (country NL),csv,already has ISO? | not interested 2024,224 2492
+glassystems.de,GlasSystems Medizintechnik SE,glassystems.de,DE,2,2,software,"too small (2, ICP is 10-500)",csv,already has ISO?,227
+lindelink.io,Lindelink AG,lindelink.io,DE,92,92,Bau,industry not a fit (Bau),csv,,231
+hofworks.com,Hofworks UG (haftungsbeschränkt),hofworks.com,DE,14,14,Bildung,industry not a fit (Bildung),csv,,232
+veromindmedia.io,Veromind Media GmbH,veromindmedia.io,DE,4,4,FinTech,"too small (4, ICP is 10-500)",csv,,234
+hofwerk.com,Hofwerk Bau Ltd,hofwerk.com,US,51,200,Information Technology & Services,outside DACH (country US),csv,,235
+autoline.de,Autoline GmbH,autoline.de,DE,6,6,software,"too small (6, ICP is 10-500)",csv,already has ISO? | wrong contact,236 595
+klarline.fr,KlarLine Systemhaus Ltd,klarline.fr,FR,110,110,Bau,outside DACH (country FR),csv,not interested 2024,237 2422
+fluxosystems.fr,Fluxosystems Sp. z o.o.,fluxosystems.fr,FR,190,190,Retail,outside DACH (country FR),csv,,238
+movisoft.nl,MoviSoft Medizintechnik Sp. z o.o.,movisoft.nl,NL,11,50,Online Shop,outside DACH (country NL),csv,,239
+nordgrid.cloud,Nordgrid SE,nordgrid.cloud,DE,5,5,E-Commerce,industry not a fit (E-Commerce),csv,already has ISO? | not interested 2024,241 2272
+axiostack.de,Axiostack GmbH,axiostack.de,DE,70,70,Education,industry not a fit (Education),csv,,242
+kesselbit.de,Kesselbit UG (haftungsbeschränkt),kesselbit.de,,8,8,IT/Software,"too small (8, ICP is 10-500)",csv,wrong contact,244
+isarsystems.cloud,IsarSystems Handel SE,isarsystems.cloud,DE,30,30,Werbeagentur,industry not a fit (Werbeagentur),csv,,245
+rheinsys.de,Rheinsys GmbH,rheinsys.de,DE,8,8,IT/Software,"too small (8, ICP is 10-500)",csv,,248
+helllabs.de,HellLabs Logistik GmbH & Co. KG,helllabs.de,DE,42,42,Bauwesen,industry not a fit (Bauwesen),csv,call back Q1,249
+lumonova.de,Lumonova Bau UG (haftungsbeschränkt),lumonova.de,DE,60,60,Marketing,industry not a fit (Marketing),csv,,251
+baucore.de,Baucore GmbH,baucore.de,DE,4,4,IT/Software,"too small (4, ICP is 10-500)",csv,,258
+lindewerk.de,Lindewerk UG (haftungsbeschränkt),lindewerk.de,DE,74,74,Logistics,industry not a fit (Logistics),csv,not interested 2024,259 2656
+alpenwaremedia.com,Alpenware Media GmbH & Co. KG,alpenwaremedia.com,DE,11,11,Logistics,industry not a fit (Logistics),csv,,260
+logiforge.de,LogiForge UG (haftungsbeschränkt),logiforge.de,DE,54,54,Online Shop,industry not a fit (Online Shop),csv,wrong contact,262
+spreenova.de,SpreeNova SE,spreenova.de,DE,86,86,Marketing & Advertising,industry not a fit (Marketing & Advertising),csv,,267
+cloudnet.nl,Cloudnet Ltd,cloudnet.nl,NL,11,50,Online Shop,outside DACH (country NL),csv,wrong contact,269
+klarbase.ch,Klarbase Health SA,klarbase.ch,CH,,,Transport,industry not a fit (Transport),csv,hot lead (old),278
+baumind.cloud,Baumind Bau B.V.,baumind.cloud,FR,232,232,Industrial Automation,outside DACH (country FR),csv,call back Q1,280
+datalink.de,Datalink Handel GmbH,datalink.de,DE,640,640,IT Services,"too large (640, ICP is 10-500)",csv,,285
+brandtsense.at,BRANDTSENSE GMBH,brandtsense.at,AT,154,154,E-Commerce,industry not a fit (E-Commerce),csv,,286
+kesseldata.com,Kesseldata Media Ltd,kesseldata.com,US,96,96,Online Shop,outside DACH (country US),csv,,287
+netsys.com,NetSys GmbH & Co. KG,netsys.com,DE,490,490,Online Shop,industry not a fit (Online Shop),csv,,288
+rheinlabs.de,RHEINLABS GMBH,rheinlabs.de,,11,50,Management Consulting,industry not a fit (Management Consulting),csv,,291
+quanttec.de,QuantTec GmbH & Co. KG,quanttec.de,DE,140,140,E-Commerce,industry not a fit (E-Commerce),csv,call back Q1,298
+wolflogic.com,Wolflogic Inc.,wolflogic.com,US,11,11,IT/Software,outside DACH (country US),csv,hot lead (old),300
+netflow.co.uk,Netflow Consulting SAS,netflow.co.uk,GB,156,156,Software Development,outside DACH (country GB),csv,,303
+talwavehealth.io,TalWave Health Inc.,talwavehealth.io,GB,11,50,,outside DACH (country GB),csv,,308
+promind.de,Promind Solutions SE,promind.de,DE,5,5,Information Technology & Services,"too small (5, ICP is 10-500)",csv,,309
+glaswave.pl,Glaswave Ltd,glaswave.pl,PL,9,9,Bauwesen,outside DACH (country PL),csv,,312
+klarnova.tech,Klarnova Sp. z o.o.,klarnova.tech,US,18,18,Digitalagentur,outside DACH (country US),csv,not interested 2024,315
+neckarsoft.ch,Neckarsoft SA,neckarsoft.ch,,165,165,Construction,industry not a fit (Construction),csv,,321
+talwave.pl,Talwave B.V.,talwave.pl,PL,146,146,Medizintechnik,outside DACH (country PL),csv,wrong contact,330 1397
+gruenlogic.fr,Grünlogic Media Sp. z o.o.,gruenlogic.fr,FR,23,23,IT,outside DACH (country FR),csv,call back Q1,333
+suedbase.de,Südbase Security SE,suedbase.de,DE,4,4,Logistics,industry not a fit (Logistics),csv,not interested 2024 | wrong contact,337 1021
+falkline.ch,FalkLine GmbH,falkline.ch,CH,15,15,Online Shop,industry not a fit (Online Shop),csv,already has ISO?,340 2560
+alpenpoint.fr,AlpenPoint SAS,alpenpoint.fr,FR,44,44,Management Consulting,outside DACH (country FR),csv,call back Q1,341
+donaunet.at,DonauNet GmbH,donaunet.at,AT,170,170,Digitalagentur,industry not a fit (Digitalagentur),csv,call back Q1,342
+feldstack.nl,Feldstack Digital B.V.,feldstack.nl,NL,2,2,IT-Dienstleistungen,outside DACH (country NL),csv,not interested 2024 | wrong contact,347 1957
+isarpath.fr,IsarPath Robotics B.V.,isarpath.fr,FR,48,48,Digitalagentur,outside DACH (country FR),csv,hot lead (old),348
+alpensense.com,Alpensense Systemhaus SAS,alpensense.com,US,137,137,Consulting,outside DACH (country US),csv,,350
+falkpathtechnologies.io,FalkPath Technologies Inc.,falkpathtechnologies.io,NL,41,41,IT Consulting,outside DACH (country NL),csv,,352 2786
+varidata.tech,Varidata GmbH,varidata.tech,DE,81,81,Retail,industry not a fit (Retail),csv,call back Q1 | hot lead (old),354 2292
+tektodata.at,Tektodata AG,tektodata.at,AT,35,35,,existing customer (Tektodata),csv,hot lead (old),361
+smarttec.de,Smarttec GmbH,smarttec.de,DE,125,125,Logistik,industry not a fit (Logistik),csv,hot lead (old),362
+gruenpointtechnologies.pl,Grünpoint Technologies Sp. z o.o.,gruenpointtechnologies.pl,PL,246,246,software,outside DACH (country PL),csv,wrong contact,364
+eichwavemedizintechnik.com,EichWave Medizintechnik Sp. z o.o.,eichwavemedizintechnik.com,US,170,170,Consulting,outside DACH (country US),csv,,365
+innosystems.ch,Innosystems Analytics GmbH,innosystems.ch,CH,7,7,Software,"too small (7, ICP is 10-500)",csv,hot lead (old),366
+quantcloudrobotics.tech,Quantcloud Robotics SAS,quantcloudrobotics.tech,US,150,150,IT,outside DACH (country US),csv,,369
+elbgrid.com,Elbgrid Ltd,elbgrid.com,US,35,35,Elektrotechnik,outside DACH (country US),csv,,379
+veronet.de,Veronet GmbH,veronet.de,DE,12,12,E-Commerce,industry not a fit (E-Commerce),csv,not interested 2024,385
+bergsys.at,BergSys GmbH,bergsys.at,AT,163,163,Construction,industry not a fit (Construction),csv,,386
+berglabs.de,Berglabs GmbH,berglabs.de,DE,,,Logistik,industry not a fit (Logistik),csv,,388
+varibase.com,Varibase GmbH,varibase.com,DE,8,8,Fintech / Software,existing customer (Varibase GmbH),csv,call back Q1,391 2974
+prismamind.at,Prismamind Robotics UG (haftungsbeschränkt),prismamind.at,AT,94,94,Unternehmensberatung,industry not a fit (Unternehmensberatung),csv,wrong contact,396
+kraftsoftitservice.de,Kraftsoft IT-Service Gmbh,kraftsoftitservice.de,DE,9,9,Financial Software,"too small (9, ICP is 10-500)",csv,,400 2672
+kesselwaveengineering.de,Kesselwave Engineering UG (haftungsbeschränkt),kesselwaveengineering.de,DE,,,Semiconductors,existing customer (Kesselwave Engineering UG (haftungsbeschränkt)),csv,not interested 2024,401
+werklabs.de,WerkLabs Engineering GmbH,werklabs.de,DE,26,26,Bau,industry not a fit (Bau),csv,call back Q1,404
+bytelink.io,Bytelink Gmbh,bytelink.io,DE,28,28,Digitalagentur,industry not a fit (Digitalagentur),csv,hot lead (old),405 2243
+veroforge.de,VeroForge GmbH & Co. KG,veroforge.de,DE,20,20,Werbeagentur,industry not a fit (Werbeagentur),csv,wrong contact,407
+suedbitbau.tech,Südbit Bau GmbH & Co. KG,suedbitbau.tech,DE,361,361,Construction,industry not a fit (Construction),csv,,409
+neckarworks.de,Neckarworks GmbH,neckarworks.de,DE,6,6,IT/Software,"too small (6, ICP is 10-500)",csv,,413
+werksense.pl,Werksense B.V.,werksense.pl,,,,Management Consulting,industry not a fit (Management Consulting),csv,wrong contact,416
+bytesys.fr,Bytesys B.V.,bytesys.fr,FR,45,45,Digitalagentur,outside DACH (country FR),csv,hot lead (old),417 2400
+tektosys.tech,Tektosys UG (haftungsbeschränkt),tektosys.tech,DE,201,500,Financial Services,industry not a fit (Financial Services),csv,,420
+birkbit.de,Birkbit Logistik SE,birkbit.de,DE,7,7,MedTech,"too small (7, ICP is 10-500)",csv,hot lead (old),422
+quantsense.de,QuantSense SE,quantsense.de,DE,45,45,Construction,industry not a fit (Construction),csv,,426
+nexodata.nl,NexoData Sp. z o.o.,nexodata.nl,NL,15,15,Logistics,outside DACH (country NL),csv,,431
+hofcloud.tech,Hofcloud Health GmbH,hofcloud.tech,DE,104,104,Construction,industry not a fit (Construction),csv,,437
+lindesystemsitservice.ch,LindeSystems IT-Service AG,lindesystemsitservice.ch,CH,37,37,Marketing,industry not a fit (Marketing),csv,not interested 2024,440
+rheinsoftengineering.de,Rheinsoft Engineering SE,rheinsoftengineering.de,DE,,,Einzelhandel,industry not a fit (Einzelhandel),csv,,441
+taldata.ch,Taldata SA,taldata.ch,CH,6,6,Medical Devices,"too small (6, ICP is 10-500)",csv,,442
+varibase.at,Varibase Analytics AG,varibase.at,AT,116,116,Management Consulting,industry not a fit (Management Consulting),csv,not interested 2024,447
+tektocore.io,TektoCore GmbH,tektocore.io,DE,24,24,Online Shop,industry not a fit (Online Shop),csv,,449
+verotec.de,Verotec GmbH,verotec.de,DE,324,324,Software,existing customer (Verotec GmbH),csv,call back Q1,451
+sterncloud.de,Sterncloud GmbH,sterncloud.de,DE,6,6,Automobilzulieferer,"too small (6, ICP is 10-500)",csv,already has ISO? | call back Q1,452 484
+quantcoremedia.de,Quantcore Media GmbH & Co. KG,quantcoremedia.de,DE,103,103,Versicherung,industry not a fit (Versicherung),csv,,456
+smartforge.pl,Smartforge SAS,smartforge.pl,PL,50,50,Manufacturing,outside DACH (country PL),csv,wrong contact,457 1574
+mainforge.cloud,MainForge SE,mainforge.cloud,DE,,,IT-Sicherheit,existing customer (MainForge),csv,already has ISO?,469
+spreemind.com,Spreemind Ltd,spreemind.com,US,24,24,Bau,outside DACH (country US),csv,hot lead (old),472 921
+variwave.nl,Variwave SAS,variwave.nl,NL,,,software,outside DACH (country NL),csv,hot lead (old),475
+hellsysmaschinenbau.pl,HellSys Maschinenbau SAS,hellsysmaschinenbau.pl,PL,135,135,Computer Software,outside DACH (country PL),csv,,479
+feinlink.com,FEINLINK DIGITAL AG,feinlink.com,CH,224,224,Unternehmensberatung,industry not a fit (Unternehmensberatung),csv,,481
+medihub.co.uk,MediHub Logistik Inc.,medihub.co.uk,GB,,,IT Consulting,outside DACH (country GB),csv,wrong contact,482
+suedlabs.at,Südlabs AG,suedlabs.at,AT,27,27,Online Shop,industry not a fit (Online Shop),csv,,486
+feldbithandel.cloud,FeldBit Handel GMBH,feldbithandel.cloud,DE,173,173,IT Consulting,existing customer (FeldBit Handel GmbH),csv,hot lead (old),492 731
+suedhub.de,Südhub Handel AG,suedhub.de,,9,9,Medizintechnik,"too small (9, ICP is 10-500)",csv,,498
+donauworks.de,DonauWorks SE,donauworks.de,DE,285,285,Consulting,industry not a fit (Consulting),csv,wrong contact,505
+verobit.de,VeroBit GmbH,verobit.de,DE,,,Pflege,industry not a fit (Pflege),csv,,506
+feldforgeitservice.pl,Feldforge IT-Service Inc.,feldforgeitservice.pl,PL,114,114,E-Commerce,outside DACH (country PL),csv,,507 2603
+klarsense.at,Klarsense SE,klarsense.at,AT,6,6,Software Development,"too small (6, ICP is 10-500)",csv,,508
+veronovabau.de,VeroNova Bau UG (haftungsbeschränkt),veronovabau.de,CH,201,500,Computer Software,existing customer by name (VeroNova Bau GmbH),csv,call back Q1,509 519
+netnovamedizintechnik.com,Netnova Medizintechnik SAS,netnovamedizintechnik.com,NL,240,240,IT-Dienstleistungen,outside DACH (country NL),csv,not interested 2024,510
+lumonova.com,Lumonova GmbH,lumonova.com,DE,30,30,Bau,industry not a fit (Bau),csv,already has ISO?,512
+komplio.de,Komplio GmbH,komplio.de,DE,74,74,IT/Software,competitor (Komplio GmbH),csv,hot lead (old),516 1836
+holzcore.de,HOLZCORE SE,holzcore.de,DE,6,6,Werbeagentur,industry not a fit (Werbeagentur),csv,already has ISO?,522
+bytebasebau.pl,Bytebase Bau Ltd,bytebasebau.pl,PL,28,28,,outside DACH (country PL),csv,already has ISO?,523
+axioline.io,Axioline Media B.V.,axioline.io,GB,11,11,Computer Software,outside DACH (country GB),csv,not interested 2024,526
+fluxohub.nl,FLUXOHUB SOLUTIONS SP. Z O.O.,fluxohub.nl,NL,,,Semiconductors,outside DACH (country NL),csv,already has ISO?,532
+brandtnet.at,Brandtnet Maschinenbau GmbH,brandtnet.at,AT,7,7,,"too small (7, ICP is 10-500)",csv,not interested 2024,534 2334
+medisyssecurity.de,MediSys Security AG,medisyssecurity.de,DE,7,7,software,"too small (7, ICP is 10-500)",csv,,535 1688
+quantlabs.de,Quantlabs GmbH,quantlabs.de,DE,10,10,Marketing,industry not a fit (Marketing),csv,,539
+logitec.fr,LogiTec SAS,logitec.fr,FR,16,16,Fintech / Software,outside DACH (country FR),csv,wrong contact,540 2506
+suedpoint.tech,SüdPoint UG (haftungsbeschränkt),suedpoint.tech,DE,10,10,Construction,industry not a fit (Construction),csv,already has ISO?,541
+nexobasesoftware.com,NexoBase Software SAS,nexobasesoftware.com,US,149,149,E-Commerce,outside DACH (country US),csv,not interested 2024,542 1382
+tektopointtechnologies.pl,TektoPoint Technologies Ltd,tektopointtechnologies.pl,PL,23,23,,outside DACH (country PL),csv,hot lead (old),546
+sanunet.at,SanuNet UG (haftungsbeschränkt),sanunet.at,AT,12,12,Logistics,industry not a fit (Logistics),csv,wrong contact,547
+elbbithealth.io,ELBBIT HEALTH UG (HAFTUNGSBESCHRÄNKT),elbbithealth.io,DE,6,6,Fintech / Software,"too small (6, ICP is 10-500)",csv,not interested 2024,548
+donaucloud.pl,Donaucloud Ltd,donaucloud.pl,PL,25,25,Fintech / Software,outside DACH (country PL),csv,wrong contact,551
+stahllabs.ch,StahlLabs GmbH,stahllabs.ch,CH,46,46,E-Commerce,industry not a fit (E-Commerce),csv,,553
+bausys.nl,Bausys GmbH,bausys.nl,NL,8,8,Software Development,outside DACH (country NL),csv,not interested 2024,555 2075
+sterntec.cloud,Sterntec UG (haftungsbeschränkt),sterntec.cloud,DE,20,20,Einzelhandel,industry not a fit (Einzelhandel),csv,call back Q1 | not interested 2024,560 1948
+hofflow.nl,HofFlow Media Inc.,hofflow.nl,NL,,,Automotive Software,outside DACH (country NL),csv,call back Q1,562
+varibase.cloud,VariBase UG (haftungsbeschränkt),varibase.cloud,DE,,,SaaS,existing customer (VariBase UG (haftungsbeschränkt)),csv,hot lead (old),564
+gruenpointmedia.de,Grünpoint Media GmbH,gruenpointmedia.de,DE,8,8,Software,"too small (8, ICP is 10-500)",csv,,569
+tektosysrobotics.ch,TektoSys Robotics AG,tektosysrobotics.ch,CH,11,50,Versicherung,industry not a fit (Versicherung),csv,hot lead (old),575
+kraftcore.io,KraftCore AG,kraftcore.io,AT,2,2,,"too small (2, ICP is 10-500)",csv,,576
+falkdata.de,FalkData Logistik GmbH & Co. KG,falkdata.de,DE,87,87,software,existing customer by name (FalkData Logistik GmbH & Co. KG),csv,,577
+bauware.de,BAUWARE AG,bauware.de,DE,135,135,Marketing,industry not a fit (Marketing),csv,not interested 2024,579
+certiflow.io,CertiFlow GmbH,certiflow.io,DE,51,200,Computer Software,competitor (CertiFlow GmbH),csv,call back Q1 | not interested 2024,581 2793
+birklink.de,BirkLink UG (haftungsbeschränkt),birklink.de,DE,11,50,Online Shop,industry not a fit (Online Shop),csv,not interested 2024,586
+elblabs.cloud,ElbLabs GmbH,elblabs.cloud,,90,90,Banking,industry not a fit (Banking),csv,,587
+talnovaanalytics.de,Talnova Analytics GmbH & Co. KG,talnovaanalytics.de,DE,40,40,Marketing & Advertising,industry not a fit (Marketing & Advertising),csv,already has ISO?,588 2265
+hellcoredigital.de,HellCore Digital SE,hellcoredigital.de,DE,,,Bau,industry not a fit (Bau),csv,,597
+falkworks.de,FalkWorks UG (haftungsbeschränkt),falkworks.de,DE,30,30,Einzelhandel,industry not a fit (Einzelhandel),csv,hot lead (old),600 1262
+stahllabs.co.uk,StahlLabs Ltd,stahllabs.co.uk,GB,11,50,Industrial Automation,outside DACH (country GB),csv,,605
+kernstacktechnologies.de,Kernstack Technologies GmbH,kernstacktechnologies.de,DE,,,Logistics,industry not a fit (Logistics),csv,wrong contact,606
+hofdatasystemhaus.co.uk,Hofdata Systemhaus Ltd,hofdatasystemhaus.co.uk,GB,59,59,Einzelhandel,outside DACH (country GB),csv,,608 1219
+maintecsecurity.de,MainTec Security SE,maintecsecurity.de,DE,17,17,Versicherung,industry not a fit (Versicherung),csv,call back Q1,612
+baucloud.com,Baucloud SA,baucloud.com,CH,29,29,Krankenhaus,industry not a fit (Krankenhaus),csv,already has ISO?,614 675
+holztec.fr,HolzTec SAS,holztec.fr,FR,,,Software Development,outside DACH (country FR),csv,hot lead (old),618
+prowareconsulting.de,Proware Consulting GmbH,prowareconsulting.de,DE,11,50,Electronics,existing customer (Proware Consulting GmbH),csv,wrong contact,620
+kesselbit.nl,KESSELBIT B.V.,kesselbit.nl,NL,,,FinTech,outside DACH (country NL),csv,,626
+nexowerkmedia.nl,Nexowerk Media Sp. z o.o.,nexowerkmedia.nl,NL,175,175,Fahrzeugbau,outside DACH (country NL),csv,,627
+tektoforge.io,Tektoforge UG (haftungsbeschränkt),tektoforge.io,DE,41,41,Unternehmensberatung,industry not a fit (Unternehmensberatung),csv,wrong contact,631
+blaumind.at,Blaumind Handel SE,blaumind.at,AT,208,208,Hospital & Health Care,industry not a fit (Hospital & Health Care),csv,not interested 2024,637
+spreelabs.de,Spreelabs GmbH,spreelabs.de,DE,40,40,Digitalagentur,industry not a fit (Digitalagentur),csv,,638
+lindesense.ch,LindeSense GmbH,lindesense.ch,CH,440,440,Construction,industry not a fit (Construction),csv,,640
+prismaware.com,PrismaWare GMBH & Co. KG,prismaware.com,DE,9,9,Automotive Software,"too small (9, ICP is 10-500)",csv,hot lead (old) | not interested 2024,641 2838
+holzwavesoftware.tech,HolzWave Software GmbH,holzwavesoftware.tech,CH,1767,1767,,"too large (1767, ICP is 10-500)",csv,,642
+isarwerk.de,Isarwerk GmbH,isarwerk.de,DE,,,Financial Services,industry not a fit (Financial Services),csv,wrong contact,644
+suedtec.cloud,SüdTec GmbH,suedtec.cloud,DE,40,40,Banking,industry not a fit (Banking),csv,already has ISO?,646
+bergnova.co.uk,Bergnova IT-Service Inc.,bergnova.co.uk,GB,16,16,IT/Software,outside DACH (country GB),csv,,647
+varigridsystemhaus.pl,VariGrid Systemhaus Ltd,varigridsystemhaus.pl,PL,13,13,Retail,outside DACH (country PL),csv,,651
+nordforgedigital.tech,NordForge Digital B.V.,nordforgedigital.tech,US,104,104,SaaS,outside DACH (country US),csv,,660
+smartnova.com,Smartnova GmbH,smartnova.com,DE,22,22,Management Consulting,industry not a fit (Management Consulting),csv,hot lead (old),664
+netwerk.com,NetWerk AG,netwerk.com,CH,15,15,Hospital & Health Care,industry not a fit (Hospital & Health Care),csv,wrong contact,665
+elblogic.ch,ElbLogic SA,elblogic.ch,CH,30,30,Krankenhaus,industry not a fit (Krankenhaus),csv,,666
+sterncore.ch,SternCore IT-Service AG,sterncore.ch,CH,33,33,Marketing,industry not a fit (Marketing),csv,already has ISO?,669
+kernsoft.com,Kernsoft Logistik SE,kernsoft.com,DE,86,86,Online Shop,industry not a fit (Online Shop),csv,not interested 2024,671
+cloudline.io,Cloudline Media UG (haftungsbeschränkt),cloudline.io,DE,51,200,Logistik,industry not a fit (Logistik),csv,wrong contact,676
+nexocore.com,Nexocore Ltd,nexocore.com,FR,266,266,Retail,outside DACH (country FR),csv,call back Q1,679
+secuready.de,Secuready UG,secuready.de,DE,72,72,IT/Software,competitor (Secuready UG),csv,,683
+kesseltec.io,KesselTec GmbH,kesseltec.io,AT,11,50,Retail,industry not a fit (Retail),csv,,686
+hellbit.at,Hellbit GmbH,hellbit.at,AT,6,6,Computer Software,"too small (6, ICP is 10-500)",csv,wrong contact,690
+lindecoresystemhaus.de,Lindecore Systemhaus GmbH,lindecoresystemhaus.de,DE,13,13,Financial Services,industry not a fit (Financial Services),csv,,691
+cloudcloudautomotive.com,CloudCloud Automotive AG,cloudcloudautomotive.com,DE,3,3,software,"too small (3, ICP is 10-500)",csv,not interested 2024,692
+prismasystemssoftware.ch,Prismasystems Software SA,prismasystemssoftware.ch,CH,3,3,IT/Software,"too small (3, ICP is 10-500)",csv,,694
+smartstack.pl,Smartstack Ltd,smartstack.pl,PL,145,145,Softwareentwicklung,outside DACH (country PL),csv,,695 2215
+quantbit.io,Quantbit SE,quantbit.io,DE,10,10,Digitalagentur,industry not a fit (Digitalagentur),csv,already has ISO? | wrong contact,696 2024
+werkworks.de,Werkworks GmbH,werkworks.de,DE,51,200,Online Shop,industry not a fit (Online Shop),csv,,701
+nexosystemsconsulting.pl,NexoSystems Consulting Inc.,nexosystemsconsulting.pl,PL,21,21,Software Development,outside DACH (country PL),csv,not interested 2024,707 2843
+feldsys.de,Feldsys AG,feldsys.de,DE,2,2,Information Technology & Services,"too small (2, ICP is 10-500)",csv,,708
+moviwerk.io,MoviWerk B.V.,moviwerk.io,GB,65,65,Digitalagentur,outside DACH (country GB),csv,call back Q1,712
+fluxonetdigital.tech,Fluxonet Digital UG (haftungsbeschränkt),fluxonetdigital.tech,DE,7,7,,"too small (7, ICP is 10-500)",csv,wrong contact,720
+isarstack.com,Isarstack AG,isarstack.com,DE,,,Versicherung,industry not a fit (Versicherung),csv,hot lead (old),722
+eichcore.at,EichCore GmbH & Co. KG,eichcore.at,AT,2,2,Automobilzulieferer,"too small (2, ICP is 10-500)",csv,call back Q1,723
+gruenwerk.de,GrünWerk SE,gruenwerk.de,DE,8,8,Systemhaus,"too small (8, ICP is 10-500)",csv,hot lead (old),724
+falktec.de,FalkTec UG (haftungsbeschränkt),falktec.de,DE,7,7,Fintech / Software,"too small (7, ICP is 10-500)",csv,,726
+nordlabs.ch,Nordlabs AG,nordlabs.ch,CH,5,5,Information Technology & Services,"too small (5, ICP is 10-500)",csv,,733
+spreehub.de,Spreehub GmbH & Co. KG,spreehub.de,DE,54,54,Bau,industry not a fit (Bau),csv,,734
+cloudstackconsulting.nl,CloudStack Consulting SAS,cloudstackconsulting.nl,NL,11,50,Systemhaus,outside DACH (country NL),csv,not interested 2024,735
+kraftmind.de,KraftMind GmbH,kraftmind.de,DE,55,55,Krankenhaus,industry not a fit (Krankenhaus),csv,hot lead (old),742
+dataware.de,DATAWARE GMBH & CO. KG,dataware.de,DE,9,9,IT/Software,"too small (9, ICP is 10-500)",csv,wrong contact,745
+helldata.de,HellData GmbH,helldata.de,DE,,,Transport,industry not a fit (Transport),csv,,749
+tektopoint.cloud,Tektopoint GmbH,tektopoint.cloud,DE,,,Logistik,industry not a fit (Logistik),csv,not interested 2024,768
+stahlnova.co.uk,Stahlnova B.V.,stahlnova.co.uk,GB,22,22,Software,outside DACH (country GB),csv,,769
+quantbit.de,QuantBit Solutions GmbH,quantbit.de,DE,31,31,Retail,industry not a fit (Retail),csv,hot lead (old),770
+verosys.tech,Verosys UG (haftungsbeschränkt),verosys.tech,DE,11,50,Hospital & Health Care,industry not a fit (Hospital & Health Care),csv,hot lead (old),773
+kerngrid.de,Kerngrid GmbH,kerngrid.de,DE,4,4,Maschinenbau,"too small (4, ICP is 10-500)",csv,wrong contact,776
+donaunetmaschinenbau.de,Donaunet Maschinenbau SE,donaunetmaschinenbau.de,DE,5,5,Information Technology & Services,"too small (5, ICP is 10-500)",csv,not interested 2024,778
+donauworks.tech,Donauworks GmbH & Co. KG,donauworks.tech,AT,29,29,Einzelhandel,industry not a fit (Einzelhandel),csv,,781 1122
+varinova.de,VariNova Robotics AG,varinova.de,DE,225,225,Banking,industry not a fit (Banking),csv,,785 2370
+isarforgemedia.at,IsarForge Media UG (haftungsbeschränkt),isarforgemedia.at,AT,23,23,Retail,industry not a fit (Retail),csv,already has ISO?,786
+kraftwave.com,Kraftwave SE,kraftwave.com,DE,16,16,Bau,industry not a fit (Bau),csv,call back Q1,787
+tektologic.nl,TektoLogic SAS,tektologic.nl,NL,30,30,,outside DACH (country NL),csv,,789
+sanulogic.at,Sanulogic Technologies GmbH,sanulogic.at,AT,120,120,Bauwesen,industry not a fit (Bauwesen),csv,already has ISO?,792
+stahlwerk.de,Stahlwerk IT-Service AG,stahlwerk.de,DE,3,3,,"too small (3, ICP is 10-500)",csv,,796
+blaubittechnologies.co.uk,Blaubit Technologies Sp. z o.o.,blaubittechnologies.co.uk,GB,223,223,,outside DACH (country GB),csv,hot lead (old),803
+bytepath.de,Bytepath SE,bytepath.de,DE,89,89,Financial Services,industry not a fit (Financial Services),csv,,805 1248
+blauflow.de,Blauflow GmbH,blauflow.de,DE,501,1000,Software,"too large (501-1000, ICP is 10-500)",csv,not interested 2024,807
+autoworks.fr,AUTOWORKS SAS,autoworks.fr,FR,53,53,Education,outside DACH (country FR),csv,call back Q1,808
+variwave.tech,Variwave Inc.,variwave.tech,GB,143,143,,outside DACH (country GB),csv,not interested 2024,810
+glasnet.nl,GlasNet Inc.,glasnet.nl,NL,67,67,,outside DACH (country NL),csv,already has ISO?,815
+kraftwerksolutions.de,Kraftwerk Solutions GmbH,kraftwerksolutions.de,DE,7,7,IT/Software,"too small (7, ICP is 10-500)",csv,call back Q1,818
+quanttecsoftware.com,Quanttec Software GmbH,quanttecsoftware.com,DE,15,15,Education,industry not a fit (Education),csv,,822
+rheinlinkanalytics.tech,Rheinlink Analytics Ltd,rheinlinkanalytics.tech,US,35,35,Computer Software,outside DACH (country US),csv,call back Q1,823 1469
+elbline.co.uk,ElbLine B.V.,elbline.co.uk,GB,10,10,Software Development,outside DACH (country GB),csv,,825
+innocloud.de,InnoCloud Gmbh,innocloud.de,DE,25,25,IT-Dienstleistungen,existing customer (InnoCloud GmbH),csv,,828 994
+prismasenseengineering.de,PrismaSense Engineering GmbH & Co. KG,prismasenseengineering.de,DE,201,500,Banking,industry not a fit (Banking),csv,,829
+suedsofttechnologies.cloud,SÜDSOFT TECHNOLOGIES GMBH,suedsofttechnologies.cloud,DE,,,Transport,industry not a fit (Transport),csv,not interested 2024,830
+movilinkbau.de,movilink,movilinkbau.de,DE,24,24,Marketing,industry not a fit (Marketing),csv,,835
+auditpilot.ch,AuditPilot AG,auditpilot.ch,DE,28,28,Computer Software,competitor (AuditPilot AG),csv,,836
+baucloud.de,BauCloud GmbH,baucloud.de,DE,8,8,software,"too small (8, ICP is 10-500)",csv,call back Q1,839
+birkflow.de,BirkFlow UG (haftungsbeschränkt),birkflow.de,DE,23,23,Bau,industry not a fit (Bau),csv,wrong contact,842
+kesselcore.com,Kesselcore Sp. z o.o.,kesselcore.com,US,16,16,FinTech,outside DACH (country US),csv,not interested 2024,843
+bergsense.io,BergSense Inc.,bergsense.io,PL,94,94,IT-Sicherheit,outside DACH (country PL),csv,,844
+eichnova.de,Eichnova Health SE,eichnova.de,DE,51,51,Financial Software,existing customer by name (Eichnova Health SE),csv,wrong contact,851 2969
+blausystems.de,Blausystems GmbH,blausystems.de,DE,,,Retail,industry not a fit (Retail),csv,not interested 2024,852
+rheinlabs.com,RheinLabs GmbH,rheinlabs.com,DE,,,Bau,industry not a fit (Bau),csv,,853
+lindesense.com,Lindesense GmbH,lindesense.com,DE,49,49,Werbeagentur,industry not a fit (Werbeagentur),csv,,856 1943
+falkdataitservice.com,FalkData IT-Service Ltd,falkdataitservice.com,US,67,67,Computer & Network Security,outside DACH (country US),csv,,859
+spreeflow.de,Spreeflow SE,spreeflow.de,DE,88,88,Bau,industry not a fit (Bau),csv,not interested 2024,861
+isarcloud.cloud,IsarCloud GmbH,isarcloud.cloud,DE,,,Hospital & Health Care,industry not a fit (Hospital & Health Care),csv,,865
+suedhub.io,SüdHub GmbH,suedhub.io,DE,5,5,Online Shop,industry not a fit (Online Shop),csv,,876
+quantworks.de,Quantworks GMBH & Co. KG,quantworks.de,DE,11,50,Retail,industry not a fit (Retail),csv,wrong contact,879
+autonova.tech,Autonova Solutions GmbH,autonova.tech,DE,125,125,Werbeagentur,industry not a fit (Werbeagentur),csv,,880
+feldgrid.de,Feldgrid GmbH,feldgrid.de,DE,7,7,Semiconductors,"too small (7, ICP is 10-500)",csv,call back Q1,881
+lindestack.de,LindeStack GmbH & Co. KG,lindestack.de,DE,4,4,Software,"too small (4, ICP is 10-500)",csv,,883
+datasense.de,Datasense Robotics AG,datasense.de,DE,13,13,Consulting,industry not a fit (Consulting),csv,,888
+talwerkmaschinenbau.de,Talwerk Maschinenbau SE,talwerkmaschinenbau.de,DE,11,50,E-Commerce,industry not a fit (E-Commerce),csv,not interested 2024,892
+blauflow.nl,BlauFlow Systemhaus Inc.,blauflow.nl,NL,11,50,Softwareentwicklung,outside DACH (country NL),csv,not interested 2024,895
+wolfline.cloud,Wolfline SE,wolfline.cloud,DE,6,6,Automotive,existing customer by name (WolfLine),csv,,897
+innoforgeitservice.de,Innoforge IT-Service AG,innoforgeitservice.de,DE,1,1,,"too small (1, ICP is 10-500)",csv,not interested 2024,901
+smartsoft.de,Smartsoft Digital SE,smartsoft.de,DE,66,66,Logistik,industry not a fit (Logistik),csv,already has ISO?,903
+pronet.ch,Pronet SA,pronet.ch,CH,201,500,Hochschule,industry not a fit (Hochschule),csv,,906
+veroware.cloud,VeroWare UG (haftungsbeschränkt),veroware.cloud,AT,26,26,Retail,industry not a fit (Retail),csv,,907
+tektoforge.at,Tektoforge GmbH,tektoforge.at,AT,4,4,IT/Software,"too small (4, ICP is 10-500)",csv,,916
+medibase.fr,Medibase Sp. z o.o.,medibase.fr,FR,59,59,Machinery,outside DACH (country FR),csv,not interested 2024,923
+stahlline.de,Stahlline GMBH,stahlline.de,DE,128,128,Unternehmensberatung,industry not a fit (Unternehmensberatung),csv,,924
+tektopath.de,Tektopath GmbH,tektopath.de,,143,143,Online Shop,industry not a fit (Online Shop),csv,wrong contact,928
+blaupath.io,BlauPath AG,blaupath.io,CH,51,51,Bau,industry not a fit (Bau),csv,,929
+lumoworks.com,Lumoworks Inc.,lumoworks.com,US,,,E-Commerce,outside DACH (country US),csv,already has ISO?,930
+werkbit.cloud,Werkbit GmbH,werkbit.cloud,CH,32,32,Digitalagentur,industry not a fit (Digitalagentur),csv,hot lead (old),944
+lumolink.ch,LUMOLINK HEALTH GMBH,lumolink.ch,CH,74,74,Retail,industry not a fit (Retail),csv,wrong contact,945
+sternpoint.fr,SternPoint Ltd,sternpoint.fr,FR,,,SaaS,outside DACH (country FR),csv,call back Q1,948
+innomind.cloud,Innomind SE,innomind.cloud,DE,14,14,Werbeagentur,industry not a fit (Werbeagentur),csv,call back Q1,949
+eichflow.de,Eichflow Health GmbH & Co. KG,eichflow.de,DE,5,5,Computer Software,"too small (5, ICP is 10-500)",csv,,950
+gruenhub.tech,Grünhub GmbH,gruenhub.tech,DE,7,7,Computer Software,"too small (7, ICP is 10-500)",csv,hot lead (old),954
+eichsysmedia.de,Eichsys Media SE,eichsysmedia.de,DE,,,Consulting,industry not a fit (Consulting),csv,already has ISO?,959
+eichpoint.io,EichPoint B.V.,eichpoint.io,FR,,,Financial Software,outside DACH (country FR),csv,not interested 2024,960 1133
+smartmind.com,SMARTMIND TECHNOLOGIES GMBH,smartmind.com,DE,63,63,Einzelhandel,industry not a fit (Einzelhandel),csv,already has ISO?,964
+fluxomind.de,Fluxomind AG,fluxomind.de,DE,4,4,Medical Devices,"too small (4, ICP is 10-500)",csv,wrong contact,966
+isarpointhealth.ch,Isarpoint Health GmbH,isarpointhealth.ch,CH,24,24,Online Shop,industry not a fit (Online Shop),csv,call back Q1,968
+elbsystemstechnologies.de,Elbsystems Technologies GmbH & Co. KG,elbsystemstechnologies.de,DE,23,23,E-Commerce,industry not a fit (E-Commerce),csv,already has ISO?,969
+prosystems.fr,Prosystems Health B.V.,prosystems.fr,FR,5,5,Marketing & Advertising,outside DACH (country FR),csv,,971 2920
+tektologic.com,TektoLogic GmbH,tektologic.com,DE,6,6,Computer Software,"too small (6, ICP is 10-500)",csv,already has ISO?,972
+nordbase.tech,NORDBASE GMBH,nordbase.tech,DE,11,50,Einzelhandel,industry not a fit (Einzelhandel),csv,already has ISO?,973
+wolfwave.cloud,Wolfwave Gmbh,wolfwave.cloud,DE,60,60,Construction,industry not a fit (Construction),csv,hot lead (old),976 1357
+tektopath.fr,Tektopath Sp. z o.o.,tektopath.fr,FR,46,46,Computer Software,outside DACH (country FR),csv,already has ISO? | call back Q1,979 1504
+cloudsensemedizintechnik.de,CloudSense Medizintechnik UG (haftungsbeschränkt),cloudsensemedizintechnik.de,DE,206,206,Krankenhaus,industry not a fit (Krankenhaus),csv,,981
+birkflow.ch,Birkflow SA,birkflow.ch,CH,,,Pflege,industry not a fit (Pflege),csv,,983
+glasforgetechnologies.de,Glasforge Technologies UG (haftungsbeschränkt),glasforgetechnologies.de,DE,44,44,Bauwesen,industry not a fit (Bauwesen),csv,hot lead (old) | not interested 2024,985 2275
+elbcloud.de,Elbcloud GmbH,elbcloud.de,DE,81,81,Construction,industry not a fit (Construction),csv,already has ISO?,991
+feinmind.pl,Feinmind Sp. z o.o.,feinmind.pl,PL,16,16,,outside DACH (country PL),csv,already has ISO?,996
+neckarforge.nl,NeckarForge Bau Sp. z o.o.,neckarforge.nl,NL,50,50,Computer & Network Security,outside DACH (country NL),csv,wrong contact,1001 1533
+innotecmaschinenbau.de,INNOTEC MASCHINENBAU UG (HAFTUNGSBESCHRÄNKT),innotecmaschinenbau.de,DE,11,50,Banking,industry not a fit (Banking),csv,hot lead (old),1005
+talpathlogistik.fr,Talpath Logistik Ltd,talpathlogistik.fr,FR,,,IT,outside DACH (country FR),csv,,1013
+werkbase.pl,Werkbase Ltd,werkbase.pl,PL,201,500,Manufacturing,outside DACH (country PL),csv,already has ISO?,1016
+lumosoft.de,Lumosoft GmbH,lumosoft.de,DE,3,3,IT,"too small (3, ICP is 10-500)",csv,,1019
+sanusensemedia.de,SANUSENSE MEDIA UG (HAFTUNGSBESCHRÄNKT),sanusensemedia.de,DE,,,Einzelhandel,industry not a fit (Einzelhandel),csv,,1023
+glashub.de,Glashub SE,glashub.de,DE,52,52,Bau,industry not a fit (Bau),csv,already has ISO?,1027
+name:kerndata|AT,KernData GmbH,kerndata.com,AT,64,64,Krankenhaus,industry not a fit (Krankenhaus),csv,,874 1036
+wolfsys.nl,WolfSys SAS,wolfsys.nl,NL,37,37,Softwareentwicklung,outside DACH (country NL),csv,,1038
+feldware.at,Feldware AG,feldware.at,AT,82,82,Management Consulting,industry not a fit (Management Consulting),csv,wrong contact,1040
+lindeworks.co.uk,Lindeworks Logistik SAS,lindeworks.co.uk,GB,,,IT Services,outside DACH (country GB),csv,already has ISO?,1042
+donauflow.cloud,DonauFlow GmbH,donauflow.cloud,DE,60,60,Einzelhandel,industry not a fit (Einzelhandel),csv,,1052 1439
+innosysbau.de,InnoSys Bau UG (haftungsbeschränkt),innosysbau.de,DE,3,3,Medizintechnik,"too small (3, ICP is 10-500)",csv,,1056
+feldmind.de,FeldMind Health GmbH,feldmind.de,DE,,,Education,industry not a fit (Education),csv,call back Q1,1059
+krafttec.de,Krafttec GmbH,krafttec.de,DE,11,11,Consulting,industry not a fit (Consulting),csv,hot lead (old),1065
+blaucoreanalytics.de,Blaucore Analytics AG,blaucoreanalytics.de,DE,5,5,,"too small (5, ICP is 10-500)",csv,,1068
+proforge.de,Proforge GmbH,proforge.de,DE,,,Management Consulting,industry not a fit (Management Consulting),csv,hot lead (old),1070
+netcloudmedizintechnik.at,Netcloud Medizintechnik AG,netcloudmedizintechnik.at,,,,Management Consulting,industry not a fit (Management Consulting),csv,,1071
+feinworks.com,Feinworks B.V.,feinworks.com,US,,,,outside DACH (country US),csv,,1072
+nexowerk.com,NexoWerk B.V.,nexowerk.com,US,,,Management Consulting,outside DACH (country US),csv,,1073
+sternsystems.io,SternSystems SA,sternsystems.io,CH,,,Consulting,industry not a fit (Consulting),csv,not interested 2024,1074
+bausense.de,BauSense GmbH,bausense.de,DE,35,35,Bau,industry not a fit (Bau),csv,hot lead (old),1084
+bytelink.com,ByteLink GmbH,bytelink.com,DE,870,870,,"too large (870, ICP is 10-500)",csv,wrong contact,1091
+blauforge.de,Blauforge GmbH,blauforge.de,DE,40,40,Online Shop,industry not a fit (Online Shop),csv,already has ISO?,1092 1208
+name:sternforge|DE,Sternforge UG (haftungsbeschränkt),sternforge.de,DE,20,20,Management Consulting,industry not a fit (Management Consulting),csv,call back Q1,302 1094
+kesselmind.io,Kesselmind GmbH & Co. KG,kesselmind.io,DE,12,12,Bau,industry not a fit (Bau),csv,not interested 2024,1101
+blaunova.cloud,Blaunova Inc.,blaunova.cloud,PL,25,25,Automotive Software,outside DACH (country PL),csv,,1104
+kernlogic.de,Kernlogic SE,kernlogic.de,DE,7,7,Computer Software,"too small (7, ICP is 10-500)",csv,hot lead (old),1107
+lumogrid.com,Lumogrid SAS,lumogrid.com,US,44,44,Financial Services,outside DACH (country US),csv,wrong contact,1108
+kernforge.de,KernForge UG (haftungsbeschränkt),kernforge.de,DE,415,415,Hochschule,industry not a fit (Hochschule),csv,not interested 2024,1109
+movisoft.ch,Movisoft Maschinenbau AG,movisoft.ch,CH,9,9,Softwareentwicklung,"too small (9, ICP is 10-500)",csv,hot lead (old),1110
+datasoft.de,Datasoft GmbH,datasoft.de,DE,9,9,Hospital & Health Care,industry not a fit (Hospital & Health Care),csv,,1111
+alpenpoint.com,Alpenpoint Inc.,alpenpoint.com,US,11,50,Software,outside DACH (country US),csv,not interested 2024,1113
+prismanova.de,PrismaNova SE,prismanova.de,DE,,,Financial Services,industry not a fit (Financial Services),csv,hot lead (old),1116
+feinlink.at,FeinLink GmbH,feinlink.at,AT,62,62,Online Shop,industry not a fit (Online Shop),csv,,1118
+bergsystems.de,Bergsystems GmbH,bergsystems.de,DE,,,Transport,industry not a fit (Transport),csv,hot lead (old),1126
+suedline.at,Südline UG (haftungsbeschränkt),suedline.at,AT,10,10,Bau,industry not a fit (Bau),csv,,1128
+mainsoft.io,MAINSOFT DIGITAL GMBH,mainsoft.io,DE,48,48,Consulting,industry not a fit (Consulting),csv,hot lead (old),1132
+prismamind.tech,Prismamind Inc.,prismamind.tech,GB,60,60,,outside DACH (country GB),csv,not interested 2024,1136
+feldwerk.com,Feldwerk Handel Sp. z o.o.,feldwerk.com,US,140,140,Marketing & Advertising,outside DACH (country US),csv,hot lead (old),1137
+wolfpath.com,Wolfpath SAS,wolfpath.com,FR,11,50,Einzelhandel,outside DACH (country FR),csv,call back Q1,1139
+verostack.de,Verostack AG,verostack.de,DE,11,50,Unternehmensberatung,industry not a fit (Unternehmensberatung),csv,hot lead (old),1140
+gruengrid.de,GrünGrid Automotive SE,gruengrid.de,DE,,,Bauwesen,industry not a fit (Bauwesen),csv,hot lead (old),1141
+suedpoint.de,SüdPoint GmbH,suedpoint.de,DE,14,14,Retail,industry not a fit (Retail),csv,call back Q1 | wrong contact,1142 2773
+feldsense.co.uk,Feldsense SAS,feldsense.co.uk,GB,75,75,Transport,outside DACH (country GB),csv,,1155
+datanova.de,Datanova SE,datanova.de,DE,,,Marketing,industry not a fit (Marketing),csv,,1157
+eichcloud.de,EichCloud GmbH,eichcloud.de,DE,5,5,Manufacturing,"too small (5, ICP is 10-500)",csv,hot lead (old),1158 2556
+kerntecautomotive.io,KernTec Automotive SE,kerntecautomotive.io,DE,5,5,,"too small (5, ICP is 10-500)",csv,call back Q1,1159
+feinpath.de,Feinpath Digital GmbH & Co. KG,feinpath.de,DE,6,6,Werbeagentur,industry not a fit (Werbeagentur),csv,already has ISO?,1160 2541
+mainworksanalytics.ch,Mainworks Analytics GmbH,mainworksanalytics.ch,CH,,,Retail,industry not a fit (Retail),csv,,1165
+nexocloud.ch,Nexocloud AG,nexocloud.ch,CH,30,30,Construction,industry not a fit (Construction),csv,already has ISO?,1175 2071
+elbforge.pl,ElbForge B.V.,elbforge.pl,PL,20,20,Bau,outside DACH (country PL),csv,wrong contact,1181
+fluxosense.cloud,Fluxosense SAS,fluxosense.cloud,PL,4,4,,outside DACH (country PL),csv,,1185
+rheincloud.at,Rheincloud Solutions Gmbh,rheincloud.at,AT,29,29,Hospital & Health Care,industry not a fit (Hospital & Health Care),csv,call back Q1,1186 2819
+bergforge.nl,BergForge Sp. z o.o.,bergforge.nl,NL,12,12,MedTech,outside DACH (country NL),csv,already has ISO?,1189 1983
+movilabs.com,Movilabs SAS,movilabs.com,US,60,60,Retail,outside DACH (country US),csv,,1191
+tektoforge.tech,Tektoforge Digital GmbH,tektoforge.tech,DE,,,Werbeagentur,industry not a fit (Werbeagentur),csv,already has ISO?,1193
+nordsofthandel.co.uk,Nordsoft Handel Inc.,nordsofthandel.co.uk,GB,60,60,software,outside DACH (country GB),csv,,1199 1754
+fluxosystems.de,Fluxosystems GmbH,fluxosystems.de,DE,5,5,Machinery,"too small (5, ICP is 10-500)",csv,already has ISO?,1205 1756
+autocorehandel.de,AUTOCORE HANDEL SE,autocorehandel.de,DE,11,50,Versicherung,industry not a fit (Versicherung),csv,,1209
+axiosoftsystemhaus.de,Axiosoft Systemhaus GmbH,axiosoftsystemhaus.de,DE,287,287,Consulting,industry not a fit (Consulting),csv,,1213
+feldware.de,FeldWare Gmbh,feldware.de,DE,34,34,Management Consulting,industry not a fit (Management Consulting),csv,wrong contact,1214 1998
+kraftsys.cloud,KraftSys SE,kraftsys.cloud,DE,755,755,IT/Software,"too large (755, ICP is 10-500)",csv,not interested 2024,1218
+prismabit.de,PrismaBit GMBH,prismabit.de,DE,7,7,MedTech,"too small (7, ICP is 10-500)",csv,,1222
+kesselnetsoftware.com,Kesselnet Software Sp. z o.o.,kesselnetsoftware.com,US,10,10,IT-Sicherheit,outside DACH (country US),csv,wrong contact,1223
+elbsense.at,Elbsense GmbH & Co. KG,elbsense.at,AT,,,Marketing,industry not a fit (Marketing),csv,,1226
+innonova.de,InnoNova UG (haftungsbeschränkt),innonova.de,DE,51,200,Marketing & Advertising,industry not a fit (Marketing & Advertising),csv,not interested 2024,1230
+isarline.co.uk,IsarLine SAS,isarline.co.uk,GB,200,200,Softwareentwicklung,outside DACH (country GB),csv,wrong contact,1231
+helltec.de,HellTec GmbH,helltec.de,DE,,,Banking,industry not a fit (Banking),csv,call back Q1,1233
+mainlabs.de,Mainlabs AG,mainlabs.de,DE,7,7,Retail,industry not a fit (Retail),csv,wrong contact,1235 2279
+rheincore.com,Rheincore B.V.,rheincore.com,US,51,200,Medizintechnik,outside DACH (country US),csv,hot lead (old),1236
+axiolink.de,AxioLink Bau GmbH & Co. KG,axiolink.de,DE,,,Online Shop,industry not a fit (Online Shop),csv,wrong contact,1242
+donaumind.nl,DonauMind Sp. z o.o.,donaumind.nl,NL,107,107,Software,outside DACH (country NL),csv,,1243
+smartware.de,Smartware GmbH,smartware.de,DE,10,10,Bau,industry not a fit (Bau),csv,hot lead (old),1244
+elbmind.io,ElbMind GmbH & Co. KG,elbmind.io,DE,6,6,Fahrzeugbau,"too small (6, ICP is 10-500)",csv,already has ISO?,1245
+varisystems.de,VariSystems UG (haftungsbeschränkt),varisystems.de,DE,9,9,Logistics,industry not a fit (Logistics),csv,wrong contact,1246
+neckarsofthandel.io,Neckarsoft Handel Ltd,neckarsofthandel.io,GB,16,16,software,outside DACH (country GB),csv,already has ISO? | wrong contact,1249 1329
+gruennet.de,GrünNet Consulting GmbH,gruennet.de,DE,5,5,IT/Software,"too small (5, ICP is 10-500)",csv,,1250
+netsyshandel.de,Netsys Handel UG (haftungsbeschränkt),netsyshandel.de,DE,89,89,Retail,industry not a fit (Retail),csv,wrong contact,1254
+quantnova.de,Quantnova AG,quantnova.de,DE,1054,1054,IT-Dienstleistungen,"too large (1054, ICP is 10-500)",csv,wrong contact,1260
+elbwave.fr,ElbWave B.V.,elbwave.fr,FR,60,60,Hochschule,outside DACH (country FR),csv,,1261
+talsys.co.uk,Talsys SAS,talsys.co.uk,GB,10,10,Bauwesen,outside DACH (country GB),csv,call back Q1,1263 2086
+prismastackitservice.at,PrismaStack IT-Service SE,prismastackitservice.at,AT,30,30,Construction,industry not a fit (Construction),csv,not interested 2024,1269
+cloudnova.de,CloudNova Analytics UG (haftungsbeschränkt),cloudnova.de,DE,7,7,IT Consulting,"too small (7, ICP is 10-500)",csv,,1272
+isartecsystemhaus.de,Isartec Systemhaus SE,isartecsystemhaus.de,DE,6,6,Automobilzulieferer,"too small (6, ICP is 10-500)",csv,call back Q1,1274
+medicore.com,Medicore Consulting Ltd,medicore.com,US,13,13,Manufacturing,outside DACH (country US),csv,,1276
+varimind.io,VariMind Sp. z o.o.,varimind.io,PL,23,23,software,outside DACH (country PL),csv,,1278
+isarsoft.fr,Isarsoft Inc.,isarsoft.fr,FR,16,16,Information Technology & Services,outside DACH (country FR),csv,,1282
+name:stahltecsoftware|??,StahlTec Software B.V.,stahltec.fr,FR,16,16,software,outside DACH (country FR),csv,hot lead (old),1197 1283
+neckarlogic.fr,NeckarLogic SAS,neckarlogic.fr,FR,11,50,Elektrotechnik,outside DACH (country FR),csv,call back Q1,1285
+sanustack.com,Sanustack UG (haftungsbeschränkt),sanustack.com,DE,,,Online Shop,industry not a fit (Online Shop),csv,already has ISO?,1286
+elbnova.de,Elbnova GmbH & Co. KG,elbnova.de,DE,90,90,Versicherung,industry not a fit (Versicherung),csv,,1301
+maindata.de,MainData AG,maindata.de,DE,63,63,Einzelhandel,industry not a fit (Einzelhandel),csv,not interested 2024,1302
+hellwerk.ch,Hellwerk GmbH,hellwerk.ch,CH,30,30,Bauwesen,industry not a fit (Bauwesen),csv,,1304
+cloudflowitservice.de,CloudFlow IT-Service UG (haftungsbeschränkt),cloudflowitservice.de,DE,6,6,Software Development,"too small (6, ICP is 10-500)",csv,wrong contact,1305 2337
+isarworks.cloud,Isarworks AG,isarworks.cloud,AT,13,13,Automotive Software,existing customer by name (Isarworks AG),csv,,1308
+verocore.com,Verocore GmbH & Co. KG,verocore.com,DE,76,76,Software,existing customer (Verocore GmbH & Co. KG),csv,wrong contact,1312 2314
+gruenware.cloud,GrünWare B.V.,gruenware.cloud,NL,,,IT/Software,outside DACH (country NL),csv,call back Q1,1317
+feldpointlogistik.com,Feldpoint Logistik GmbH,feldpointlogistik.com,AT,28,28,Einzelhandel,industry not a fit (Einzelhandel),csv,,1318
+sanugrid.com,Sanugrid Handel Ltd,sanugrid.com,US,270,270,Maschinenbau,outside DACH (country US),csv,wrong contact,1321 1712
+falksysautomotive.nl,FalkSys Automotive Inc.,falksysautomotive.nl,NL,109,109,Bau,outside DACH (country NL),csv,not interested 2024,1324
+alpenworks.co.uk,AlpenWorks Inc.,alpenworks.co.uk,GB,71,71,Automotive,outside DACH (country GB),csv,not interested 2024,1332
+smartlink.cloud,SmartLink AG,smartlink.cloud,DE,,,Logistik,industry not a fit (Logistik),csv,call back Q1,1334
+donausystems.de,DonauSystems GmbH,donausystems.de,DE,16,16,E-Commerce,industry not a fit (E-Commerce),csv,not interested 2024,1341
+kernlineautomotive.co.uk,Kernline Automotive Ltd,kernlineautomotive.co.uk,GB,40,40,Bauwesen,outside DACH (country GB),csv,,1343
+tektonova.fr,TektoNova Security Ltd,tektonova.fr,FR,37,37,Computer Software,outside DACH (country FR),csv,,1344
+rheinmind.ch,Rheinmind SA,rheinmind.ch,CH,55,55,Management Consulting,industry not a fit (Management Consulting),csv,,1345
+sternwerk.de,SternWerk SE,sternwerk.de,DE,11,50,Consulting,industry not a fit (Consulting),csv,already has ISO?,1346
+verosoft.at,Verosoft Maschinenbau GmbH & Co. KG,verosoft.at,AT,4,4,Retail,industry not a fit (Retail),csv,not interested 2024,1355
+holzcloudbau.tech,Holzcloud Bau B.V.,holzcloudbau.tech,PL,,,Automotive,outside DACH (country PL),csv,not interested 2024,1359
+klarwerkmaschinenbau.io,KLARWERK MASCHINENBAU LTD,klarwerkmaschinenbau.io,US,140,140,Automotive Software,outside DACH (country US),csv,,1361
+sterngrid.at,Sterngrid GmbH & Co. KG,sterngrid.at,AT,6,6,IT-Dienstleistungen,"too small (6, ICP is 10-500)",csv,,1362
+neckarflow.cloud,Neckarflow GmbH,neckarflow.cloud,DE,15,15,Bau,industry not a fit (Bau),csv,,1366
+nordsystems.at,NordSystems GmbH,nordsystems.at,AT,14,14,Bauwesen,industry not a fit (Bauwesen),csv,wrong contact,1368
+suedsysrobotics.de,Südsys Robotics GmbH,suedsysrobotics.de,DE,51,200,Bau,industry not a fit (Bau),csv,,1370
+lindepath.de,Lindepath GmbH,lindepath.de,DE,5,5,IT-Dienstleistungen,"too small (5, ICP is 10-500)",csv,,1373
+sanuworksconsulting.io,SanuWorks Consulting GmbH,sanuworksconsulting.io,DE,51,200,Hospital & Health Care,industry not a fit (Hospital & Health Care),csv,,1376
+bergline.at,BergLine GmbH,bergline.at,AT,,,Software,existing customer (BergLine GmbH),csv,not interested 2024,1378
+spreelogic.at,SpreeLogic SE,spreelogic.at,,70,70,software,existing customer (SpreeLogic SE),csv,,1379
+feinlogic.at,FeinLogic GmbH & Co. KG,feinlogic.at,AT,11,50,Marketing & Advertising,industry not a fit (Marketing & Advertising),csv,,1388
+feldsense.io,FeldSense B.V.,feldsense.io,GB,68,68,Softwareentwicklung,outside DACH (country GB),csv,,1392
+prismasense.de,PRISMASENSE AG,prismasense.de,DE,158,158,Versicherung,industry not a fit (Versicherung),csv,already has ISO?,1399
+moviforge.de,Moviforge GmbH,moviforge.de,DE,8,8,Manufacturing,"too small (8, ICP is 10-500)",csv,already has ISO?,1400
+verologic.de,VeroLogic AG,verologic.de,DE,11,50,Management Consulting,industry not a fit (Management Consulting),csv,wrong contact,1403
+gruenlink.de,Grünlink UG (haftungsbeschränkt),gruenlink.de,DE,1,10,Banking,industry not a fit (Banking),csv,wrong contact,1407 1870
+codemind.de,CodeMind Handel GmbH,codemind.de,DE,11,50,Online Shop,industry not a fit (Online Shop),csv,hot lead (old),1409
+netsoft.de,NetSoft GmbH,netsoft.de,DE,96,96,Digitalagentur,industry not a fit (Digitalagentur),csv,,1415 1929
+elbcorehandel.fr,ElbCore Handel Ltd,elbcorehandel.fr,FR,,,Bau,outside DACH (country FR),csv,not interested 2024,1417
+falksystems.cloud,FalkSystems SE,falksystems.cloud,DE,1,10,Hochschule,industry not a fit (Hochschule),csv,wrong contact,1420
+holzwerk.fr,Holzwerk Ltd,holzwerk.fr,FR,21,21,Software,outside DACH (country FR),csv,hot lead (old),1421
+tektosoft.nl,Tektosoft Sp. z o.o.,tektosoft.nl,NL,10,10,Banking,outside DACH (country NL),csv,not interested 2024,1422
+innobit.tech,Innobit GmbH,innobit.tech,DE,6,6,IT-Sicherheit,"too small (6, ICP is 10-500)",csv,call back Q1,1423
+nexologic.com,Nexologic Consulting B.V.,nexologic.com,US,,,Softwareentwicklung,outside DACH (country US),csv,,1428
+donauline.de,Donauline GmbH,donauline.de,DE,6,6,IT,"too small (6, ICP is 10-500)",csv,already has ISO?,1430
+codepointsolutions.de,Codepoint Solutions GmbH,codepointsolutions.de,DE,6,6,Software Development,"too small (6, ICP is 10-500)",csv,call back Q1,1432
+nordpoint.fr,Nordpoint IT-Service Inc.,nordpoint.fr,FR,99,99,Electronics,outside DACH (country FR),csv,wrong contact,1434 1728
+medigrid.com,Medigrid B.V.,medigrid.com,FR,,,Computer Software,outside DACH (country FR),csv,,1435
+axiosysmedia.tech,AxioSys Media GmbH,axiosysmedia.tech,DE,50,50,IT/Software,existing customer (AxioSys Media GmbH),csv,,1438
+lumobase.de,Lumobase Gmbh & Co. KG,lumobase.de,DE,28,28,Einzelhandel,industry not a fit (Einzelhandel),csv,wrong contact,1458 2658
+rheinworks.de,Rheinworks SE,rheinworks.de,DE,3,3,Software Development,"too small (3, ICP is 10-500)",csv,wrong contact,1460
+bausoft.at,Bausoft Systemhaus GmbH,bausoft.at,AT,45,45,Werbeagentur,industry not a fit (Werbeagentur),csv,hot lead (old),1461
+verosys.com,VeroSys Sp. z o.o.,verosys.com,PL,34,34,Construction,outside DACH (country PL),csv,already has ISO?,1463
+codestack.at,Codestack UG (haftungsbeschränkt),codestack.at,AT,19,19,Banking,industry not a fit (Banking),csv,already has ISO?,1464
+spreesys.fr,Spreesys B.V.,spreesys.fr,FR,,,SaaS,outside DACH (country FR),csv,call back Q1,1465
+cloudtec.at,CLOUDTEC UG (HAFTUNGSBESCHRÄNKT),cloudtec.at,AT,21,21,Krankenhaus,industry not a fit (Krankenhaus),csv,wrong contact,1470
+alpenforge.at,Alpenforge Medizintechnik GmbH & Co. KG,alpenforge.at,AT,38,38,Management Consulting,industry not a fit (Management Consulting),csv,hot lead (old),1473 2817
+hellline.de,Hellline GmbH,hellline.de,DE,208,208,Consulting,industry not a fit (Consulting),csv,hot lead (old),1475
+glaspath.tech,GlasPath UG (haftungsbeschränkt),glaspath.tech,DE,564,564,,"too large (564, ICP is 10-500)",csv,already has ISO?,1477
+prohub.fr,ProHub B.V.,prohub.fr,FR,101,101,Digitalagentur,outside DACH (country FR),csv,,1483
+datawaverobotics.de,DataWave Robotics SE,datawaverobotics.de,DE,139,139,Hospital & Health Care,industry not a fit (Hospital & Health Care),csv,,1487
+fluxohub.tech,FluxoHub Inc.,fluxohub.tech,FR,13,13,IT-Sicherheit,outside DACH (country FR),csv,wrong contact,1488
+birksoft.com,Birksoft UG (haftungsbeschränkt),birksoft.com,DE,1,1,,"too small (1, ICP is 10-500)",csv,hot lead (old),1490
+axiosystems.de,Axiosystems AG,axiosystems.de,DE,5,5,Financial Software,"too small (5, ICP is 10-500)",csv,wrong contact,1492
+bergstack.at,BergStack Consulting GmbH,bergstack.at,AT,,,Digitalagentur,industry not a fit (Digitalagentur),csv,already has ISO?,1495
+sanudata.io,SanuData Bau GmbH,sanudata.io,DE,20,20,Werbeagentur,industry not a fit (Werbeagentur),csv,not interested 2024,1502
+innostack.cloud,InnoStack Sp. z o.o.,innostack.cloud,US,339,339,Pflege,outside DACH (country US),csv,,1510
+kesselsense.de,KesselSense GmbH,kesselsense.de,DE,824,824,Werbeagentur,industry not a fit (Werbeagentur),csv,,1511
+sternforge.nl,Sternforge Solutions Inc.,sternforge.nl,NL,12,12,Automotive,outside DACH (country NL),csv,wrong contact,1519
+donaumindhandel.co.uk,DONAUMIND HANDEL SP. Z O.O.,donaumindhandel.co.uk,GB,1,10,Information Technology & Services,outside DACH (country GB),csv,already has ISO?,1520
+nordsystems.de,Nordsystems GmbH & Co. KG,nordsystems.de,DE,5,5,Krankenhaus,industry not a fit (Krankenhaus),csv,,1521
+spreeworks.de,Spreeworks GmbH & Co. KG,spreeworks.de,DE,35,35,Werbeagentur,industry not a fit (Werbeagentur),csv,,1529
+holzbase.de,Holzbase GmbH,holzbase.de,DE,3,3,Computer Software,"too small (3, ICP is 10-500)",csv,,1534 2327
+feinnova.de,Feinnova GmbH,feinnova.de,DE,,,Construction,industry not a fit (Construction),csv,already has ISO?,1535
+alpenline.de,Alpenline GmbH,alpenline.de,DE,607,607,IT-Dienstleistungen,"too large (607, ICP is 10-500)",csv,call back Q1,1540
+alpenware.cloud,Alpenware GmbH,alpenware.cloud,DE,12,12,Construction,industry not a fit (Construction),csv,,1541
+lumobit.com,Lumobit Sp. z o.o.,lumobit.com,PL,18,18,IT Consulting,outside DACH (country PL),csv,wrong contact,1544
+gruenware.com,GRÜNWARE INC.,gruenware.com,US,28,28,Medical Devices,outside DACH (country US),csv,,1548
+eichsystems.de,Eichsystems GmbH,eichsystems.de,DE,5,5,,"too small (5, ICP is 10-500)",csv,hot lead (old),1551
+donaugridbau.tech,Donaugrid Bau Inc.,donaugridbau.tech,US,51,200,Automobilzulieferer,outside DACH (country US),csv,,1554
+kernworks.io,Kernworks GmbH,kernworks.io,DE,12,12,Computer Software,existing customer (Kernworks GmbH),csv,wrong contact,1557
+netsystemsmedizintechnik.de,Netsystems Medizintechnik SE,netsystemsmedizintechnik.de,DE,18,18,Unternehmensberatung,industry not a fit (Unternehmensberatung),csv,wrong contact,1561 1563
+helllinesolutions.com,HellLine Solutions Sp. z o.o.,helllinesolutions.com,US,14,14,software,outside DACH (country US),csv,hot lead (old),1562
+nordforgedigital.de,Nordforge Digital GmbH,nordforgedigital.de,DE,7,7,Information Technology & Services,"too small (7, ICP is 10-500)",csv,,1569
+stahlgridtechnologies.at,Stahlgrid Technologies GmbH & Co. KG,stahlgridtechnologies.at,AT,149,149,Retail,industry not a fit (Retail),csv,,1570
+ismscloud.de,ISMS Cloud GmbH,ismscloud.de,DE,59,59,Softwareentwicklung,competitor (ISMS Cloud GmbH),csv,,1572
+moviwerk.fr,Moviwerk Inc.,moviwerk.fr,FR,,,Machinery,outside DACH (country FR),csv,,1576
+birkcloud.de,BirkCloud GmbH,birkcloud.de,DE,34,34,Medical Devices,existing customer (BirkCloud),csv,already has ISO?,1580
+elblink.com,Elblink Consulting Sp. z o.o.,elblink.com,NL,20,20,Automotive,outside DACH (country NL),csv,,1584
+feldworksengineering.com,FeldWorks Engineering Ltd,feldworksengineering.com,PL,,,Information Technology & Services,outside DACH (country PL),csv,,1587
+kesselflow.de,Kesselflow AG,kesselflow.de,DE,84,84,Online Shop,industry not a fit (Online Shop),csv,hot lead (old),1588
+isarwerksoftware.co.uk,Isarwerk Software SAS,isarwerksoftware.co.uk,GB,13,13,Softwareentwicklung,outside DACH (country GB),csv,call back Q1,1589
+sanubase.co.uk,Sanubase B.V.,sanubase.co.uk,GB,,,Systemhaus,outside DACH (country GB),csv,wrong contact,1593
+kraftwerk.de,Kraftwerk AG,kraftwerk.de,DE,31,31,Digitalagentur,industry not a fit (Digitalagentur),csv,,1603
+elbhub.de,Elbhub Security AG,elbhub.de,,11,11,Logistics,industry not a fit (Logistics),csv,,1608
+quantmind.com,Quantmind GmbH & Co. KG,quantmind.com,DE,1,10,Hospital & Health Care,industry not a fit (Hospital & Health Care),csv,call back Q1,1612
+alpenbase.com,AlpenBase GmbH & Co. KG,alpenbase.com,DE,,,Hospital & Health Care,industry not a fit (Hospital & Health Care),csv,,1618
+spreedata.ch,Spreedata AG,spreedata.ch,CH,4,4,Fintech / Software,"too small (4, ICP is 10-500)",csv,not interested 2024,1621
+neckarware.co.uk,NeckarWare Bau Sp. z o.o.,neckarware.co.uk,GB,59,59,Medical Devices,outside DACH (country GB),csv,not interested 2024,1628
+logiwave.io,LogiWave GmbH,logiwave.io,CH,7,7,Systemhaus,"too small (7, ICP is 10-500)",csv,,1630
+kraftdata.ch,Kraftdata SA,kraftdata.ch,CH,160,160,Werbeagentur,industry not a fit (Werbeagentur),csv,not interested 2024,1637
+varicoresystemhaus.ch,VariCore Systemhaus AG,varicoresystemhaus.ch,CH,,,Werbeagentur,industry not a fit (Werbeagentur),csv,hot lead (old),1639
+medisys.io,MediSys Inc.,medisys.io,FR,5,5,IT,outside DACH (country FR),csv,already has ISO?,1641
+lumoflowconsulting.io,Lumoflow Consulting SAS,lumoflowconsulting.io,GB,6,6,Computer Software,outside DACH (country GB),csv,,1642
+tektostack.at,TektoStack Maschinenbau AG,tektostack.at,AT,52,52,Construction,industry not a fit (Construction),csv,,1646
+rheinmindhandel.de,Rheinmind Handel SE,rheinmindhandel.de,DE,39,39,Management Consulting,industry not a fit (Management Consulting),csv,already has ISO?,1653
+nexolinkhandel.de,Nexolink Handel AG,nexolinkhandel.de,DE,,,Online Shop,industry not a fit (Online Shop),csv,,1654
+holzstack.nl,Holzstack SAS,holzstack.nl,NL,,,IT-Dienstleistungen,outside DACH (country NL),csv,,1655
+sanunova.io,Sanunova SE,sanunova.io,DE,51,200,Management Consulting,industry not a fit (Management Consulting),csv,,1659
+medicore.co.uk,Medicore Systemhaus Inc.,medicore.co.uk,GB,14,14,Machinery,outside DACH (country GB),csv,hot lead (old),1661
+sanustack.ch,SanuStack AG,sanustack.ch,CH,24,24,Werbeagentur,industry not a fit (Werbeagentur),csv,not interested 2024,1665
+werksystems.de,WerkSystems GmbH & Co. KG,werksystems.de,DE,8,8,Retail,industry not a fit (Retail),csv,not interested 2024,1666
+feinsense.de,Feinsense UG (haftungsbeschränkt),feinsense.de,DE,7,7,Software,"too small (7, ICP is 10-500)",csv,not interested 2024,1669
+logilink.de,LogiLink GmbH & Co. KG,logilink.de,DE,4,4,,"too small (4, ICP is 10-500)",csv,,1673
+innodata.cloud,Innodata SAS,innodata.cloud,GB,11,11,Medizintechnik,outside DACH (country GB),csv,,1675
+bergdataitservice.com,Bergdata IT-Service GmbH & Co. KG,bergdataitservice.com,DE,11,50,Online Shop,industry not a fit (Online Shop),csv,,1676
+mainnetmedizintechnik.de,Mainnet Medizintechnik GMBH & Co. KG,mainnetmedizintechnik.de,DE,38,38,Financial Services,industry not a fit (Financial Services),csv,,1678
+fluxowavesolutions.de,Fluxowave Solutions GmbH,fluxowavesolutions.de,DE,11,50,Maschinenbau,existing customer by name (Fluxowave Solutions GmbH),csv,,1681
+mediwerkconsulting.cloud,Mediwerk Consulting GmbH,mediwerkconsulting.cloud,DE,6,6,SaaS,"too small (6, ICP is 10-500)",csv,,1682
+innomind.at,Innomind GmbH,innomind.at,AT,7,7,Softwareentwicklung,"too small (7, ICP is 10-500)",csv,not interested 2024,1690
+sanusense.io,Sanusense GmbH & Co. KG,sanusense.io,DE,2,2,Automobilzulieferer,"too small (2, ICP is 10-500)",csv,,1695
+quanttec.cloud,Quanttec GmbH,quanttec.cloud,DE,56,56,Pflege,industry not a fit (Pflege),csv,wrong contact,1697
+bytesys.de,Bytesys UG (haftungsbeschränkt),bytesys.de,DE,7,7,Computer Software,"too small (7, ICP is 10-500)",csv,not interested 2024,1702
+hofwaremedizintechnik.tech,HOFWARE MEDIZINTECHNIK SAS,hofwaremedizintechnik.tech,FR,464,464,Software Development,outside DACH (country FR),csv,,1703
+elbcore.de,ElbCore GmbH,elbcore.de,DE,13,13,Unternehmensberatung,industry not a fit (Unternehmensberatung),csv,,1704
+elbnova.com,ElbNova GmbH,elbnova.com,DE,25,25,E-Commerce,industry not a fit (E-Commerce),csv,hot lead (old),1715
+sanulabsdigital.de,Sanulabs Digital GmbH,sanulabsdigital.de,DE,6,6,software,"too small (6, ICP is 10-500)",csv,,1719
+feinlink.de,FeinLink SE,feinlink.de,DE,8,8,IT Services,"too small (8, ICP is 10-500)",csv,,1722
+bergdata.ch,Bergdata AG,bergdata.ch,CH,3,3,,"too small (3, ICP is 10-500)",csv,wrong contact,1734
+hofforge.co.uk,Hofforge SAS,hofforge.co.uk,GB,12,12,Medizintechnik,outside DACH (country GB),csv,,1735
+klarhub.de,Klarhub GMBH,klarhub.de,DE,11,11,Consulting,industry not a fit (Consulting),csv,,1738
+codemind.at,Codemind GmbH & Co. KG,codemind.at,AT,65,65,Computer Software,existing customer by name (Codemind GmbH & Co. KG),csv,wrong contact,1740
+spreeforge.at,SpreeForge GmbH,spreeforge.at,AT,,,Pflege,industry not a fit (Pflege),csv,already has ISO?,1747
+veromindtechnologies.de,VeroMind Technologies AG,veromindtechnologies.de,DE,8,8,Werbeagentur,industry not a fit (Werbeagentur),csv,hot lead (old),1752
+elbflow.co.uk,ElbFlow Sp. z o.o.,elbflow.co.uk,GB,,,Medical Devices,outside DACH (country GB),csv,,1755
+prowerk.at,ProWerk GmbH & Co. KG,prowerk.at,AT,381,381,Transport,industry not a fit (Transport),csv,,1759
+cloudmind.com,Cloudmind SAS,cloudmind.com,US,282,282,Softwareentwicklung,outside DACH (country US),csv,not interested 2024,1760
+datapoint.tech,DataPoint AG,datapoint.tech,DE,94,94,Bauwesen,industry not a fit (Bauwesen),csv,,1761
+klarstacksecurity.de,KlarStack Security SE,klarstacksecurity.de,DE,237,237,Unternehmensberatung,industry not a fit (Unternehmensberatung),csv,,1762
+axiologicautomotive.de,AxioLogic Automotive GmbH,axiologicautomotive.de,DE,301,301,E-Commerce,industry not a fit (E-Commerce),csv,hot lead (old),1763
+klardata.de,Klardata GmbH,klardata.de,DE,51,200,Digitalagentur,industry not a fit (Digitalagentur),csv,,1767
+prismalink.com,Prismalink Ltd,prismalink.com,US,60,60,,outside DACH (country US),csv,not interested 2024,1768
+name:blauworks|DE,Blauworks GmbH & Co. KG,blauworks.de,DE,25,25,FinTech,existing customer (Blauworks GmbH & Co. KG),csv,,30 1771
+kesselnetmedizintechnik.ch,KesselNet Medizintechnik AG,kesselnetmedizintechnik.ch,CH,51,200,Bauwesen,industry not a fit (Bauwesen),csv,hot lead (old),1774
+quantbit.com,Quantbit Digital GmbH,quantbit.com,DE,11,50,E-Commerce,industry not a fit (E-Commerce),csv,,1775
+blautec.tech,BlauTec Robotics SAS,blautec.tech,FR,31,31,,outside DACH (country FR),csv,call back Q1,1777
+spreepath.de,SpreePath GmbH,spreepath.de,DE,20,20,Unternehmensberatung,industry not a fit (Unternehmensberatung),csv,,1783
+mainhub.pl,Mainhub SAS,mainhub.pl,PL,21,21,Softwareentwicklung,outside DACH (country PL),csv,,1784
+klarnet.io,KlarNet Automotive UG (haftungsbeschränkt),klarnet.io,DE,4,4,Fahrzeugbau,"too small (4, ICP is 10-500)",csv,not interested 2024,1788
+werktec.co.uk,WerkTec B.V.,werktec.co.uk,GB,,,Maschinenbau,outside DACH (country GB),csv,hot lead (old),1791
+logipath.tech,Logipath GmbH & Co. KG,logipath.tech,DE,152,152,Digitalagentur,industry not a fit (Digitalagentur),csv,,1792
+hellbit.de,HellBit IT-Service AG,hellbit.de,DE,,,Logistik,industry not a fit (Logistik),csv,,1799
+protec.fr,Protec Inc.,protec.fr,FR,,,Bauwesen,outside DACH (country FR),csv,hot lead (old),1806
+mediflow.com,MEDIFLOW B.V.,mediflow.com,US,,,Financial Software,outside DACH (country US),csv,call back Q1,1807
+logilogicbau.at,Logilogic Bau UG (haftungsbeschränkt),logilogicbau.at,AT,102,102,Transport,industry not a fit (Transport),csv,,1811
+birkpathhealth.io,Birkpath Health B.V.,birkpathhealth.io,NL,77,77,Financial Software,outside DACH (country NL),csv,not interested 2024,1813
+lindecore.de,LindeCore AG,lindecore.de,DE,13,13,IT,existing customer (LindeCore AG),csv,not interested 2024,1815
+sternlogicsolutions.io,STERNLOGIC SOLUTIONS GMBH,sternlogicsolutions.io,DE,50,50,Logistik,industry not a fit (Logistik),csv,,1817
+autoworks.de,Autoworks GmbH,autoworks.de,DE,,,Transport,industry not a fit (Transport),csv,,1821
+hofgrid.de,HofGrid SE,hofgrid.de,DE,,,Bau,industry not a fit (Bau),csv,,1822
+donausystemssecurity.pl,DonauSystems Security SAS,donausystemssecurity.pl,PL,51,200,Softwareentwicklung,outside DACH (country PL),csv,wrong contact,1829
+kernpoint.cloud,KernPoint SA,kernpoint.cloud,CH,9,9,IT/Software,"too small (9, ICP is 10-500)",csv,already has ISO?,1834
+bytestack.fr,Bytestack Sp. z o.o.,bytestack.fr,FR,1,10,E-Commerce,outside DACH (country FR),csv,,1838
+stahlforge.fr,StahlForge SAS,stahlforge.fr,FR,104,104,Manufacturing,outside DACH (country FR),csv,call back Q1,1842
+name:rheinmind|DE,RheinMind GmbH & Co. KG,rheinmind.com,DE,17,17,Online Shop,industry not a fit (Online Shop),csv,call back Q1 | not interested 2024,783 1843
+rheinlink.fr,Rheinlink SAS,rheinlink.fr,FR,7,7,Machinery,outside DACH (country FR),csv,hot lead (old),1845
+tektocloudconsulting.io,TektoCloud Consulting AG,tektocloudconsulting.io,DE,,,Online Shop,industry not a fit (Online Shop),csv,hot lead (old),1849
+lumostack.io,Lumostack Inc.,lumostack.io,NL,,,Information Technology & Services,outside DACH (country NL),csv,,1862
+donaustack.de,DonauStack UG (haftungsbeschränkt),donaustack.de,DE,104,104,Bauwesen,industry not a fit (Bauwesen),csv,hot lead (old),1882 1959
+isarstack.de,Isarstack GMBH,isarstack.de,DE,5,5,Medizintechnik,"too small (5, ICP is 10-500)",csv,,1888
+werkforge.io,WerkForge Sp. z o.o.,werkforge.io,PL,30,30,Industrial Automation,outside DACH (country PL),csv,hot lead (old),1891
+talforge.cloud,Talforge AG,talforge.cloud,DE,80,80,Banking,industry not a fit (Banking),csv,,1892
+nordline.tech,Nordline GmbH,nordline.tech,AT,80,80,Management Consulting,industry not a fit (Management Consulting),csv,,1895
+taldata.nl,Taldata IT-Service Ltd,taldata.nl,NL,51,200,,outside DACH (country NL),csv,wrong contact,1903
+rheinwave.tech,RheinWave UG (haftungsbeschränkt),rheinwave.tech,DE,239,239,Construction,industry not a fit (Construction),csv,,1908
+prismaware.de,PrismaWare GmbH,prismaware.de,DE,113,113,Online Shop,industry not a fit (Online Shop),csv,,1910
+codebit.de,Codebit Systemhaus GmbH,codebit.de,DE,25,25,Banking,industry not a fit (Banking),csv,already has ISO?,1912
+rheinworksautomotive.de,RheinWorks Automotive GmbH,rheinworksautomotive.de,DE,30,30,Online Shop,industry not a fit (Online Shop),csv,hot lead (old),1917
+autodata.com,AutoData UG (haftungsbeschränkt),autodata.com,DE,4,4,Elektrotechnik,existing customer (AutoData),csv,already has ISO?,1918
+sanusoftdigital.de,Sanusoft Digital AG,sanusoftdigital.de,DE,8,8,Medizintechnik,"too small (8, ICP is 10-500)",csv,wrong contact,1920
+autostack.de,AutoStack Bau GmbH & Co. KG,autostack.de,DE,11,50,Online Shop,industry not a fit (Online Shop),csv,not interested 2024,1924
+mainwerk.de,MainWerk GmbH,mainwerk.de,DE,,,Banking,industry not a fit (Banking),csv,,1931
+rheinwerk.de,Rheinwerk Health GmbH & Co. KG,rheinwerk.de,DE,5,5,Maschinenbau,"too small (5, ICP is 10-500)",csv,hot lead (old),1934
+medigrid.pl,Medigrid Engineering Inc.,medigrid.pl,PL,21,21,Unternehmensberatung,outside DACH (country PL),csv,,1944
+bergsoft.de,BergSoft UG (haftungsbeschränkt),bergsoft.de,DE,12,12,Marketing,industry not a fit (Marketing),csv,hot lead (old),1949
+name:wolfstackanalytics|DE,WolfStack Analytics Gmbh,wolfstack.de,DE,7,7,Computer & Network Security,"too small (7, ICP is 10-500)",csv,,674 1950
+logiforge.ch,Logiforge AG,logiforge.ch,CH,7,7,Information Technology & Services,"too small (7, ICP is 10-500)",csv,wrong contact,1956
+werklinetechnologies.ch,Werkline Technologies AG,werklinetechnologies.ch,CH,74,74,Online Shop,industry not a fit (Online Shop),csv,already has ISO?,1960
+birknet.nl,Birknet B.V.,birknet.nl,NL,40,40,IT/Software,outside DACH (country NL),csv,already has ISO?,1964
+datacorerobotics.at,Datacore Robotics GmbH,datacorerobotics.at,AT,115,115,Unternehmensberatung,industry not a fit (Unternehmensberatung),csv,,1965
+quantnetmedia.co.uk,QuantNet Media B.V.,quantnetmedia.co.uk,GB,10,10,Automotive,outside DACH (country GB),csv,already has ISO?,1969
+byteline.ch,Byteline GmbH,byteline.ch,CH,43,43,Bauwesen,industry not a fit (Bauwesen),csv,already has ISO?,1970
+innologic.de,InnoLogic Engineering UG (haftungsbeschränkt),innologic.de,DE,15,15,Management Consulting,industry not a fit (Management Consulting),csv,,1973
+bergwave.cloud,Bergwave Logistik GmbH,bergwave.cloud,DE,9,9,Medizintechnik,"too small (9, ICP is 10-500)",csv,not interested 2024,1977
+hofcore.de,HofCore GmbH & Co. KG,hofcore.de,DE,90,90,Pflege,industry not a fit (Pflege),csv,not interested 2024,1980
+feldsensemaschinenbau.io,FELDSENSE MASCHINENBAU GMBH,feldsensemaschinenbau.io,DE,6,6,Maschinenbau,"too small (6, ICP is 10-500)",csv,,1989
+blaulink.io,Blaulink SE,blaulink.io,DE,72,72,E-Commerce,industry not a fit (E-Commerce),csv,wrong contact,1997
+bergsoftsoftware.cloud,BergSoft Software B.V.,bergsoftsoftware.cloud,FR,51,200,Construction,outside DACH (country FR),csv,wrong contact,2001
+stahlpath.at,StahlPath GmbH,stahlpath.at,AT,53,53,Medical Devices,existing customer by name (Stahlpath GmbH & Co. KG),csv,,2002 2937
+klarworks.co.uk,Klarworks Ltd,klarworks.co.uk,GB,,,SaaS,outside DACH (country GB),csv,,2007
+medilogic.ch,Medilogic SA,medilogic.ch,CH,,,Construction,industry not a fit (Construction),csv,wrong contact,2009
+kerncore.de,Kerncore AG,kerncore.de,,7,7,IT Services,"too small (7, ICP is 10-500)",csv,,2013
+lumotec.de,Lumotec SE,lumotec.de,,8,8,Manufacturing,"too small (8, ICP is 10-500)",csv,hot lead (old),2016
+donauwerk.de,Donauwerk SE,donauwerk.de,DE,14,14,Consulting,industry not a fit (Consulting),csv,,2023
+medinova.pl,MediNova SAS,medinova.pl,PL,24,24,Fintech / Software,outside DACH (country PL),csv,hot lead (old),2025
+werknet.co.uk,WerkNet Engineering B.V.,werknet.co.uk,GB,19,19,Online Shop,outside DACH (country GB),csv,,2027
+glastec.de,Glastec UG (haftungsbeschränkt),glastec.de,DE,51,200,Elektrotechnik,existing customer (Glastec),csv,not interested 2024,2028
+hellhubsolutions.com,HellHub Solutions GmbH,hellhubsolutions.com,DE,24,24,Bau,industry not a fit (Bau),csv,,2032
+stahllabs.de,StahlLabs UG (haftungsbeschränkt),stahllabs.de,DE,3,3,Medizintechnik,"too small (3, ICP is 10-500)",csv,,2034
+dataforge.co.uk,Dataforge B.V.,dataforge.co.uk,GB,,,Machinery,outside DACH (country GB),csv,call back Q1,2038
+kesselline.de,Kesselline AG,kesselline.de,DE,6,6,Marketing & Advertising,industry not a fit (Marketing & Advertising),csv,wrong contact,2041
+nexosys.com,Nexosys Technologies Inc.,nexosys.com,NL,,,Consulting,outside DACH (country NL),csv,,2042
+hofgrid.io,Hofgrid GmbH,hofgrid.io,DE,35,35,Digitalagentur,industry not a fit (Digitalagentur),csv,already has ISO?,2043
+nordmind.de,Nordmind GmbH,nordmind.de,DE,18,18,Construction,industry not a fit (Construction),csv,,2045
+bergcorebau.de,BERGCORE BAU GMBH & CO. KG,bergcorebau.de,DE,6,6,,"too small (6, ICP is 10-500)",csv,call back Q1,2049
+brandttec.cloud,BrandtTec GmbH,brandttec.cloud,DE,22,22,Industrial Automation,existing customer (BrandtTec),csv,,2050
+wolfnovamedizintechnik.de,WOLFNOVA MEDIZINTECHNIK UG (HAFTUNGSBESCHRÄNKT),wolfnovamedizintechnik.de,DE,,,Management Consulting,industry not a fit (Management Consulting),csv,,2052 2115
+birktec.co.uk,BIRKTEC B.V.,birktec.co.uk,GB,91,91,,outside DACH (country GB),csv,,2054
+feinline.cloud,Feinline GmbH,feinline.cloud,AT,3,3,Fahrzeugbau,"too small (3, ICP is 10-500)",csv,,2059 2172
+blaucore.at,BlauCore GmbH,blaucore.at,AT,379,379,Einzelhandel,industry not a fit (Einzelhandel),csv,hot lead (old),2061 2552
+tallogic.cloud,Tallogic Systemhaus Ltd,tallogic.cloud,US,5,5,FinTech,outside DACH (country US),csv,,2069
+kraftforgetechnologies.pl,KRAFTFORGE TECHNOLOGIES SAS,kraftforgetechnologies.pl,PL,,,Financial Software,outside DACH (country PL),csv,hot lead (old),2072
+alpensense.io,ALPENSENSE GMBH & CO. KG,alpensense.io,DE,51,51,Retail,industry not a fit (Retail),csv,hot lead (old),2076
+stahlpath.de,Stahlpath GmbH & Co. KG,stahlpath.de,DE,15,15,Manufacturing,existing customer by name (Stahlpath GmbH & Co. KG),csv,not interested 2024,2077
+sanupoint.co.uk,Sanupoint Engineering Inc.,sanupoint.co.uk,GB,6,6,,outside DACH (country GB),csv,not interested 2024,2084
+prologic.de,Prologic UG (haftungsbeschränkt),prologic.de,DE,32,32,Education,industry not a fit (Education),csv,already has ISO?,2089
+blausysmedia.io,Blausys Media GmbH,blausysmedia.io,DE,82,82,Versicherung,industry not a fit (Versicherung),csv,call back Q1,2090
+falkware.fr,Falkware Inc.,falkware.fr,,26,26,Management Consulting,industry not a fit (Management Consulting),csv,,2091
+stahlbase.io,Stahlbase GmbH & Co. KG,stahlbase.io,DE,21,21,Bau,industry not a fit (Bau),csv,,2093
+feinpoint.de,Feinpoint GmbH,feinpoint.de,DE,134,134,Bau,industry not a fit (Bau),csv,hot lead (old),2094
+sternstack.cloud,Sternstack GmbH,sternstack.cloud,DE,,,Bauwesen,industry not a fit (Bauwesen),csv,,2107
+bausystems.de,Bausystems SE,bausystems.de,DE,8,8,IT Services,existing customer (Bausystems SE),csv,call back Q1,2109
+isarbaseautomotive.de,IsarBase Automotive AG,isarbaseautomotive.de,DE,,,,existing customer (IsarBase Automotive AG),csv,,2112
+varisoft.de,VariSoft GmbH,varisoft.de,DE,75,75,Hospital & Health Care,industry not a fit (Hospital & Health Care),csv,hot lead (old),2113
+hellmind.de,Hellmind Automotive GmbH,hellmind.de,DE,3,3,,"too small (3, ICP is 10-500)",csv,not interested 2024,2116
+fluxoline.nl,FluxoLine SAS,fluxoline.nl,NL,37,37,Automotive Software,outside DACH (country NL),csv,not interested 2024,2118
+sanupath.de,Sanupath Software UG (haftungsbeschränkt),sanupath.de,DE,8,8,Transport,industry not a fit (Transport),csv,,2124
+feldstack.de,Feldstack GmbH & Co. KG,feldstack.de,DE,5,5,Computer Software,"too small (5, ICP is 10-500)",csv,hot lead (old),2129
+feinlabs.de,Feinlabs GmbH,feinlabs.de,DE,11,11,Financial Services,industry not a fit (Financial Services),csv,not interested 2024,2134
+neckarworks.io,Neckarworks Handel SAS,neckarworks.io,GB,3,3,Logistics,outside DACH (country GB),csv,,2136
+tektoware.de,Tektoware Technologies GmbH,tektoware.de,DE,501,1000,Systemhaus,existing customer (Tektoware Technologies GmbH),csv,,2139
+lindecoresoftware.tech,Lindecore Software UG (haftungsbeschränkt),lindecoresoftware.tech,DE,,,SaaS,existing customer (Lindecore Software UG (haftungsbeschränkt)),csv,,2146
+brandtworksdigital.at,Brandtworks Digital AG,brandtworksdigital.at,AT,80,80,Logistik,industry not a fit (Logistik),csv,call back Q1,2152
+falknova.tech,FALKNOVA HANDEL GMBH,falknova.tech,DE,9,9,IT/Software,"too small (9, ICP is 10-500)",csv,,2157
+axiolabslogistik.de,Axiolabs Logistik UG (haftungsbeschränkt),axiolabslogistik.de,DE,139,139,Bau,industry not a fit (Bau),csv,not interested 2024,2159
+nexodatasystemhaus.de,Nexodata Systemhaus GmbH & Co. KG,nexodatasystemhaus.de,,3,3,Financial Software,"too small (3, ICP is 10-500)",csv,call back Q1,2160
+veronovamaschinenbau.at,Veronova Maschinenbau SE,veronovamaschinenbau.at,AT,48,48,IT/Software,existing customer (Veronova Maschinenbau SE),csv,already has ISO?,2161
+neckarbase.ch,Neckarbase Analytics AG,neckarbase.ch,CH,2,2,software,"too small (2, ICP is 10-500)",csv,hot lead (old),2163
+prosystemsengineering.at,Prosystems Engineering GmbH,prosystemsengineering.at,AT,,,Digitalagentur,industry not a fit (Digitalagentur),csv,call back Q1,2164
+stahlmindmaschinenbau.de,Stahlmind Maschinenbau AG,stahlmindmaschinenbau.de,DE,21,21,Werbeagentur,industry not a fit (Werbeagentur),csv,,2165
+birklogic.fr,BirkLogic SAS,birklogic.fr,FR,2,2,Software,outside DACH (country FR),csv,,2167
+bauwaveconsulting.de,Bauwave Consulting GmbH,bauwaveconsulting.de,DE,30,30,Pflege,industry not a fit (Pflege),csv,,2169
+prismasense.nl,Prismasense Inc.,prismasense.nl,NL,44,44,E-Commerce,outside DACH (country NL),csv,call back Q1,2175
+medibit.com,Medibit AG,medibit.com,DE,,,Werbeagentur,industry not a fit (Werbeagentur),csv,,2181
+feldwave.de,FeldWave AG,feldwave.de,DE,1001,5000,Werbeagentur,industry not a fit (Werbeagentur),csv,,2182
+prismawaremedia.de,Prismaware Media UG (haftungsbeschränkt),prismawaremedia.de,DE,5,5,IT,"too small (5, ICP is 10-500)",csv,wrong contact,2184
+smartlabs.at,SmartLabs GmbH,smartlabs.at,AT,,,Hochschule,industry not a fit (Hochschule),csv,call back Q1,2188
+codecore.de,CodeCore AG,codecore.de,DE,,,Financial Services,industry not a fit (Financial Services),csv,already has ISO?,2189
+fluxostack.de,Fluxostack GmbH,fluxostack.de,DE,8,8,Unternehmensberatung,industry not a fit (Unternehmensberatung),csv,not interested 2024,2197
+prismahub.tech,PrismaHub GmbH,prismahub.tech,DE,9,9,FinTech,"too small (9, ICP is 10-500)",csv,,2198
+tektoware.ch,Tektoware AG,tektoware.ch,,107,107,Management Consulting,industry not a fit (Management Consulting),csv,already has ISO?,2201
+blaulinkautomotive.de,BlauLink Automotive GmbH & Co. KG,blaulinkautomotive.de,DE,28,28,Marketing,industry not a fit (Marketing),csv,call back Q1,2204
+smartworks.tech,SmartWorks GmbH,smartworks.tech,AT,,,Bauwesen,industry not a fit (Bauwesen),csv,call back Q1,2207
+nordtecengineering.com,NordTec Engineering Sp. z o.o.,nordtecengineering.com,US,12,12,Manufacturing,outside DACH (country US),csv,hot lead (old),2208
+hofwerk.de,Hofwerk Automotive GmbH,hofwerk.de,DE,1,10,Banking,industry not a fit (Banking),csv,,2212
+donaulink.ch,Donaulink GmbH,donaulink.ch,CH,3,3,Management Consulting,industry not a fit (Management Consulting),csv,hot lead (old),2213
+lindeworks.tech,Lindeworks B.V.,lindeworks.tech,PL,,,Management Consulting,outside DACH (country PL),csv,,2214
+sternnova.io,Sternnova GmbH,sternnova.io,CH,,,Marketing & Advertising,industry not a fit (Marketing & Advertising),csv,,2216
+klargrid.com,Klargrid Digital GmbH,klargrid.com,DE,201,500,Bauwesen,industry not a fit (Bauwesen),csv,,2221
+sanutec.com,Sanutec Inc.,sanutec.com,US,39,39,Automobilzulieferer,outside DACH (country US),csv,,2229
+eichnova.com,EichNova Digital SAS,eichnova.com,NL,12,12,Systemhaus,outside DACH (country NL),csv,not interested 2024,2232
+holzlinesystemhaus.de,HolzLine Systemhaus GmbH,holzlinesystemhaus.de,DE,6,6,Software,"too small (6, ICP is 10-500)",csv,,2234
+klarline.tech,Klarline SA,klarline.tech,CH,26,26,Marketing & Advertising,industry not a fit (Marketing & Advertising),csv,hot lead (old),2235
+name:eichnet|DE,EichNet UG (haftungsbeschränkt),eichnet.de,DE,24,24,Education,industry not a fit (Education),csv,,1967 2236
+rheinhubtechnologies.pl,RheinHub Technologies Ltd,rheinhubtechnologies.pl,PL,48,48,IT,outside DACH (country PL),csv,hot lead (old),2238
+datadata.at,Datadata GmbH & Co. KG,datadata.at,AT,,,Logistics,industry not a fit (Logistics),csv,,2242
+nexosense.at,NexoSense AG,nexosense.at,AT,84,84,Einzelhandel,industry not a fit (Einzelhandel),csv,,2256
+prologic.co.uk,ProLogic Inc.,prologic.co.uk,GB,23,23,Software,outside DACH (country GB),csv,wrong contact,2259
+eichmind.at,EichMind UG (haftungsbeschränkt),eichmind.at,AT,8,8,Fintech / Software,"too small (8, ICP is 10-500)",csv,,2260
+tektonova.pl,TektoNova Inc.,tektonova.pl,PL,,,Fahrzeugbau,outside DACH (country PL),csv,not interested 2024,2262
+logicoresecurity.nl,LogiCore Security SAS,logicoresecurity.nl,NL,,,Software,outside DACH (country NL),csv,,2266
+lumolink.de,LumoLink AG,lumolink.de,DE,40,40,E-Commerce,industry not a fit (E-Commerce),csv,,2269
+lumoforge.de,Lumoforge GmbH & Co. KG,lumoforge.de,DE,8,8,Consulting,industry not a fit (Consulting),csv,,2270
+lindecloudmaschinenbau.de,Lindecloud Maschinenbau UG (haftungsbeschränkt),lindecloudmaschinenbau.de,DE,1,10,Marketing & Advertising,industry not a fit (Marketing & Advertising),csv,hot lead (old),2276
+cloudnet.de,Cloudnet Software GmbH & Co. KG,cloudnet.de,DE,49,49,Krankenhaus,industry not a fit (Krankenhaus),csv,,2277
+falknet.tech,FalkNet Sp. z o.o.,falknet.tech,PL,82,82,Hospital & Health Care,outside DACH (country PL),csv,wrong contact,2278
+kesselgrid.com,Kesselgrid Sp. z o.o.,kesselgrid.com,US,59,59,IT Consulting,outside DACH (country US),csv,,2280
+logitecengineering.co.uk,LogiTec Engineering Inc.,logitecengineering.co.uk,GB,15,15,Digitalagentur,outside DACH (country GB),csv,hot lead (old),2282
+quantlogic.com,QuantLogic Media Sp. z o.o.,quantlogic.com,GB,47,47,Automobilzulieferer,outside DACH (country GB),csv,hot lead (old),2283
+prostack.tech,Prostack Ltd,prostack.tech,NL,9,9,E-Commerce,outside DACH (country NL),csv,,2284
+innoware.de,Innoware AG,innoware.de,DE,22,22,Bau,industry not a fit (Bau),csv,already has ISO?,2285
+blaucore.de,Blaucore GmbH & Co. KG,blaucore.de,DE,7,7,Semiconductors,"too small (7, ICP is 10-500)",csv,already has ISO?,2296
+netlink.tech,Netlink GmbH & Co. KG,netlink.tech,DE,,,IT/Software,existing customer by name (Netlink SE),csv,not interested 2024,2297
+varisensehandel.com,VariSense Handel SAS,varisensehandel.com,US,19,19,Automotive Software,outside DACH (country US),csv,already has ISO?,2311
+hofsystems.de,HofSystems UG (haftungsbeschränkt),hofsystems.de,DE,,,Werbeagentur,industry not a fit (Werbeagentur),csv,,2321
+elbwave.de,Elbwave Technologies SE,elbwave.de,DE,4,4,SaaS,"too small (4, ICP is 10-500)",csv,not interested 2024,2331
+krafthub.ch,Krafthub Robotics GmbH,krafthub.ch,CH,,,Banking,industry not a fit (Banking),csv,,2335
+feinsoft.com,Feinsoft Inc.,feinsoft.com,US,11,50,Manufacturing,outside DACH (country US),csv,,2341
+verolabsengineering.de,Verolabs Engineering GmbH & Co. KG,verolabsengineering.de,DE,16,16,Bildung,industry not a fit (Bildung),csv,call back Q1,2342
+holzmind.at,HolzMind UG (haftungsbeschränkt),holzmind.at,AT,5,5,Softwareentwicklung,"too small (5, ICP is 10-500)",csv,not interested 2024,2343
+neckarmind.io,Neckarmind GmbH,neckarmind.io,CH,159,159,Consulting,industry not a fit (Consulting),csv,,2347
+bergstackautomotive.ch,Bergstack Automotive AG,bergstackautomotive.ch,CH,20,20,Logistics,industry not a fit (Logistics),csv,not interested 2024,2349
+klarforge.cloud,KLARFORGE GMBH,klarforge.cloud,DE,12,12,Bau,industry not a fit (Bau),csv,hot lead (old),2351
+alpenlinesoftware.de,Alpenline Software SE,alpenlinesoftware.de,DE,7,7,,"too small (7, ICP is 10-500)",csv,,2357
+eichbase.de,Eichbase SE,eichbase.de,DE,3,3,Automotive Software,"too small (3, ICP is 10-500)",csv,hot lead (old),2362
+lindeworkshandel.ch,LindeWorks Handel SA,lindeworkshandel.ch,CH,10,10,Werbeagentur,industry not a fit (Werbeagentur),csv,,2365
+fluxobit.de,FluxoBit UG (haftungsbeschränkt),fluxobit.de,DE,4,4,Financial Software,"too small (4, ICP is 10-500)",csv,,2368
+sternmindsecurity.fr,SternMind Security B.V.,sternmindsecurity.fr,FR,51,200,Computer Software,outside DACH (country FR),csv,call back Q1,2373
+suedcloudsystemhaus.de,SüdCloud Systemhaus GmbH,suedcloudsystemhaus.de,,399,399,Logistik,industry not a fit (Logistik),csv,call back Q1,2375
+innoware.io,InnoWare GmbH,innoware.io,DE,8,8,software,"too small (8, ICP is 10-500)",csv,,2378
+fluxopoint.de,Fluxopoint Security AG,fluxopoint.de,DE,501,1000,Hospital & Health Care,industry not a fit (Hospital & Health Care),csv,call back Q1,2381
+klarwave.io,Klarwave AG,klarwave.io,DE,1,10,Hospital & Health Care,industry not a fit (Hospital & Health Care),csv,,2382
+kessellabs.de,KESSELLABS GMBH,kessellabs.de,DE,,,Marketing & Advertising,industry not a fit (Marketing & Advertising),csv,wrong contact,2394
+bergnet.pl,Bergnet Sp. z o.o.,bergnet.pl,PL,17,17,Softwareentwicklung,outside DACH (country PL),csv,,2395
+prismanet.ch,Prismanet SA,prismanet.ch,CH,76,76,Marketing,industry not a fit (Marketing),csv,already has ISO?,2399
+brandtgrid.de,BrandtGrid GmbH,brandtgrid.de,,3,3,Software Development,"too small (3, ICP is 10-500)",csv,already has ISO?,2412
+rheinsystems.com,Rheinsystems Sp. z o.o.,rheinsystems.com,NL,51,200,software,outside DACH (country NL),csv,not interested 2024,2418 2711
+isarcore.io,Isarcore AG,isarcore.io,DE,43,43,Unternehmensberatung,industry not a fit (Unternehmensberatung),csv,hot lead (old),2419
+baudata.io,Baudata GmbH,baudata.io,DE,,,Financial Services,industry not a fit (Financial Services),csv,call back Q1,2420
+wolfsystems.nl,Wolfsystems SAS,wolfsystems.nl,NL,41,41,Automotive Software,outside DACH (country NL),csv,not interested 2024,2426
+axionovahealth.cloud,Axionova Health GmbH,axionovahealth.cloud,DE,29,29,Medizintechnik,existing customer (Axionova),csv,,2427
+bytecloud.at,ByteCloud AG,bytecloud.at,AT,107,107,Bauwesen,industry not a fit (Bauwesen),csv,,2432
+kraftlinklogistik.de,KraftLink Logistik GmbH,kraftlinklogistik.de,DE,,,Bauwesen,industry not a fit (Bauwesen),csv,,2436
+baumind.ch,Baumind SA,baumind.ch,CH,36,36,Einzelhandel,industry not a fit (Einzelhandel),csv,,2443
+cloudgrid.at,Cloudgrid Bau GmbH,cloudgrid.at,AT,,,Electronics,existing customer (Cloudgrid Bau GmbH),csv,,2444
+nordworks.fr,Nordworks Robotics SAS,nordworks.fr,FR,147,147,,outside DACH (country FR),csv,,2451
+innohubconsulting.co.uk,Innohub Consulting Inc.,innohubconsulting.co.uk,GB,,,Automobilzulieferer,outside DACH (country GB),csv,hot lead (old),2453
+name:netpathrobotics|DE,Netpath Robotics Gmbh,netpathrobotics.io,DE,14,14,Werbeagentur,industry not a fit (Werbeagentur),csv,call back Q1 | not interested 2024,1664 2455
+bytecoreautomotive.nl,Bytecore Automotive B.V.,bytecoreautomotive.nl,NL,479,479,Software,outside DACH (country NL),csv,already has ISO?,2456
+sanuwerk.ch,Sanuwerk Digital GmbH,sanuwerk.ch,CH,9,9,Construction,industry not a fit (Construction),csv,,2457
+elbsoft.io,Elbsoft SE,elbsoft.io,DE,3,3,software,"too small (3, ICP is 10-500)",csv,call back Q1,2459
+varipoint.tech,Varipoint AG,varipoint.tech,AT,40,40,Financial Services,industry not a fit (Financial Services),csv,wrong contact,2460
+wolfnova.ch,WolfNova AG,wolfnova.ch,CH,90,90,Hochschule,industry not a fit (Hochschule),csv,,2462
+rheinnet-group.de,Rheinnet UG (haftungsbeschränkt),rheinnet-group.de,DE,,,Retail,industry not a fit (Retail),csv,,2466
+sanuhub.de,Sanuhub GmbH,sanuhub.de,DE,92,92,Marketing & Advertising,industry not a fit (Marketing & Advertising),csv,call back Q1,2468
+elbsystems.de,Elbsystems UG (haftungsbeschränkt),elbsystems.de,DE,5,5,,"too small (5, ICP is 10-500)",csv,,2469
+tektotec.co.uk,Tektotec B.V.,tektotec.co.uk,GB,,,Maschinenbau,outside DACH (country GB),csv,,2473
+logipoint.de,Logipoint GmbH,logipoint.de,DE,20,20,Retail,industry not a fit (Retail),csv,hot lead (old),2477
+sternlabshealth.de,Sternlabs Health GmbH,sternlabshealth.de,DE,5,5,Banking,industry not a fit (Banking),csv,,2478
+feintecanalytics.ch,Feintec,feintecanalytics.ch,CH,,,Online Shop,industry not a fit (Online Shop),csv,call back Q1,2479
+proline.at,Proline IT-Service GmbH,proline.at,AT,57,57,Werbeagentur,industry not a fit (Werbeagentur),csv,,2481
+lumoware.nl,Lumoware Ltd,lumoware.nl,NL,,,Maschinenbau,outside DACH (country NL),csv,hot lead (old),2482
+codetec.de,CodeTec GmbH & Co. KG,codetec.de,DE,24,24,Bauwesen,industry not a fit (Bauwesen),csv,already has ISO?,2489
+hellline.com,HellLine Ltd,hellline.com,US,,,Financial Services,outside DACH (country US),csv,hot lead (old),2495
+lindeforge.cloud,Lindeforge SAS,lindeforge.cloud,NL,39,39,Software Development,outside DACH (country NL),csv,,2496
+eichworks.de,Eichworks Analytics UG (haftungsbeschränkt),eichworks.de,DE,,,E-Commerce,industry not a fit (E-Commerce),csv,,2501
+meditecmaschinenbau.de,Meditec Maschinenbau UG (haftungsbeschränkt),meditecmaschinenbau.de,DE,,,Digitalagentur,industry not a fit (Digitalagentur),csv,hot lead (old),2507
+codewerk.co.uk,Codewerk Robotics B.V.,codewerk.co.uk,GB,99,99,Systemhaus,outside DACH (country GB),csv,,2509
+norddata.cloud,NORDDATA SAS,norddata.cloud,GB,40,40,Bauwesen,outside DACH (country GB),csv,wrong contact,2517
+feinnetitservice.co.uk,FeinNet IT-Service Ltd,feinnetitservice.co.uk,GB,51,200,Computer Software,outside DACH (country GB),csv,call back Q1,2518
+glasforge.pl,Glasforge B.V.,glasforge.pl,PL,11,50,Information Technology & Services,outside DACH (country PL),csv,wrong contact,2519
+varinet.com,Varinet SAS,varinet.com,PL,15,15,Automobilzulieferer,outside DACH (country PL),csv,not interested 2024,2528
+isarware.de,Isarware AG,isarware.de,,21,21,Financial Services,industry not a fit (Financial Services),csv,,2529
+axiocore.at,AxioCore AG,axiocore.at,AT,25,25,Digitalagentur,industry not a fit (Digitalagentur),csv,not interested 2024,2530
+spreesense.de,Spreesense AG,spreesense.de,DE,14,14,Bau,industry not a fit (Bau),csv,already has ISO?,2532
+kesselsysanalytics.com,Kesselsys Analytics GmbH & Co. KG,kesselsysanalytics.com,DE,58,58,Bauwesen,industry not a fit (Bauwesen),csv,,2535
+smartnet.de,SmartNet GmbH,smartnet.de,DE,30,30,Online Shop,industry not a fit (Online Shop),csv,,2537
+donauworkslogistik.com,Donauworks Logistik Ltd,donauworkslogistik.com,NL,15,15,Softwareentwicklung,outside DACH (country NL),csv,call back Q1,2547
+datalinehandel.nl,Dataline Handel Inc.,datalinehandel.nl,NL,43,43,software,outside DACH (country NL),csv,call back Q1,2550
+holzpointconsulting.de,Holzpoint Consulting SE,holzpointconsulting.de,DE,5,5,,"too small (5, ICP is 10-500)",csv,,2558
+bytenova.at,Bytenova GmbH & Co. KG,bytenova.at,,69,69,Digitalagentur,industry not a fit (Digitalagentur),csv,already has ISO?,2561
+codeline.io,CodeLine GmbH,codeline.io,DE,,,Bau,industry not a fit (Bau),csv,,2568
+donausoft.de,DonauSoft Bau GmbH,donausoft.de,DE,,,Bau,industry not a fit (Bau),csv,not interested 2024,2569
+innolabs.at,Innolabs AG,innolabs.at,AT,,,Online Shop,industry not a fit (Online Shop),csv,,2570
+klarstack.de,Klarstack GmbH,klarstack.de,DE,10,10,Transport,industry not a fit (Transport),csv,call back Q1,2571
+tektostack.tech,TektoStack Maschinenbau GmbH,tektostack.tech,DE,10,10,Transport,industry not a fit (Transport),csv,not interested 2024,2573
+feindata.de,FeinData AG,feindata.de,DE,,,Medizintechnik,existing customer (FeinData),csv,,2574
+bergwaverobotics.pl,Bergwave Robotics Sp. z o.o.,bergwaverobotics.pl,PL,20,20,Manufacturing,outside DACH (country PL),csv,,2585
+sternforgetechnologies.fr,Sternforge Technologies B.V.,sternforgetechnologies.fr,FR,3,3,Banking,outside DACH (country FR),csv,already has ISO?,2586
+neckarnovaautomotive.nl,Neckarnova Automotive Inc.,neckarnovaautomotive.nl,NL,66,66,E-Commerce,outside DACH (country NL),csv,,2587
+proware.fr,Proware Sp. z o.o.,proware.fr,FR,11,50,Transport,outside DACH (country FR),csv,,2588
+isarworks.at,Isarworks GmbH,isarworks.at,AT,10,10,FinTech,existing customer by name (Isarworks AG),csv,,2591
+brandtdata.pl,BrandtData SAS,brandtdata.pl,PL,27,27,Medical Devices,outside DACH (country PL),csv,not interested 2024,2595
+hofline-group.io,Hofline GmbH,hofline-group.io,DE,552,552,Logistik,industry not a fit (Logistik),csv,not interested 2024,2605
+tektoworks.co.uk,Tektoworks Sp. z o.o.,tektoworks.co.uk,GB,26,26,E-Commerce,outside DACH (country GB),csv,,2607
+tektogridbau.ch,Tektogrid Bau SA,tektogridbau.ch,CH,20,20,Krankenhaus,industry not a fit (Krankenhaus),csv,call back Q1,2608
+talline.cloud,Talline GmbH,talline.cloud,DE,36,36,Werbeagentur,industry not a fit (Werbeagentur),csv,,2611
+werkcore.tech,WerkCore Systemhaus GmbH,werkcore.tech,DE,,,Krankenhaus,industry not a fit (Krankenhaus),csv,wrong contact,2617
+mainbase.com,MainBase AG,mainbase.com,DE,9,9,Computer Software,"too small (9, ICP is 10-500)",csv,already has ISO?,2618
+isarpath.ch,Isarpath GmbH,isarpath.ch,CH,46,46,Automobilzulieferer,existing customer (Isarpath GmbH),csv,,2620
+logicore.de,LogiCore GmbH,logicore.de,,21,21,Unternehmensberatung,industry not a fit (Unternehmensberatung),csv,,2624
+trustbase-labs.com,Trustbase Labs GMBH,trustbase-labs.com,DE,,,Software,competitor (Trustbase Labs GmbH),csv,,2626
+hofnovasecurity.ch,Hofnova Security SA,hofnovasecurity.ch,CH,460,460,Digitalagentur,industry not a fit (Digitalagentur),csv,,2628
+kraftsense.io,KraftSense GmbH,kraftsense.io,CH,10,10,Einzelhandel,industry not a fit (Einzelhandel),csv,,2629
+kraftwaresoftware.de,KraftWare Software UG (haftungsbeschränkt),kraftwaresoftware.de,DE,30,30,Automotive Software,existing customer (KraftWare Software UG (haftungsbeschränkt)),csv,hot lead (old),2631 2730
+sanucloud.nl,SanuCloud Sp. z o.o.,sanucloud.nl,NL,141,141,,outside DACH (country NL),csv,not interested 2024,2632
+medilogic.cloud,Medilogic SE,medilogic.cloud,DE,36,36,Einzelhandel,industry not a fit (Einzelhandel),csv,,2635
+klarsoftsecurity.de,Klarsoft Security GmbH & Co. KG,klarsoftsecurity.de,DE,19,19,Bauwesen,industry not a fit (Bauwesen),csv,not interested 2024,2636
+nordlabs.de,Nordlabs Security SE,nordlabs.de,DE,51,200,Werbeagentur,industry not a fit (Werbeagentur),csv,,2637
+codenet.ch,Codenet Robotics SA,codenet.ch,CH,635,635,Computer Software,"too large (635, ICP is 10-500)",csv,,2638
+eichpoint.de,Eichpoint GmbH,eichpoint.de,DE,618,618,Cyber Security,"too large (618, ICP is 10-500)",csv,,2641
+werkpoint.co.uk,Werkpoint Software Inc.,werkpoint.co.uk,GB,30,30,Information Technology & Services,outside DACH (country GB),csv,,2644
+cloudcore.at,Cloudcore Health GmbH,cloudcore.at,AT,7,7,Maschinenbau,"too small (7, ICP is 10-500)",csv,,2647
+neckarnova.de,NeckarNova UG (haftungsbeschränkt),neckarnova.de,DE,76,76,Online Shop,industry not a fit (Online Shop),csv,,2653
+verobititservice.pl,Verobit IT-Service Ltd,verobititservice.pl,PL,6,6,SaaS,outside DACH (country PL),csv,not interested 2024,2659
+eichsense.de,Eichsense Software UG (haftungsbeschränkt),eichsense.de,DE,10,10,Consulting,industry not a fit (Consulting),csv,already has ISO?,2660
+logiworks.nl,LogiWorks Analytics Sp. z o.o.,logiworks.nl,NL,,,Computer Software,outside DACH (country NL),csv,wrong contact,2663
+spreeware.nl,SpreeWare Inc.,spreeware.nl,NL,74,74,software,outside DACH (country NL),csv,,2664
+gruenhubdigital.io,GRÜNHUB DIGITAL SE,gruenhubdigital.io,AT,646,646,Bauwesen,industry not a fit (Bauwesen),csv,,2675
+hellsys.de,HellSys Solutions UG (haftungsbeschränkt),hellsys.de,DE,,,Digitalagentur,industry not a fit (Digitalagentur),csv,,2680
+isarsystemsmedia.de,Isarsystems Media SE,isarsystemsmedia.de,DE,,,Automobilzulieferer,existing customer (Isarsystems Media SE),csv,,2684
+innobitdigital.at,Innobit Digital GmbH,innobitdigital.at,AT,43,43,Versicherung,industry not a fit (Versicherung),csv,,2686
+fluxobasetechnologies.de,FluxoBase Technologies GmbH,fluxobasetechnologies.de,DE,,,Information Technology & Services,existing customer (FluxoBase),csv,,2688
+tektotec.com,Tektotec Inc.,tektotec.com,US,51,200,,outside DACH (country US),csv,hot lead (old),2689
+prismacloud.de,Prismacloud AG,prismacloud.de,DE,,,Hospital & Health Care,industry not a fit (Hospital & Health Care),csv,not interested 2024,2692
+logimind.de,LogiMind GmbH,logimind.de,DE,47,47,Bauwesen,industry not a fit (Bauwesen),csv,already has ISO?,2693
+feldtecmedia.de,Feldtec Media AG,feldtecmedia.de,DE,,,E-Commerce,industry not a fit (E-Commerce),csv,,2695
+gruenworks.fr,Grünworks Inc.,gruenworks.fr,FR,143,143,Automotive Software,outside DACH (country FR),csv,already has ISO?,2696
+kernmindsecurity.cloud,Kernmind Security UG (haftungsbeschränkt),kernmindsecurity.cloud,DE,25,25,Unternehmensberatung,industry not a fit (Unternehmensberatung),csv,already has ISO?,2699
+smartwerk.de,Smartwerk AG,smartwerk.de,DE,,,Einzelhandel,industry not a fit (Einzelhandel),csv,already has ISO?,2703
+blaubase.ch,BLAUBASE AG,blaubase.ch,CH,123,123,Marketing,industry not a fit (Marketing),csv,,2705
+gruenbase.io,GrünBase UG (haftungsbeschränkt),gruenbase.io,DE,9,9,Computer Software,"too small (9, ICP is 10-500)",csv,wrong contact,2706
+nordnet.de,Nordnet Logistik SE,nordnet.de,DE,83,83,Marketing & Advertising,industry not a fit (Marketing & Advertising),csv,already has ISO?,2714
+automind.com,Automind Sp. z o.o.,automind.com,US,30,30,Software Development,outside DACH (country US),csv,already has ISO?,2715
+rheinlogic.de,Rheinlogic GmbH,rheinlogic.de,DE,41,41,software,existing customer (Rheinlogic GmbH),csv,,2718
+neckarpoint.pl,Neckarpoint Inc.,neckarpoint.pl,PL,38,38,,outside DACH (country PL),csv,,2729
+proflow.fr,Proflow Technologies Inc.,proflow.fr,FR,190,190,Systemhaus,outside DACH (country FR),csv,wrong contact,2732
+rheinware.de,RheinWare GmbH,rheinware.de,DE,51,200,E-Commerce,industry not a fit (E-Commerce),csv,,2733
+kesselworks.co.uk,Kesselworks SAS,kesselworks.co.uk,GB,31,31,Automotive Software,outside DACH (country GB),csv,wrong contact,2738
+donausoft.ch,DonauSoft GmbH,donausoft.ch,,100,100,Logistik,industry not a fit (Logistik),csv,,2742
+wolfbase.tech,WolfBase Health Inc.,wolfbase.tech,US,30,30,Software Development,outside DACH (country US),csv,,2743
+falksys.at,Falksys GmbH & Co. KG,falksys.at,AT,21,21,Bau,industry not a fit (Bau),csv,,2745
+kerncore.co.uk,Kerncore B.V.,kerncore.co.uk,GB,61,61,Bauwesen,outside DACH (country GB),csv,,2756
+rheincorelogistik.de,Rheincore Logistik UG (haftungsbeschränkt),rheincorelogistik.de,,286,286,Management Consulting,industry not a fit (Management Consulting),csv,call back Q1,2776
+tektobit.co.uk,Tektobit SAS,tektobit.co.uk,GB,11,50,Financial Software,outside DACH (country GB),csv,hot lead (old),2779
+werkforge.de,Werkforge GmbH,werkforge.de,DE,13,13,Marketing & Advertising,industry not a fit (Marketing & Advertising),csv,,2781
+blaulabs.de,Blaulabs UG (haftungsbeschränkt),blaulabs.de,DE,23,23,Bau,industry not a fit (Bau),csv,call back Q1,2783
+logitec.com,LogiTec SE,logitec.com,DE,4,4,E-Commerce,industry not a fit (E-Commerce),csv,,2787
+rheintecmedia.nl,Rheintec Media Ltd,rheintecmedia.nl,NL,380,380,Banking,outside DACH (country NL),csv,call back Q1,2788
+spreebit.de,Spreebit GmbH,spreebit.de,DE,11,11,Consulting,industry not a fit (Consulting),csv,,2789
+autocore.com,AutoCore Sp. z o.o.,autocore.com,US,64,64,Machinery,outside DACH (country US),csv,hot lead (old),2800
+alpennethealth.at,Alpennet Health SE,alpennethealth.at,AT,,,Retail,industry not a fit (Retail),csv,wrong contact,2802
+sternwaresoftware.de,Sternware Software GmbH & Co. KG,sternwaresoftware.de,DE,524,524,Medizintechnik,"too large (524, ICP is 10-500)",csv,,2804
+sternflow.cloud,SternFlow GmbH & Co. KG,sternflow.cloud,DE,47,47,Bau,industry not a fit (Bau),csv,,2805
+feincloud.de,Feincloud UG (haftungsbeschränkt),feincloud.de,DE,4,4,Hospital & Health Care,industry not a fit (Hospital & Health Care),csv,,2807
+neckarsense.tech,Neckarsense SA,neckarsense.tech,CH,4,4,Software,"too small (4, ICP is 10-500)",csv,,2811
+kernhubengineering.tech,KernHub Engineering GmbH,kernhubengineering.tech,DE,118,118,Werbeagentur,industry not a fit (Werbeagentur),csv,hot lead (old),2812
+eichdatamedizintechnik.de,Eichdata Medizintechnik GmbH,eichdatamedizintechnik.de,DE,,,E-Commerce,industry not a fit (E-Commerce),csv,hot lead (old),2813
+fluxopointsecurity.nl,Fluxopoint Security B.V.,fluxopointsecurity.nl,NL,168,168,Softwareentwicklung,outside DACH (country NL),csv,,2814
+falkflow.de,Falkflow AG,falkflow.de,,7,7,Softwareentwicklung,"too small (7, ICP is 10-500)",csv,already has ISO?,2815
+bergsys.de,BergSys Digital SE,bergsys.de,DE,1,10,Cyber Security,existing customer (BergSys Digital SE),csv,not interested 2024,2823
+nexoflowautomotive.ch,Nexoflow Automotive GMBH,nexoflowautomotive.ch,CH,6,6,Industrial Automation,"too small (6, ICP is 10-500)",csv,call back Q1,2828
+falkforge.de,Falkforge Systemhaus GmbH & Co. KG,falkforge.de,DE,5,5,software,"too small (5, ICP is 10-500)",csv,already has ISO?,2834
+werkwave.de,Werkwave UG (haftungsbeschränkt),werkwave.de,DE,213,213,Systemhaus,existing customer (Werkwave UG (haftungsbeschränkt)),csv,,2835
+lumobit.de,Lumobit GmbH,lumobit.de,DE,9,9,Logistik,industry not a fit (Logistik),csv,,2836
+pronova.nl,ProNova Media Ltd,pronova.nl,NL,140,140,Medizintechnik,outside DACH (country NL),csv,,2842
+datasenseengineering.de,Datasense Engineering GmbH & Co. KG,datasenseengineering.de,DE,510,510,Computer & Network Security,"too large (510, ICP is 10-500)",csv,hot lead (old),2846
+nexoworks.io,Nexoworks Technologies SA,nexoworks.io,CH,31,31,Banking,industry not a fit (Banking),csv,,2848
+stahllinkmedizintechnik.de,StahlLink Medizintechnik GmbH,stahllinkmedizintechnik.de,DE,40,40,Pflege,industry not a fit (Pflege),csv,call back Q1,2852
+donausys.fr,Donausys Software Sp. z o.o.,donausys.fr,FR,143,143,Manufacturing,outside DACH (country FR),csv,call back Q1 | hot lead (old),2853 2873
+axiogrid.de,Axiogrid GmbH,axiogrid.de,DE,9,9,Manufacturing,existing customer (Axiogrid),csv,,2855
+klarwave.at,KLARWAVE GMBH & CO. KG,klarwave.at,AT,7,7,Systemhaus,"too small (7, ICP is 10-500)",csv,,2861
+verobase.tech,Verobase AG,verobase.tech,DE,10,10,E-Commerce,industry not a fit (E-Commerce),csv,already has ISO?,2868
+datalineengineering.de,Dataline Engineering AG,datalineengineering.de,DE,5,5,Medizintechnik,"too small (5, ICP is 10-500)",csv,,2869
+donauflowsystemhaus.cloud,Donauflow Systemhaus GmbH,donauflowsystemhaus.cloud,DE,6,6,Krankenhaus,industry not a fit (Krankenhaus),csv,already has ISO?,2871
+alpentec.de,AlpenTec AG,alpentec.de,DE,11,50,Transport,industry not a fit (Transport),csv,hot lead (old),2874
+veropoint.de,VeroPoint GMBH,veropoint.de,DE,9,9,IT Services,"too small (9, ICP is 10-500)",csv,already has ISO?,2876
+kesselhub.de,Kesselhub AG,kesselhub.de,DE,,,Logistik,industry not a fit (Logistik),csv,,2878
+kernbasebau.nl,Kernbase Bau Inc.,kernbasebau.nl,NL,104,104,FinTech,outside DACH (country NL),csv,wrong contact,2886
+autobasesolutions.nl,AutoBase Solutions Inc.,autobasesolutions.nl,NL,,,software,outside DACH (country NL),csv,,2887
+rheinsense.de,RheinSense GmbH,rheinsense.de,DE,5,5,,"too small (5, ICP is 10-500)",csv,,2892
+codebit.io,Codebit SAS,codebit.io,GB,34,34,Logistik,outside DACH (country GB),csv,hot lead (old),2893
+quantsoft.at,QuantSoft GmbH,quantsoft.at,AT,72,72,Fahrzeugbau,existing customer (QuantSoft GmbH),csv,not interested 2024,2903
+innowerk.de,INNOWERK GMBH,innowerk.de,DE,49,49,Bau,industry not a fit (Bau),csv,hot lead (old),2907
+netlink.de,Netlink SE,netlink.de,DE,11,50,Software,existing customer by name (Netlink SE),csv,hot lead (old),2908
+brandtcloud.tech,Brandtcloud B.V.,brandtcloud.tech,PL,200,200,Consulting,outside DACH (country PL),csv,already has ISO?,2909
+spreelink.de,Spreelink GmbH,spreelink.de,DE,30,30,Online Shop,industry not a fit (Online Shop),csv,hot lead (old),2911
+innoline.fr,Innoline SAS,innoline.fr,FR,57,57,Financial Software,outside DACH (country FR),csv,hot lead (old),2922
+nordworks.de,Nordworks GmbH,nordworks.de,DE,42,42,FinTech,existing customer (Nordworks GmbH),csv,call back Q1,2924
+variworks.nl,Variworks Ltd,variworks.nl,NL,,,IT Services,outside DACH (country NL),csv,not interested 2024,2929
+codeline.cloud,CodeLine SAS,codeline.cloud,US,48,48,Softwareentwicklung,outside DACH (country US),csv,,2938
+spreewareautomotive.at,Spreeware Automotive GmbH & Co. KG,spreewareautomotive.at,,11,50,Einzelhandel,industry not a fit (Einzelhandel),csv,wrong contact,2940
+mainmind.de,MainMind GmbH,mainmind.de,,,,Medizintechnik,existing customer by name (MainMind GmbH),csv,,2942
+brandtmind.de,Brandtmind Software UG (haftungsbeschränkt),brandtmind.de,DE,27,27,Retail,industry not a fit (Retail),csv,call back Q1,2954
+prowerkitservice.de,Prowerk IT-Service GmbH,prowerkitservice.de,DE,13,13,Marketing & Advertising,industry not a fit (Marketing & Advertising),csv,,2961
+eichworks.nl,Eichworks Ltd,eichworks.nl,NL,55,55,E-Commerce,outside DACH (country NL),csv,,2962
+gruenwavesystemhaus.pl,GrünWave Systemhaus Sp. z o.o.,gruenwavesystemhaus.pl,PL,34,34,Software Development,outside DACH (country PL),csv,,2965
+tektonethandel.cloud,TektoNet Handel GmbH,tektonethandel.cloud,DE,53,53,Marketing & Advertising,industry not a fit (Marketing & Advertising),csv,not interested 2024,2967
+hellflow.ch,HellFlow AG,hellflow.ch,CH,,,Management Consulting,industry not a fit (Management Consulting),csv,wrong contact,2971
+databasetechnologies.de,DATABASE TECHNOLOGIES UG (HAFTUNGSBESCHRÄNKT),databasetechnologies.de,DE,137,137,Bau,industry not a fit (Bau),csv,not interested 2024,2972
+codelogic.de,CodeLogic GmbH & Co. KG,codelogic.de,DE,24,24,Transport,industry not a fit (Transport),csv,hot lead (old),2975
+birkworks.de,BirkWorks SE,birkworks.de,DE,50,50,Logistics,industry not a fit (Logistics),csv,,2976
+name:brandtbase|DE,Brandtbase GmbH,,DE,,,Bildung,industry not a fit (Bildung),csv,,15
+name:holzwareanalytics|GB,Holzware Analytics Sp. z o.o.,,GB,168,168,,outside DACH (country GB),csv,hot lead (old),17
+name:sternbitanalytics|CH,Sternbit Analytics SA,,CH,7,7,Systemhaus,"too small (7, ICP is 10-500)",csv,,28
+name:sanumind|DE,Sanumind GmbH & Co. KG,,DE,53,53,Financial Services,industry not a fit (Financial Services),csv,,253
+name:logisoft|DE,Logisoft SE,,DE,,,Retail,industry not a fit (Retail),csv,,292
+name:sanupoint|NL,SANUPOINT SAS,,NL,20,20,IT/Software,outside DACH (country NL),csv,already has ISO?,319
+name:codewave|DE,CodeWave GmbH & Co. KG,,DE,73,73,Versicherung,industry not a fit (Versicherung),csv,,344
+name:nexoflow|PL,NexoFlow Sp. z o.o.,,PL,,,Marketing,outside DACH (country PL),csv,call back Q1,402
+name:lindebit|??,Lindebit SA,,,59,59,,existing customer by name (Lindebit),csv,,412
+name:suedwerktechnologies|DE,Südwerk Technologies GmbH,,DE,4,4,Machinery,"too small (4, ICP is 10-500)",csv,already has ISO?,438
+name:kraftflow|DE,KRAFTFLOW UG (HAFTUNGSBESCHRÄNKT),,DE,11,50,Digitalagentur,industry not a fit (Digitalagentur),csv,,502
+name:dataflowsystemhaus|DE,Dataflow Systemhaus AG,,DE,84,84,Logistics,industry not a fit (Logistics),csv,,613
+name:klarcloud|NL,Klarcloud B.V.,,NL,76,76,Automotive,outside DACH (country NL),csv,wrong contact,643
+name:kernwave|US,Kernwave SAS,,US,52,52,Information Technology & Services,outside DACH (country US),csv,,685
+name:bytenovamedizintechnik|CH,Bytenova Medizintechnik AG,,CH,8,8,SaaS,"too small (8, ICP is 10-500)",csv,,688
+name:varicore|DE,VariCore SE,,DE,,,Consulting,industry not a fit (Consulting),csv,,752
+name:feintecanalytics|CH,Feintec Analytics GmbH,,CH,,,E-Commerce,industry not a fit (E-Commerce),csv,,774
+name:hellwaresecurity|FR,HellWare Security B.V.,,FR,115,115,,outside DACH (country FR),csv,not interested 2024,777
+name:lindestacktechnologies|NL,Lindestack Technologies Sp. z o.o.,,NL,37,37,IT/Software,outside DACH (country NL),csv,hot lead (old),780
+name:medisoft|DE,Medisoft GmbH & Co. KG,,DE,37,37,Bauwesen,industry not a fit (Bauwesen),csv,call back Q1,794
+name:klarstack|DE,Klarstack GmbH,,DE,13,13,Logistics,industry not a fit (Logistics),csv,already has ISO?,801
+name:brandtsystemsrobotics|AT,BrandtSystems Robotics AG,,AT,11,50,Marketing,industry not a fit (Marketing),csv,,832
+name:veroforgehandel|AT,Veroforge Handel SE,,AT,16,16,IT/Software,existing customer by name (Veroforge Handel SE),csv,,838
+name:gruensensetechnologies|DE,Grünsense Technologies UG (haftungsbeschränkt),,DE,30,30,Management Consulting,industry not a fit (Management Consulting),csv,already has ISO?,913
+name:donausyssoftware|PL,Donausys Software Ltd,,PL,5,5,,outside DACH (country PL),csv,,925
+name:codedata|PL,Codedata Ltd,,PL,15,15,Manufacturing,outside DACH (country PL),csv,not interested 2024,1017
+name:donauwarehandel|DE,Donauware Handel GmbH,,DE,27,27,Bauwesen,industry not a fit (Bauwesen),csv,hot lead (old),1033
+name:innowerk|DE,InnoWerk GmbH,,DE,49,49,Construction,industry not a fit (Construction),csv,,1044
+name:rheinpath|DE,RheinPath GmbH,,DE,9,9,Pflege,industry not a fit (Pflege),csv,hot lead (old),1079
+name:hellpoint|NL,HellPoint B.V.,,NL,29,29,Financial Software,outside DACH (country NL),csv,,1179
+name:hellpointtechnologies|CH,HellPoint Technologies AG,,CH,4,4,IT,"too small (4, ICP is 10-500)",csv,already has ISO?,1267
+name:blaumind|DE,Blaumind AG,,DE,5,5,Automotive,"too small (5, ICP is 10-500)",csv,wrong contact,1331
+name:lindesense|FR,Lindesense SAS,,FR,30,30,Online Shop,outside DACH (country FR),csv,,1337
+name:tektohub|DE,Tektohub GmbH,,DE,,,Bauwesen,industry not a fit (Bauwesen),csv,,1394
+name:sternlink|DE,SternLink GmbH,,DE,31,31,Hospital & Health Care,industry not a fit (Hospital & Health Care),csv,call back Q1,1410
+name:verobase|DE,Verobase AG,,DE,6,6,E-Commerce,industry not a fit (E-Commerce),csv,hot lead (old),1466
+name:varistacksolutions|NL,VariStack Solutions Sp. z o.o.,,NL,1171,1171,Information Technology & Services,outside DACH (country NL),csv,wrong contact,1476
+name:feldworks|NL,Feldworks SAS,,NL,18,18,Digitalagentur,outside DACH (country NL),csv,hot lead (old),1482
+name:mediforge|CH,MEDIFORGE AG,,CH,190,190,Cyber Security,existing customer by name (MediForge),csv,already has ISO?,1611
+name:werkwerk|DE,WerkWerk GmbH,,DE,178,178,Logistik,industry not a fit (Logistik),csv,,1651
+name:spreewerk|GB,Spreewerk B.V.,,GB,,,,outside DACH (country GB),csv,not interested 2024,1671
+name:brandtnova|DE,BrandtNova GmbH,,DE,27,27,Transport,industry not a fit (Transport),csv,not interested 2024,1677
+name:autosoft|DE,Autosoft GmbH,,DE,90,90,Management Consulting,industry not a fit (Management Consulting),csv,wrong contact,1720
+name:alpenworks|CH,Alpenworks SA,,CH,57,57,Construction,industry not a fit (Construction),csv,,1726
+name:lindepathsecurity|DE,Lindepath Security SE,,DE,,,Werbeagentur,industry not a fit (Werbeagentur),csv,hot lead (old),1773
+name:lumomindmaschinenbau|??,LumoMind Maschinenbau GmbH & Co. KG,,,60,60,E-Commerce,industry not a fit (E-Commerce),csv,,1814
+name:netstacksystemhaus|DE,NetStack Systemhaus GmbH,,DE,20,20,Industrial Automation,existing customer by name (NetStack Systemhaus GmbH),csv,,1819
+name:bauwave|CH,BAUWAVE AG,,CH,7,7,Hospital & Health Care,industry not a fit (Hospital & Health Care),csv,already has ISO?,1863
+name:wolfgrid|DE,Wolfgrid GmbH,,DE,11,50,Versicherung,industry not a fit (Versicherung),csv,,1874
+name:sterngrid|DE,Sterngrid GmbH,,DE,13,13,Marketing,industry not a fit (Marketing),csv,,1884
+name:stahlwaremaschinenbau|DE,Stahlware Maschinenbau GmbH,,DE,9,9,Computer Software,"too small (9, ICP is 10-500)",csv,,1928
+name:isarlogicmaschinenbau|FR,Isarlogic Maschinenbau B.V.,,FR,150,150,,outside DACH (country FR),csv,,1991
+name:donauhubtechnologies|DE,Donauhub Technologies GmbH & Co. KG,,DE,6,6,Systemhaus,"too small (6, ICP is 10-500)",csv,,2039
+name:cloudsystems|CH,cloudsystems,,CH,,,Marketing,industry not a fit (Marketing),csv,,2046
+name:lumonet|AT,Lumonet GmbH & Co. KG,,AT,,,Krankenhaus,industry not a fit (Krankenhaus),csv,,2131
+name:elbnova|DE,Elbnova GmbH,,DE,11,50,Digitalagentur,industry not a fit (Digitalagentur),csv,,2183
+name:blausystems|NL,Blausystems Inc.,,NL,11,50,E-Commerce,outside DACH (country NL),csv,not interested 2024,2230
+name:logibase|DE,LogiBase AG,,DE,,,Software,existing customer by name (LogiBase),csv,,2304
+name:fluxonova|DE,FluxoNova SE,,DE,1410,1410,IT-Dienstleistungen,"too large (1410, ICP is 10-500)",csv,already has ISO?,2323
+name:kessellinksolutions|GB,KesselLink Solutions SAS,,GB,,,Software Development,outside DACH (country GB),csv,,2344
+name:sueddataanalytics|DE,SüdData Analytics UG (haftungsbeschränkt),,DE,7,7,Electronics,"too small (7, ICP is 10-500)",csv,not interested 2024,2428
+name:eichflow|FR,EichFlow Inc.,,FR,,,Softwareentwicklung,outside DACH (country FR),csv,,2430
+name:movipoint|AT,MoviPoint UG (haftungsbeschränkt),,AT,4,4,IT Consulting,"too small (4, ICP is 10-500)",csv,,2490
+name:neckarcoresoftware|DE,NeckarCore Software GmbH,,DE,60,60,Management Consulting,industry not a fit (Management Consulting),csv,wrong contact,2508
+name:glascore|DE,GlasCore GmbH,,DE,8,8,,"too small (8, ICP is 10-500)",csv,,2513
+name:lumoflow|DE,Lumoflow GmbH & Co. KG,,DE,13,13,Transport,industry not a fit (Transport),csv,already has ISO?,2543
+name:sternlogic|DE,SternLogic SE,,DE,20,20,Transport,industry not a fit (Transport),csv,hot lead (old),2622
+name:autocloud|GB,AutoCloud SAS,,GB,98,98,Fahrzeugbau,outside DACH (country GB),csv,,2657
+name:kernbitautomotive|DE,KernBit Automotive AG,,DE,186,186,Bau,industry not a fit (Bau),csv,,2667
+name:wolfnova|PL,Wolfnova Inc.,,PL,48,48,Fahrzeugbau,outside DACH (country PL),csv,call back Q1,2671
+name:bytelinehandel|DE,Byteline Handel GmbH & Co. KG,,DE,214,214,E-Commerce,industry not a fit (E-Commerce),csv,hot lead (old),2724
+name:movilinkbau|??,Movilink Bau GmbH,,,24,24,Marketing & Advertising,industry not a fit (Marketing & Advertising),csv,,2725
+name:elbtec|CH,ElbTec AG,,CH,36,36,Retail,industry not a fit (Retail),csv,already has ISO?,2778
+name:eichforge|DE,Eichforge AG,,DE,73,73,Krankenhaus,industry not a fit (Krankenhaus),csv,,2780
+name:alpensensesecurity|DE,Alpensense Security GmbH,,DE,35,35,Machinery,existing customer by name (Alpensense Security GmbH),csv,,2794
+name:baupoint|DE,Baupoint GmbH,,DE,20,20,Hochschule,industry not a fit (Hochschule),csv,wrong contact,2801
+name:bytepointitservice|US,Bytepoint IT-Service Inc.,,US,,,Automotive,outside DACH (country US),csv,wrong contact,2818
+name:sternlink|NL,Sternlink Inc.,,NL,13,13,IT-Sicherheit,outside DACH (country NL),csv,,2888
+name:donauwerkdigital|DE,DonauWerk Digital GmbH,,DE,31,31,Consulting,industry not a fit (Consulting),csv,already has ISO?,2904
+name:fluxowave|AT,fluxowave,,AT,86,86,Marketing,industry not a fit (Marketing),csv,,2926
+tallogic.ch,Tallogic GmbH,tallogic.ch,CH,9,9,Automotive Software,"too small (9, ICP is 10-500)",after_enrichment,call back Q1,2102
+wolfworks.cloud,Wolfworks Analytics GmbH & Co. KG,wolfworks.cloud,DE,7,7,Automotive Software,"too small (7, ICP is 10-500)",after_enrichment,hot lead (old),2485
+kesselwerk.at,Kesselwerk GmbH & Co. KG,kesselwerk.at,AT,4,4,Automobilzulieferer,"too small (4, ICP is 10-500)",after_enrichment,call back Q1,1339
+veroware.com,Veroware Inc.,veroware.com,US,41,41,FinTech,outside DACH (country US),after_enrichment,,1086
+kraftlogic.at,KraftLogic GmbH,kraftlogic.at,AT,8,8,Softwareentwicklung,"too small (8, ICP is 10-500)",after_enrichment,hot lead (old),2847
+quantnethealth.de,Quantnet Health GmbH & Co. KG,quantnethealth.de,DE,6,6,software,"too small (6, ICP is 10-500)",after_enrichment,hot lead (old),393
+axioflow.com,AxioFlow Bau SAS,axioflow.com,NL,68,68,Machinery,outside DACH (country NL),after_enrichment,,667
+donaucloudsecurity.de,Donaucloud Security GmbH,donaucloudsecurity.de,DE,6,6,Softwareentwicklung,"too small (6, ICP is 10-500)",after_enrichment,,741
+falkhub.tech,Falkhub UG (haftungsbeschränkt),falkhub.tech,DE,9,9,IT/Software,"too small (9, ICP is 10-500)",after_enrichment,call back Q1,557
+feinnet.io,FeinNet SE,feinnet.io,DE,2,2,Fintech / Software,"too small (2, ICP is 10-500)",after_enrichment,wrong contact,1385
+feldlinemedizintechnik.de,FeldLine Medizintechnik UG (haftungsbeschränkt),feldlinemedizintechnik.de,DE,6,6,IT Services,"too small (6, ICP is 10-500)",after_enrichment,,446
+glaslogic.de,GlasLogic Software GmbH & Co. KG,glaslogic.de,DE,5,5,Information Technology & Services,"too small (5, ICP is 10-500)",after_enrichment,,2352
+glasstack.de,Glasstack GmbH,glasstack.de,DE,3,3,Financial Software,"too small (3, ICP is 10-500)",after_enrichment,,2523
+neckarpoint.tech,Neckarpoint GmbH,neckarpoint.tech,DE,9,9,Software,"too small (9, ICP is 10-500)",after_enrichment,,1996
+proworks.ch,Proworks SA,proworks.ch,CH,5,5,Systemhaus,"too small (5, ICP is 10-500)",after_enrichment,wrong contact,2634
+falklogic.tech,Falklogic Inc.,falklogic.tech,US,39,39,Automotive Software,outside DACH (country US),after_enrichment,not interested 2024,1051
+kernmind.com,Kernmind AG,kernmind.com,DE,5,5,Systemhaus,"too small (5, ICP is 10-500)",after_enrichment,hot lead (old),284
+nexowave.de,NexoWave UG (haftungsbeschränkt),nexowave.de,DE,3,3,Software Development,"too small (3, ICP is 10-500)",after_enrichment,hot lead (old),919
+stahlmind.cloud,StahlMind Robotics SE,stahlmind.cloud,DE,9,9,Software,"too small (9, ICP is 10-500)",after_enrichment,hot lead (old),2791
+alpennet.de,Alpennet GmbH,alpennet.de,DE,5,5,Cyber Security,"too small (5, ICP is 10-500)",after_enrichment,already has ISO?,1372
+netnet.de,Netnet GmbH & Co. KG,netnet.de,DE,7,7,Software Development,"too small (7, ICP is 10-500)",after_enrichment,already has ISO?,1348
+autocore.de,Autocore AG,autocore.de,DE,8,8,Computer Software,"too small (8, ICP is 10-500)",after_enrichment,,1803
+bytesoft.de,ByteSoft GmbH,bytesoft.de,DE,9,9,IT/Software,"too small (9, ICP is 10-500)",after_enrichment,,1225
+codebase.de,CodeBase UG (haftungsbeschränkt),codebase.de,DE,7,7,Software,"too small (7, ICP is 10-500)",after_enrichment,,1543
+eichlinkitservice.at,Eichlink IT-Service AG,eichlinkitservice.at,AT,7,7,IT Services,"too small (7, ICP is 10-500)",after_enrichment,,2755
+fluxosense.de,Fluxosense GmbH,fluxosense.de,DE,6,6,Software,"too small (6, ICP is 10-500)",after_enrichment,,891
+kesselcloud.de,Kesselcloud GMBH & Co. KG,kesselcloud.de,DE,1738,1738,Cyber Security,"too large (1738, ICP is 10-500)",after_enrichment,call back Q1,1941
+klarnova.de,KlarNova Consulting GmbH,klarnova.de,DE,9,9,IT-Dienstleistungen,"too small (9, ICP is 10-500)",after_enrichment,,1333
+kraftworks.com,Kraftworks Bau Sp. z o.o.,kraftworks.com,US,49,49,Softwareentwicklung,outside DACH (country US),after_enrichment,,2916
+nordwave.de,NordWave SE,nordwave.de,DE,6,6,Softwareentwicklung,"too small (6, ICP is 10-500)",after_enrichment,wrong contact,1196
+spreenovabau.com,Spreenova Bau UG (haftungsbeschränkt),spreenovabau.com,DE,775,775,IT Services,"too large (775, ICP is 10-500)",after_enrichment,,2417
+suedwerk.cloud,SüdWerk GmbH & Co. KG,suedwerk.cloud,AT,2,2,Computer Software,"too small (2, ICP is 10-500)",after_enrichment,,370
+cloudcloud.ch,Cloudcloud GmbH,cloudcloud.ch,CH,541,541,Machinery,"too large (541, ICP is 10-500)",after_enrichment,hot lead (old),1698
+clouddata.de,Clouddata GmbH & Co. KG,clouddata.de,DE,65,65,,industry not a fit (unknown),after_enrichment,wrong contact,2367
+falknet.at,FalkNet Software AG,falknet.at,AT,30,30,,industry not a fit (unknown),after_enrichment,,1805
+falkwave.cloud,Falkwave GmbH,falkwave.cloud,DE,236,236,,industry not a fit (unknown),after_enrichment,wrong contact,2064
+feldworks.de,Feldworks GmbH & Co. KG,feldworks.de,DE,26,26,,industry not a fit (unknown),after_enrichment,wrong contact,2138
+hofnet.de,Hofnet GmbH,hofnet.de,DE,3,3,Industrial Automation,"too small (3, ICP is 10-500)",after_enrichment,already has ISO?,2105
+innobit.de,InnoBit GmbH & Co. KG,innobit.de,DE,123,123,,industry not a fit (unknown),after_enrichment,call back Q1,44
+innologicmedizintechnik.de,InnoLogic Medizintechnik GmbH,innologicmedizintechnik.de,DE,47,47,,industry not a fit (unknown),after_enrichment,,978
+kernlineitservice.tech,Kernline IT-Service GMBH & Co. KG,kernlineitservice.tech,DE,69,69,,industry not a fit (unknown),after_enrichment,call back Q1,2872
+kesselpoint.de,KesselPoint Media UG (haftungsbeschränkt),kesselpoint.de,DE,52,52,,industry not a fit (unknown),after_enrichment,,2576
+klarsoft.com,Klarsoft SE,klarsoft.com,DE,90,90,,industry not a fit (unknown),after_enrichment,,855
+lumolabs.ch,LumoLabs GmbH,lumolabs.ch,CH,213,213,,industry not a fit (unknown),after_enrichment,,2973
+medibit.de,MediBit SE,medibit.de,DE,213,213,,industry not a fit (unknown),after_enrichment,,2906
+medimind.de,MediMind GmbH,medimind.de,DE,97,97,,industry not a fit (unknown),after_enrichment,wrong contact,598
+movilink.de,MoviLink AG,movilink.de,DE,146,146,,industry not a fit (unknown),after_enrichment,call back Q1,602
+nexobase.at,Nexobase Consulting GmbH,nexobase.at,AT,25,25,,industry not a fit (unknown),after_enrichment,,1217
+nexohub.at,Nexohub UG (haftungsbeschränkt),nexohub.at,AT,22,22,,industry not a fit (unknown),after_enrichment,,1004
+nordlink.cloud,Nordlink SE,nordlink.cloud,DE,120,120,,industry not a fit (unknown),after_enrichment,wrong contact,2192
+stahllogic.at,Stahllogic UG (haftungsbeschränkt),stahllogic.at,AT,45,45,,industry not a fit (unknown),after_enrichment,call back Q1,1922
+werkflow.at,Werkflow GmbH,werkflow.at,AT,23,23,,industry not a fit (unknown),after_enrichment,,2464
+werkwerk.at,Werkwerk GmbH & Co. KG,werkwerk.at,AT,101,101,,industry not a fit (unknown),after_enrichment,,246
+bergnet.ch,Bergnet SA,bergnet.ch,CH,7,7,Medizintechnik,"too small (7, ICP is 10-500)",after_enrichment,,1374
+feldsystemsanalytics.de,FELDSYSTEMS ANALYTICS SE,feldsystemsanalytics.de,DE,9,9,Electronics,"too small (9, ICP is 10-500)",after_enrichment,not interested 2024,2299
+holzworks.de,HolzWorks GmbH & Co. KG,holzworks.de,DE,1031,1031,Manufacturing,"too large (1031, ICP is 10-500)",after_enrichment,,2851
+nordsoft.ch,Nordsoft AG,nordsoft.ch,CH,4,4,Machinery,"too small (4, ICP is 10-500)",after_enrichment,,268
+stahlmind.de,Stahlmind SE,stahlmind.de,DE,7,7,Medical Devices,"too small (7, ICP is 10-500)",after_enrichment,,2683
+bauforge.com,Bauforge UG (haftungsbeschränkt),bauforge.com,DE,6,6,FinTech,"too small (6, ICP is 10-500)",after_enrichment,already has ISO?,2875
+birklabs.de,BirkLabs Logistik GmbH,birklabs.de,DE,4,4,Software Development,"too small (4, ICP is 10-500)",after_enrichment,already has ISO?,2744
+dataware.ch,Dataware GMBH,dataware.ch,CH,632,632,IT/Software,"too large (632, ICP is 10-500)",after_enrichment,already has ISO?,1291
+nordworks.tech,NordWorks IT-Service GmbH,nordworks.tech,CH,3,3,IT/Software,"too small (3, ICP is 10-500)",after_enrichment,already has ISO?,219
+prosys.tech,ProSys GmbH,prosys.tech,AT,647,647,Software Development,"too large (647, ICP is 10-500)",after_enrichment,already has ISO? | call back Q1,487 2604
+stahlcloud.com,StahlCloud AG,stahlcloud.com,DE,7,7,IT Consulting,"too small (7, ICP is 10-500)",after_enrichment,already has ISO?,2930
+stahlnet.com,Stahlnet AG,stahlnet.com,DE,4,4,Systemhaus,"too small (4, ICP is 10-500)",after_enrichment,already has ISO?,2449
+innowerk.cloud,Innowerk UG (haftungsbeschränkt),innowerk.cloud,DE,5,5,Medical Devices,"too small (5, ICP is 10-500)",after_enrichment,hot lead (old) | not interested 2024,649 1320
+rheinflow.de,RheinFlow UG (haftungsbeschränkt),rheinflow.de,DE,30,30,,industry not a fit (unknown),after_enrichment,already has ISO?,2053
+sanulogicautomotive.at,Sanulogic Automotive GmbH,sanulogicautomotive.at,AT,116,116,,industry not a fit (unknown),after_enrichment,already has ISO?,2097
+autosystems.tech,Autosystems AG,autosystems.tech,DE,18,18,,industry not a fit (unknown),after_enrichment,wrong contact,1670
+birknet.de,BirkNet GmbH & Co. KG,birknet.de,DE,16,16,,industry not a fit (unknown),after_enrichment,,1605
+codeflow.de,CodeFlow SE,codeflow.de,DE,12,12,,industry not a fit (unknown),after_enrichment,call back Q1,2751
+datapath.ch,Datapath SA,datapath.ch,CH,19,19,,industry not a fit (unknown),after_enrichment,call back Q1,2119
+elbpoint.tech,ElbPoint GmbH & Co. KG,elbpoint.tech,DE,13,13,,industry not a fit (unknown),after_enrichment,,1054
+prismasoft.de,Prismasoft GmbH,prismasoft.de,DE,19,19,,industry not a fit (unknown),after_enrichment,,1648
+quantcloud.io,Quantcloud GmbH,quantcloud.io,DE,13,13,,industry not a fit (unknown),after_enrichment,,148
+nordcore.tech,Nordcore Security UG (haftungsbeschränkt),nordcore.tech,DE,32,32,,industry not a fit (unknown),after_enrichment,not interested 2024,101
+variline.com,Variline GmbH,variline.com,DE,38,38,,industry not a fit (unknown),after_enrichment,not interested 2024,1280
+hellhub.de,HellHub UG (haftungsbeschränkt),hellhub.de,DE,12,12,,industry not a fit (unknown),after_enrichment,not interested 2024,1781
+innologic.ch,Innologic SA,innologic.ch,CH,5,5,,"too small (5, ICP is 10-500)",after_enrichment,,2298
+innonova.ch,Innonova AG,innonova.ch,CH,130,130,,industry not a fit (unknown),after_enrichment,,607
+innosystemsanalytics.de,Innosystems Analytics UG (haftungsbeschränkt),innosystemsanalytics.de,DE,9,9,,"too small (9, ICP is 10-500)",after_enrichment,,934
+kraftware.de,Kraftware GMBH,kraftware.de,DE,41,41,,industry not a fit (unknown),after_enrichment,,1607
+suedwaresoftware.de,Südware Software GmbH & Co. KG,suedwaresoftware.de,DE,18,18,,industry not a fit (unknown),after_enrichment,not interested 2024,2224
+axiosoftdigital.de,Axiosoft Digital UG (haftungsbeschränkt),axiosoftdigital.de,DE,35,35,,industry not a fit (unknown),after_enrichment,already has ISO?,2831
+klargrid.tech,KlarGrid UG (haftungsbeschränkt),klargrid.tech,DE,283,283,,industry not a fit (unknown),after_enrichment,not interested 2024,2526

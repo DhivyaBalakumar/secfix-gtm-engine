@@ -1,0 +1,22 @@
+company_id,name,domain,country,employees_low,employees_high,industry_raw,review_reason,review_at,crm_notes,source_rows
+autodata.tech,AutoData GmbH,autodata.tech,DE,14,14,FinTech,possible existing customer: name matches AutoData but domains differ (autodata.tech vs autodata.com),csv,not interested 2024,142
+werkwave.at,WerkWave GmbH,werkwave.at,AT,111,111,Software Development,possible existing customer: name matches Werkwave UG (haftungsbeschränkt) but domains differ (werkwave.at vs werkwave.de),csv,already has ISO?,531
+hellsystems.de,HELLSYSTEMS GMBH,hellsystems.de,DE,,,Education,possible existing customer: name matches Hellsystems but domains differ (hellsystems.de vs hellsystemsanalytics.tech),csv,already has ISO?,563
+nordworks.ch,NordWorks AG,nordworks.ch,CH,24,24,Software,possible existing customer: name matches Nordworks GmbH but domains differ (nordworks.ch vs nordworks.de),csv,not interested 2024,710
+quantsoft.tech,Quantsoft GmbH & Co. KG,quantsoft.tech,DE,38,38,,possible existing customer: name matches QuantSoft GmbH but domains differ (quantsoft.tech vs quantsoft.at),csv,wrong contact,793
+fluxobase.de,Fluxobase GmbH,fluxobase.de,DE,16,16,Maschinenbau,possible existing customer: name matches FluxoBase but domains differ (fluxobase.de vs fluxobasetechnologies.de),csv,already has ISO? | not interested 2024,819 1797
+mainforge.co.uk,Mainforge Ltd,mainforge.co.uk,GB,127,127,,possible existing customer: name matches MainForge but domains differ (mainforge.co.uk vs mainforge.cloud),csv,,872
+birkcloud.fr,BirkCloud Inc.,birkcloud.fr,,140,140,Maschinenbau,possible existing customer: name matches BirkCloud but domains differ (birkcloud.fr vs birkcloud.de),csv,,882
+lindebit.at,Lindebit AG,lindebit.at,AT,4,4,,possible existing customer: name matches Lindebit but domains differ (lindebit.at vs lindebit.ch),csv,hot lead (old),943
+quantsoft.de,Quantsoft AG,quantsoft.de,DE,,,,possible existing customer: name matches QuantSoft GmbH but domains differ (quantsoft.de vs quantsoft.at),csv,not interested 2024,1039
+spreelogic.cloud,SpreeLogic GmbH,spreelogic.cloud,DE,77,77,IT Services,possible existing customer: name matches SpreeLogic SE but domains differ (spreelogic.cloud vs spreelogic.at),csv,not interested 2024,1507
+spreelogic.de,Spreelogic GmbH,spreelogic.de,DE,186,186,Software Development,possible existing customer: name matches SpreeLogic SE but domains differ (spreelogic.de vs spreelogic.at),csv,hot lead (old),1512
+lindecore.at,Lindecore GmbH & Co. KG,lindecore.at,AT,11,50,Semiconductors,possible existing customer: name matches LindeCore AG but domains differ (lindecore.at vs lindecore.de),csv,,1545
+mediforge.de,Mediforge UG (haftungsbeschränkt),mediforge.de,DE,13,13,Software,possible existing customer: name matches MediForge but domains differ (mediforge.de vs mediforge.tech),csv,not interested 2024,1567
+lindecore.ch,LINDECORE GMBH,lindecore.ch,CH,,,IT/Software,possible existing customer: name matches LindeCore AG but domains differ (lindecore.ch vs lindecore.de),csv,,1958
+birkcloud.cloud,Birkcloud AG,birkcloud.cloud,DE,18,18,IT-Dienstleistungen,possible existing customer: name matches BirkCloud but domains differ (birkcloud.cloud vs birkcloud.de),csv,call back Q1,1986
+lumologic.ch,LumoLogic AG,lumologic.ch,CH,23,23,IT/Software,possible existing customer: name matches LumoLogic SE but domains differ (lumologic.ch vs lumologic.de),csv,,2117
+tektodata.ch,TektoData AG,tektodata.ch,CH,122,122,Computer Software,possible existing customer: name matches Tektodata but domains differ (tektodata.ch vs tektodata.at),csv,,2252
+lindebit.de,Lindebit GmbH,lindebit.de,DE,31,31,IT Services,possible existing customer: name matches Lindebit but domains differ (lindebit.de vs lindebit.ch),csv,already has ISO?,2472
+brandttec.de,Brandttec GmbH,brandttec.de,DE,11,50,Banking,possible existing customer: name matches BrandtTec but domains differ (brandttec.de vs brandttec.cloud),csv,not interested 2024,2476
+spreelogic.fr,SpreeLogic Inc.,spreelogic.fr,FR,7,7,Banking,possible existing customer: name matches SpreeLogic SE but domains differ (spreelogic.fr vs spreelogic.at),csv,,2627
