@@ -1,0 +1,75 @@
+{
+  "language": "en",
+  "company": "Brandtwerk Software",
+  "company_legal_name": "Brandtwerk Software GmbH",
+  "company_short": "Brandtwerk Software",
+  "company_logo": null,
+  "company_logo_src": "data:image/png;base64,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dSytveoq/OblL8etx2cfkBYipkSeEXzRmz4Zulj3xPoV9o/pt5ccCzr/MfiiFamTfuJSabZAYIfj3DLtLt4UnhV3eB9YrNN5QabTdS+msXKb93Ywhdjn93wj0yiyKzfbRPwsc6tdkoIvGJSxnotd3HNtI8oYIHGz3icHX8zcBLIFgi8Y/LErfg639+F5NCvBF++LWxXxODQNmHgcuUhhD14T6swExnPoB3Ejaz6BVm6I24OzUKxhenym/m3oJm3cjOt1dVLGeOtrlCqtX4/1d96JdatW4b6f/xxrr7wSd110Ee75UZ29+yYWUx+3xy+mfdg/hxuU8gI3L4Iv2HvoMGMdL6ZcVcV6JN7EWd/AAnIWIHPJ+UeCL4bdomBOxQswt395fyzWZv8aLrdkGpHv6/o4O3bGsHZFZzEtU5XGOhbos6syj+Uj4t+8A+gUe7J4t85eTJz1STUapPSGiQ+oSj1ycQBfSyOs62HdlLGOM0N8f5xl4mo6FiBvHRsSsiiZx5Yzazxncr2YWiP44ovGOqaTcwHTh411u8agamDBF5zd4Vh7DYDnAZ1+VKz9Y9qSx4/F1pxF5DWB6TO2F2Atwudjz5vGYtrsjXF88zNj0MdCfzar5N9kd2b+rWviOcWU7LT+TPNh0sbNuF5XJ2GMV+X+p/npzjvX3UR0wdrp+utrH08RERFpv4lMvYmIiIgMgwIlERERkQwFSiIiIiIKlERERESa0YySiIiISIYCJREREREFSiIiIiLNaEZJREREJEOBkoiIiIgCJREREZFmNKMkIiIikqFASURERESBkoiIiEgzmlESERERyVCgJCIiIqJASURERKQZzSiJiIiIZChQEhEREVGgJCIiItKMZpRERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERm6/8AcQGfPIdOW2wAAAAASUVORK5CYII=",
+  "contact_first_name": "Jana",
+  "framework": "TISAX AL2",
+  "deadline": "end of June",
+  "situation": "Brandtwerk Software GmbH, Ingolstadt, 85 employees, software for vehicle diagnostics and test benches for automotive suppliers and a large car manufacturer. Policies from 2021 in Confluence, partly outdated, and no risk register yet.",
+  "why_now": "Their largest customer requires TISAX AL2 for the new framework contract, by the end of June.",
+  "steps": [
+    {
+      "title": "Connect your tools",
+      "text": "Microsoft 365, Azure and Intune are connected, so evidence is collected automatically."
+    },
+    {
+      "title": "Start from TISAX templates",
+      "text": "TISAX AL2 policies as templates, built on the policies you already have in Confluence."
+    },
+    {
+      "title": "Expert at your side",
+      "text": "Your Secfix compliance expert runs check-ins every two weeks and prepares you for the assessment."
+    }
+  ],
+  "timeline": [
+    {
+      "when": "March",
+      "what": "Kickoff and tool connection"
+    },
+    {
+      "when": "April",
+      "what": "Policies and risk register"
+    },
+    {
+      "when": "May",
+      "what": "Evidence and remaining tasks"
+    },
+    {
+      "when": "June",
+      "what": "TISAX AL2 assessment with an external audit provider"
+    }
+  ],
+  "next_steps": [
+    {
+      "when": "Thu, 12 March 2026, 10:00",
+      "what": "Demo with Michael (Lena sends the invite)"
+    },
+    {
+      "when": "This week",
+      "what": "Lena: Jira integration, price range and an automotive reference"
+    }
+  ],
+  "open_questions": [
+    "[AE to confirm: Jira integration]",
+    "[AE to confirm: price range]",
+    "[AE to confirm: automotive reference]"
+  ],
+  "ae": {
+    "name": "Lena Vogt",
+    "email": "hello@secfix.example"
+  },
+  "labels": {
+    "kicker": "Your path to certification",
+    "by": "by",
+    "situation": "Your situation",
+    "why_now": "Why now",
+    "how": "How we get you there",
+    "timeline": "Timeline",
+    "next_steps": "Next steps",
+    "open_questions": "Open questions",
+    "ae_role": "Account Executive"
+  }
+}

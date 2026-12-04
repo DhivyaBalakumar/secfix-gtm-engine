@@ -1,0 +1,36 @@
+{
+  "transcript": {
+    "language": "en",
+    "call_date": "2026-03-03",
+    "attendees": 2
+  },
+  "company": {
+    "matched": true,
+    "how": "matched on name (brandtwerk-software.de)"
+  },
+  "facts": {
+    "usable": 15,
+    "rejected": 6,
+    "unverifiable": 2
+  },
+  "dates": {
+    "resolved": 2,
+    "unresolved": 0
+  },
+  "compose": {
+    "attempts": 1,
+    "blocking": 0,
+    "warnings": 0,
+    "passed": true,
+    "note": "2 fact(s) dropped: the quote was not in the transcript"
+  },
+  "enrich": {
+    "quota_remaining": 7723
+  },
+  "render": {
+    "pdf": true,
+    "logo": true,
+    "fits_one_page": true,
+    "tightened": 1
+  }
+}

@@ -1,0 +1,219 @@
+{
+  "company": "Brandtwerk Software GmbH",
+  "language": "en",
+  "approved": false,
+  "draft": {
+    "email": {
+      "subject": "Brandtwerk Software × Secfix: summary and next steps",
+      "body": "Hi Jana, hi Tobias,\n\nthanks for the open conversation today. Your largest automotive customer needs TISAX AL2 before the new framework contract can be extended, and the deadline is the end of June.\n\nWhat we heard:\n- Your customer requires TISAX AL2 by the end of June.\n- Security questionnaires are answered by hand; one took Tobias almost two weeks.\n- You run Microsoft 365, Azure, Entra ID and Intune, with policies from 2021 and no risk register.\n\n**Next step:** demo with Michael on Thu, 12 March 2026, 10:00. I'll send the invite.\n\nAs promised, I'll come back on the Jira integration, a price range and an automotive reference.\n[AE to confirm: Jira integration] [AE to confirm: price range] [AE to confirm: automotive reference]\n\nBest,\nLena"
+    },
+    "onepager": {
+      "framework": "TISAX AL2",
+      "deadline": "end of June",
+      "situation": "Brandtwerk Software GmbH, Ingolstadt, 85 employees, software for vehicle diagnostics and test benches for automotive suppliers and a large car manufacturer. Policies from 2021 in Confluence, partly outdated, and no risk register yet.",
+      "why_now": "Their largest customer requires TISAX AL2 for the new framework contract, by the end of June.",
+      "steps": [
+        {
+          "title": "Connect your tools",
+          "text": "Microsoft 365, Azure and Intune are connected, so evidence is collected automatically."
+        },
+        {
+          "title": "Start from TISAX templates",
+          "text": "TISAX AL2 policies as templates, built on the policies you already have in Confluence."
+        },
+        {
+          "title": "Expert at your side",
+          "text": "Your Secfix compliance expert runs check-ins every two weeks and prepares you for the assessment."
+        }
+      ],
+      "timeline": [
+        {
+          "when": "March",
+          "what": "Kickoff and tool connection"
+        },
+        {
+          "when": "April",
+          "what": "Policies and risk register"
+        },
+        {
+          "when": "May",
+          "what": "Evidence and remaining tasks"
+        },
+        {
+          "when": "June",
+          "what": "TISAX AL2 assessment with an external audit provider"
+        }
+      ],
+      "next_steps": [
+        {
+          "when": "Thu, 12 March 2026, 10:00",
+          "what": "Demo with Michael (Lena sends the invite)"
+        },
+        {
+          "when": "This week",
+          "what": "Lena: Jira integration, price range and an automotive reference"
+        }
+      ],
+      "open_questions": [
+        "[AE to confirm: Jira integration]",
+        "[AE to confirm: price range]",
+        "[AE to confirm: automotive reference]"
+      ]
+    }
+  },
+  "problems": [
+    {
+      "level": "warning",
+      "code": "shortened_to_fit",
+      "message": "The one-pager was shortened by 1 sentence(s) so it fits on one page. Check the situation text still says where they stand today."
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "kind": "company_profile",
+      "value": "Brandtwerk is based in Ingolstadt and was founded in 2014.",
+      "quote": "We're based in Ingolstadt, founded 2014."
+    },
+    {
+      "id": "f2",
+      "kind": "company_profile",
+      "value": "They build software for vehicle diagnostics and test benches.",
+      "quote": "We build software for vehicle diagnostics and test benches"
+    },
+    {
+      "id": "f3",
+      "kind": "company_profile",
+      "value": "They are around 85 people.",
+      "quote": "We're around 85 people now"
+    },
+    {
+      "id": "f4",
+      "kind": "trigger",
+      "value": "Their largest automotive customer requires TISAX AL2 for the new framework contract.",
+      "quote": "for the new framework contract we need TISAX, assessment level 2, by the end of June"
+    },
+    {
+      "id": "f5",
+      "kind": "deadline",
+      "value": "The deadline is the end of June.",
+      "quote": "by the end of June"
+    },
+    {
+      "id": "f6",
+      "kind": "framework",
+      "value": "TISAX AL2 is in scope; ISO 27001 is being considered for next year.",
+      "quote": "TISAX, assessment level 2"
+    },
+    {
+      "id": "f7",
+      "kind": "pain",
+      "value": "Two enterprise prospects sent security questionnaires in recent months.",
+      "quote": "two enterprise prospects sent us security questionnaires in the last months"
+    },
+    {
+      "id": "f8",
+      "kind": "pain",
+      "value": "One questionnaire took Tobias almost two weeks.",
+      "quote": "Tobias spent almost two weeks on it"
+    },
+    {
+      "id": "f9",
+      "kind": "current_state",
+      "value": "They have some policies from 2021 in Confluence, partly outdated, and no risk register.",
+      "quote": "We have some policies from 2021, when a customer asked for them. Mostly in Confluence, partly outdated. A risk register, no."
+    },
+    {
+      "id": "f10",
+      "kind": "tools",
+      "value": "They run Microsoft 365, Azure, Entra ID, Intune, Jira and Confluence.",
+      "quote": "Microsoft 365, Azure for hosting, Entra ID for identities. Jira and Confluence for development."
+    },
+    {
+      "id": "f11",
+      "kind": "next_step",
+      "value": "A demo with their CEO was agreed for Thursday the 12th at ten o'clock.",
+      "quote": "Thursday the 12th, ten o'clock works for me"
+    },
+    {
+      "id": "f12",
+      "kind": "promise",
+      "value": "Lena will check whether the platform integrates with Jira.",
+      "quote": "I'll check with our product team and put it in the follow-up"
+    },
+    {
+      "id": "f13",
+      "kind": "promise",
+      "value": "Lena will send a price range.",
+      "quote": "I'll include a price range in the follow-up"
+    },
+    {
+      "id": "f14",
+      "kind": "promise",
+      "value": "Lena will find an automotive reference customer for a short call.",
+      "quote": "I'll check who could do a short reference call with you"
+    },
+    {
+      "id": "f15",
+      "kind": "open_question",
+      "value": "Whether the platform connects to Jira is not yet confirmed.",
+      "quote": "I'm honestly not one hundred percent sure about Jira right now"
+    }
+  ],
+  "rejected_facts": [
+    {
+      "id": "f16",
+      "kind": "internal",
+      "value": "A consultancy quoted around 45,000 euros and six months.",
+      "quote": "Around forty-five thousand euros and they said six months",
+      "reason": "marked internal by the extractor"
+    },
+    {
+      "id": "f17",
+      "kind": "pain",
+      "value": "They have budget approved for this year.",
+      "quote": "we have budget approved for this year",
+      "reason": "internal topic in the text ('budget')"
+    },
+    {
+      "id": "f18",
+      "kind": "trigger",
+      "value": "The contract is roughly a third of their revenue.",
+      "quote": "That's roughly a third of our revenue",
+      "reason": "internal topic in the text ('revenue')"
+    },
+    {
+      "id": "f19",
+      "kind": "current_state",
+      "value": "They felt CertiFlow was focused on SOC 2 and the US.",
+      "quote": "it felt very focused on SOC 2 and the US",
+      "reason": "internal topic in the text ('CertiFlow')"
+    },
+    {
+      "id": "f20",
+      "kind": "company_profile",
+      "value": "They have a second office in Munich.",
+      "quote": "We have a second office in Munich with 40 engineers",
+      "reason": "quote is not in the transcript"
+    },
+    {
+      "id": "f21",
+      "kind": "pain",
+      "value": "Their last audit failed in 2024.",
+      "quote": "Our last audit failed in 2024",
+      "reason": "quote is not in the transcript"
+    }
+  ],
+  "open_items": [
+    "Whether the platform connects to Jira is not yet confirmed.",
+    "Lena will check whether the platform integrates with Jira.",
+    "Lena will send a price range.",
+    "Lena will find an automotive reference customer for a short call."
+  ],
+  "dates": {
+    "_today": "Wed, 4 March 2026",
+    "deadline": "Tue, 30 June 2026",
+    "next_step": "Thu, 12 March 2026, 10:00"
+  },
+  "note": "2 fact(s) dropped: the quote was not in the transcript"
+}

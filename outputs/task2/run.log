@@ -1,0 +1,7 @@
+20:06:22 INFO    transcript: Brandtwerk Software GmbH, en, 2 attendees
+20:06:22 INFO    company: matched on name (brandtwerk-software.de)
+20:06:22 INFO    facts: 15 usable, 6 rejected
+20:06:22 WARNING 2 fact(s) dropped: the quote was not in the transcript
+20:06:23 INFO    one-pager overflows by 25px; removed a sentence (round 1)
+20:06:23 INFO    wrote outputs/task2/brandtwerk_software_onepager.pdf (2 attempt(s), fits one page: True)
+20:06:23 INFO    done: 0 checks blocking, 0 warnings, 2 LLM call(s)
