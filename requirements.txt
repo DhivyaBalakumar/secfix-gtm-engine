@@ -1,6 +1,14 @@
-# The pipeline itself uses only the Python standard library: urllib for HTTP, sqlite3 for
-# state, csv/json for files. That is deliberate -- fewer moving parts for a colleague to
-# install, and nothing to break when a package changes.
+# Task 1 and the two API clients use only the Python standard library: urllib for HTTP,
+# sqlite3 for state, csv/json for files. That is deliberate -- fewer moving parts for a
+# colleague to install, and the retry, backoff and caching are code we can show and test
+# rather than behaviour we have to trust.
 pytest>=8
 
-# Task 2 will add: anthropic, streamlit, jinja2, pillow, playwright
+# Task 2 needs these: Secfix's own one-pager renderer uses jinja2 + pillow + playwright
+# (their render.py), and the AE's review screen is a Streamlit page.
+jinja2>=3.1
+pillow>=10
+playwright>=1.40
+streamlit>=1.30
+
+# After installing, once:  playwright install chromium

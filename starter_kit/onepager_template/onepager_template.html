@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="{{ language }}">
+<head>
+<meta charset="utf-8">
+<title>{{ company }} × Secfix</title>
+<style>
+  @page { size: A4; margin: 0; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Inter", Arial, sans-serif; color: #0B1020; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .page { width: 210mm; height: 297mm; padding: 14mm 15mm 11mm; display: flex; flex-direction: column; gap: 5mm; }
+  header { display: flex; align-items: center; justify-content: space-between; }
+  header img { height: 8mm; }
+  header img.customer-logo { height: 9mm; max-width: 60mm; object-fit: contain; }
+  .chip { background: #F5F5F7; border: 1px solid #ECECF2; border-radius: 6px; padding: 2mm 4mm; font-size: 9pt; color: #566072; font-weight: 600; }
+  .kicker { color: #7C3AED; font-size: 8pt; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; margin-bottom: 2mm; }
+  h1 { font-size: 19pt; line-height: 1.15; margin: 0; font-weight: 700; color: #1B1340; }
+  h2 { font-size: 10.5pt; margin: 0 0 2.5mm; font-weight: 700; color: #1B1340; }
+  p, li { font-size: 9.5pt; line-height: 1.45; color: #566072; margin: 0; }
+  .hero { display: grid; grid-template-columns: 1fr 78mm; gap: 6mm; align-items: center; background: #F9F7F3; border-radius: 12px; padding: 6mm; }
+  .shot img { width: 100%; border-radius: 8px; border: 1px solid #ECECF2; box-shadow: 0 4px 14px rgba(11,16,32,.12); display: block; }
+  .row { display: grid; grid-template-columns: 1fr 1fr; gap: 5mm; }
+  .card { border: 1px solid #ECECF2; border-radius: 10px; padding: 5mm; background: #fff; box-shadow: 0 1px 3px rgba(11,16,32,.05); }
+  .card.tint { background: #F3F0FF; border-color: #E4DCFF; }
+  .card.warm { background: #F9F7F3; border-color: #F0ECE4; }
+  .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4mm; }
+  .num { display: inline-flex; width: 6.5mm; height: 6.5mm; border-radius: 50%; border: 1.5px solid #7C3AED; color: #7C3AED; font-size: 9pt; font-weight: 700; align-items: center; justify-content: center; margin-bottom: 2.5mm; }
+  .step h3 { font-size: 10pt; margin: 0 0 1.5mm; color: #0B1020; }
+  .timeline { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 3mm; }
+  .ms { border-top: 3px solid #7C3AED; padding-top: 2.5mm; }
+  .ms .when { font-size: 9pt; font-weight: 700; color: #0B1020; margin-bottom: 1mm; }
+  .ms.last { border-top-color: #00B477; }
+  ol { margin: 0; padding-left: 4.5mm; } ol li { margin-bottom: 1.5mm; } ol li b { color: #0B1020; }
+  ul { margin: 0; padding-left: 4.5mm; } ul li { margin-bottom: 1.2mm; }
+  footer { margin-top: auto; display: flex; justify-content: space-between; align-items: center; border-top: 1px solid #ECECF2; padding-top: 3mm; font-size: 8.5pt; color: #8A93A3; }
+  footer b { color: #0B1020; }
+</style>
+</head>
+<body>
+<div class="page">
+  <header>
+    <img src="{{ logo_src }}" alt="Secfix">
+    {% if company_logo_src %}<img class="customer-logo" src="{{ company_logo_src }}" alt="{{ company }}">{% else %}<span class="chip">{{ company }}</span>{% endif %}
+  </header>
+
+  <div class="hero">
+    <div>
+      <div class="kicker">{{ labels.kicker }}</div>
+      <h1>{{ company }} × Secfix: {{ framework }} {{ labels.by }} {{ deadline }}</h1>
+    </div>
+    <div class="shot"><img src="{{ platform_src }}" alt="Secfix platform"></div>
+  </div>
+
+  <div class="row">
+    <div class="card">
+      <h2>{{ labels.situation }}</h2>
+      <p>{{ situation }}</p>
+    </div>
+    <div class="card tint">
+      <h2>{{ labels.why_now }}</h2>
+      <p>{{ why_now }}</p>
+    </div>
+  </div>
+
+  <div>
+    <h2>{{ labels.how }}</h2>
+    <div class="steps">
+      {% for s in steps %}
+      <div class="card step"><div class="num">{{ loop.index }}</div><h3>{{ s.title }}</h3><p>{{ s.text }}</p></div>
+      {% endfor %}
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>{{ labels.timeline }}</h2>
+    <div class="timeline">
+      {% for m in timeline %}
+      <div class="ms{% if loop.last %} last{% endif %}"><div class="when">{{ m.when }}</div><p>{{ m.what }}</p></div>
+      {% endfor %}
+    </div>
+  </div>
+
+  <div class="row">
+    <div class="card">
+      <h2>{{ labels.next_steps }}</h2>
+      <ol>{% for n in next_steps %}<li><b>{{ n.when }}:</b> {{ n.what }}</li>{% endfor %}</ol>
+    </div>
+    <div class="card warm">
+      <h2>{{ labels.open_questions }}</h2>
+      <ul>{% for q in open_questions %}<li>{{ q }}</li>{% endfor %}</ul>
+    </div>
+  </div>
+
+  <footer>
+    <span><b>{{ ae.name }}</b> · {{ labels.ae_role }} · {{ ae.email }}</span>
+    <span>secfix.com</span>
+  </footer>
+</div>
+</body>
+</html>

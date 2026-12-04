@@ -1,13 +1,16 @@
-# Secfix GTM Engine — Task 1
+# Secfix GTM Engine
 
-One command turns the messy market list into **one week of ranked, reachable accounts** for the
-three BDRs, and can be re-run next week on a new file without creating duplicates or
-overwriting good data.
+**Task 1** turns the messy market list into one week of ranked, reachable accounts for the
+three BDRs, and re-runs next week on a new file without duplicates or overwriting good data.
+**Task 2** turns a call transcript into a follow-up email and a personalised one-pager PDF,
+using only what was actually said. **Task 3** is how it was launched to the AEs.
 
 ```bash
-python -m gtm task1      # build the lists
-python -m gtm verify     # check the output against the brief's rules
-pytest                   # 119 tests, no network
+python -m gtm task1      # the BDR account and contact lists
+python -m gtm task2      # the follow-up email and one-pager for a call
+python -m gtm app        # the AE's review screen in a browser
+python -m gtm verify     # check both tasks' output against the brief's rules
+pytest                   # 137 tests, no network, no API key
 ```
 
 ---
@@ -17,7 +20,8 @@ pytest                   # 119 tests, no network
 ```bash
 python -m venv .venv && source .venv/bin/activate     # Windows: .venv\Scripts\Activate.ps1
 pip install -r requirements.txt
-cp .env.example .env                                   # then put your dn_test_... key in it
+playwright install chromium                            # once, for the one-pager PDF
+cp .env.example .env                                   # DATANEST_API_KEY + ANTHROPIC_API_KEY
 
 # terminal 2 — the vendor API, from inside starter_kit/
 pip install fastapi uvicorn faker                      # or: pip install -r requirements.txt
@@ -96,7 +100,113 @@ customer.
 
 ---
 
-## What the run actually produced
+# Task 2: the follow-up tool
+
+An AE pastes a transcript and gets back an email and a one-pager PDF they can send — with a
+guarantee that nothing in them was invented.
+
+```bash
+python -m gtm task2                                    # the call in the starter kit
+python -m gtm task2 --transcript my_call.md            # any other call
+python -m gtm app                                      # the AE's review screen
+```
+
+## How it works
+
+```
+transcript ──► 1 read      language, call date, who was on the call          [code]
+               2 company   look it up in what Task 1 already knows           [code]
+               3 extract   Claude lists the facts, each with a quote         [LLM]
+               4 verify    drop every fact whose quote is not in the call    [code]  ◄── the guarantee
+               5 dates     resolve "next Thursday" from the call date        [code]
+               6 compose   Claude writes FROM THE FACTS ONLY                 [LLM]
+               7 check     length, invented numbers, leaks, language         [code]
+               8 retry     hand the failures back once, then fall back       [both]
+               9 render    fill Secfix's template, fetch the logo, PDF       [code]
+              10 review    the AE reads, edits and approves                  [human]
+```
+
+## "Never invent anything", made mechanical
+
+The brief's hardest rule is the one a prompt cannot enforce. Three things do:
+
+**1. Every fact must carry a quote that exists in the transcript.** The extractor is asked
+for the quote first and the summary second, and `facts.verify` checks each quote appears in
+the transcript word for word. On the sample call the model offered a Munich office and a
+failed 2024 audit; neither quote was in the transcript, so both were dropped before anything
+was written.
+
+**2. The writer never sees the transcript.** It is given the verified fact list, the company
+record and dates that code resolved — and nothing else. So the budget, the consultancy's
+price, the share of revenue at stake and their opinion of another vendor are not withheld by
+instruction; they are not in the room. A test asserts the compose prompt does not contain
+them.
+
+**3. Code checks the output anyway.** Any number that is in neither a verified fact nor our
+own data is flagged as invented. Internal topics are matched again on the finished text.
+Framework names must be spelled exactly. The email must be under 150 words, in the language
+of the call, address everyone who was on it, and be signed by the AE.
+
+The model is not trusted to mark its own homework either: in the sample it labelled the
+budget, the revenue share and the CertiFlow opinion as `customer_facing: true`, and our own
+detector overruled it on all three.
+
+## Dates are arithmetic, not generation
+
+"Thursday the 12th, ten o'clock", said on Tuesday 3 March 2026, becomes **Thu, 12 March 2026,
+10:00** — computed in `dates.py`, never generated. A model that gets a date wrong produces a
+confident, wrong, customer-facing commitment, which is the worst thing this tool could do.
+
+A phrase the resolver cannot pin down does not become a guess: it becomes
+`[AE to confirm: the date for next step …]`.
+
+## When it cannot do the job
+
+| What happens | What the AE gets |
+| --- | --- |
+| A draft fails a check | One retry with the exact failures handed back |
+| It fails twice | The template draft, built in Python from the same verified facts, flagged for review |
+| No API key, or the API is down | The same template draft. Never an error page |
+| The company is not in Task 1's data | It still works, from the transcript alone, and says the one-pager has no company data behind it |
+| Two companies share a name | It refuses to choose and asks for a domain, rather than putting another company's employee count on a PDF |
+| The logo link is dead (real vendor data has those) | The template shows the company name instead |
+| The one-pager runs long | Whole sentences are dropped until it fits, never mid-sentence, and the AE is told what was removed |
+
+## What it produced for the sample call
+
+`outputs/task2/` — the email, the one-pager PDF, the template JSON, and a review file that
+records every fact used with its quote, every fact rejected with the reason, and the resolved
+dates.
+
+- 21 facts offered → **15 used, 6 rejected**: 2 unverifiable, 4 internal
+- Email: 126 words, addresses Jana and Tobias, signed by Lena, 3 open points marked
+- One-pager: one page, Brandtwerk's logo top right, timeline March → June
+- Michael Brandt, the CEO who signs, is **not** a recipient: he was not on the call
+
+## The review step
+
+`python -m gtm app` opens a Streamlit page: the email in an editable box with a live word
+count, the one-pager to download, and a tab showing every fact it used with the line from the
+call it came from — and every fact it threw away, with why. **Approve** is disabled while a
+check is failing, and it saves the approved version rather than sending anything. Sending
+stays a deliberate act in the AE's own inbox.
+
+---
+
+# Task 3: launching it to the AEs
+
+In [`docs/task3_launch.md`](docs/task3_launch.md): the Slack message (446 characters, inside
+the 500 limit) and the 2:40 Loom script, with the reasoning for both.
+
+The short version: the message opens with the twenty minutes they get back, answers the fear
+they actually have ("it only uses what was actually said"), promises nothing sends
+automatically, and asks for one thing — try it on your next call. The Loom spends its middle
+minute on the `[AE to confirm: …]` markers and on showing the tool *refusing* to mention the
+budget, because that is what turns a tool they distrust into one they use.
+
+---
+
+## What Task 1 actually produced
 
 Measured on the real `companies.csv` (2,978 rows), against the local DataNest API.
 
@@ -325,5 +435,8 @@ then blocking, then Postgres.
 | Writing this code | **AI-assisted** (Claude), with every decision reviewed and every rule tested | The brief expects AI use. The judgement — which key is strong, what to do with a name-only customer match, what the capacity number implies — is mine, and the tests are where I checked it |
 | Normalising, deduping, excluding, scoring, assigning | **Plain code, no LLM** | Every rule is checkable and must be identical on every run. An LLM would be slower, cost money, vary between runs, and could not show a BDR an auditable reason |
 | Industry mapping | **Plain code**: an explicit map, plus a keyword fallback | 72 labels are known and mapped; the fallback stops a new label next week from silently losing a good company. An LLM here would be unpredictable on the 73rd label |
-| Reading a call transcript and writing the follow-up (Task 2) | **LLM, with code checking its output** | Free text is the one input rules cannot handle. Every fact it extracts must carry a verbatim quote that code finds in the transcript, and dates and numbers are computed in code, not generated |
+| Reading a call transcript (Task 2, step 3) | **LLM** | A transcript is free text and what counts as "their situation" is judgement. Rules cannot do it |
+| Writing the email and one-pager (Task 2, step 6) | **LLM, from verified facts only** | Writing well is judgement too — but it is given the fact list, never the transcript, so it cannot repeat anything internal |
+| Dates, language detection, the internal-information check, every validation, the one-page fit (Task 2) | **Plain code** | Each is checkable and must be identical on every run. A wrong date or a leaked budget is the worst thing this tool could produce, so neither is left to a model |
+| Deciding whether the model's own output is safe | **Plain code, overruling the model** | The model marked three internal facts as customer-facing. Its judgement is an input, not a control |
 | Vendor response shapes | **Verified against the running API**, not assumed | The field names, the `moved` answer, the 429 bodies, the `Retry-After` header and the people pagination shape were all read off the real server before any code depended on them |

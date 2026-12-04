@@ -1,18 +1,18 @@
-18:56:27 INFO    read 2978 rows from companies.csv
-18:56:27 INFO    read 60 rows from customers.csv
-18:56:27 INFO    read 6 rows from competitors.csv
-18:56:27 INFO    normalise  rows=2978, with_domain=2708, without_domain=270, country_known=2851, size_known=2450
-18:56:27 INFO    dedupe: 2978 rows -> 2665 companies (313 merged away)
-18:56:27 INFO    master merge: 1558 known + 2665 this week -> 2665 companies (1107 new, 1558 updated, 0 carried forward)
-18:56:28 INFO    csv: kept 1645, excluded 999, review 21
-18:56:28 INFO    enrich: ok=1522 moved=22 not_found=0 failed=0 no_domain=123 quota_skipped=0
-18:56:28 INFO    vendor-id pass merged 2 further duplicate records
-18:56:28 INFO    after_enrichment: kept 1558, excluded 85, review 0
-18:56:28 INFO    contacts: 405 accounts with contacts, 29 companies had none, 667 people pages
-18:56:28 INFO    assign: 300 accounts for 2026-W10 (25 per BDR per day), 1258 carried over, 0 skipped as already worked
-18:56:28 INFO    wrote 300 rows to outputs/task1/accounts.csv
-18:56:28 INFO    wrote 622 rows to outputs/task1/contacts.csv
-18:56:28 INFO    wrote 1258 rows to outputs/task1/carried_over.csv
-18:56:28 INFO    wrote 1084 rows to outputs/task1/excluded.csv
-18:56:28 INFO    wrote 21 rows to outputs/task1/review.csv
-18:56:28 INFO    done: 300 accounts, 838 contacts, 0 API calls (2211 cache hits)
+19:50:37 INFO    read 2978 rows from companies.csv
+19:50:37 INFO    read 60 rows from customers.csv
+19:50:37 INFO    read 6 rows from competitors.csv
+19:50:37 INFO    normalise  rows=2978, with_domain=2708, without_domain=270, country_known=2851, size_known=2450
+19:50:37 INFO    dedupe: 2978 rows -> 2665 companies (313 merged away)
+19:50:37 INFO    master merge: 0 known + 2665 this week -> 2665 companies (2665 new, 0 updated, 0 carried forward)
+19:50:37 INFO    csv: kept 1645, excluded 999, review 21
+19:57:47 INFO    enrich: ok=1522 moved=22 not_found=0 failed=0 no_domain=123 quota_skipped=0
+19:57:47 INFO    vendor-id pass merged 2 further duplicate records
+19:57:47 INFO    after_enrichment: kept 1558, excluded 85, review 0
+20:00:45 INFO    contacts: 405 accounts with contacts, 29 companies had none, 667 people pages
+20:00:45 INFO    assign: 300 accounts for 2026-W10 (25 per BDR per day), 1258 carried over, 0 skipped as already worked
+20:00:45 INFO    wrote 300 rows to outputs/task1/accounts.csv
+20:00:45 INFO    wrote 622 rows to outputs/task1/contacts.csv
+20:00:45 INFO    wrote 1258 rows to outputs/task1/carried_over.csv
+20:00:45 INFO    wrote 1084 rows to outputs/task1/excluded.csv
+20:00:45 INFO    wrote 21 rows to outputs/task1/review.csv
+20:00:45 INFO    done: 300 accounts, 838 contacts, 2272 API calls (2 cache hits)

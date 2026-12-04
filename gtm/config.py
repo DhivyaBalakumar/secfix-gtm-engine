@@ -188,3 +188,37 @@ API_BACKOFF_BASE = 0.5         # seconds: 0.5, 1, 2, 4 (+ jitter)
 API_TIMEOUT = 20
 
 STATE_DB = ROOT / "data" / "state" / "gtm.sqlite"
+
+# --- Task 2: the follow-up tool ---
+ANTHROPIC_API_KEY = os.environ.get("ANTHROPIC_API_KEY", "")
+ANTHROPIC_MODEL = os.environ.get("ANTHROPIC_MODEL", "claude-sonnet-5-5")
+LLM_MAX_TOKENS = 4000
+LLM_MAX_RETRIES = 3
+LLM_BACKOFF_BASE = 1.0
+LLM_TIMEOUT = 90
+
+AE_FALLBACK_EMAIL = os.environ.get("AE_EMAIL", "hello@secfix.example")
+EMAIL_MAX_WORDS = 150              # followup_brief.md: "Max. 150 words"
+ONEPAGER_STEPS = 3                 # "3 steps, tailored to what we heard"
+AE_CONFIRM_PREFIX = "AE to confirm"
+
+# followup_brief.md: "Write framework names exactly". Anything the model writes that looks
+# like one of these but is spelled differently is a check failure, not a style preference.
+FRAMEWORK_NAMES = ("ISO 27001", "TISAX AL2", "TISAX AL3", "TISAX", "SOC 2", "NIS2", "GDPR")
+FRAMEWORK_MISSPELLINGS = {
+    "iso27001": "ISO 27001", "iso 27 001": "ISO 27001", "iso-27001": "ISO 27001",
+    "soc2": "SOC 2", "soc-2": "SOC 2", "tisax al 2": "TISAX AL2",
+    "tisax level 2": "TISAX AL2", "tisax assessment level 2": "TISAX AL2",
+}
+
+# followup_brief.md: "Nothing internal in customer-facing text: their budget, their revenue
+# numbers, what they think of competitors, our internal notes." These are matched against the
+# generated text; a hit blocks the draft rather than merely warning.
+INTERNAL_TOPIC_WORDS = (
+    "budget", "revenue", "turnover", "umsatz", "quote from", "quoted", "angebot",
+    "competitor", "wettbewerber", "consultancy", "beratungshaus",
+)
+INTERNAL_TOPIC_PHRASES = (
+    "a third of", "ein drittel", "budget approved", "budget freigegeben",
+    "reference point", "cheaper than", "more expensive than", "guenstiger als",
+)

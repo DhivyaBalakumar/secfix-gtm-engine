@@ -25,10 +25,10 @@
     "no_domain_ambiguous": 6
   },
   "master": {
-    "known": 1558,
+    "known": 0,
     "this_week": 2665,
-    "added": 1107,
-    "updated": 1558,
+    "added": 2665,
+    "updated": 0,
     "carried_from_master": 0,
     "companies_out": 2665
   },
@@ -48,10 +48,13 @@
   },
   "pre_score": {
     "scored": 1645,
-    "top_score": 97
+    "top_score": 74
   },
   "enrich": {
-    "cache_hits": 2211,
+    "quota_remaining": 7728,
+    "api_calls": 2272,
+    "transient_errors": 63,
+    "cache_hits": 2,
     "attempted": 1522,
     "ok": 1522,
     "moved": 22,
@@ -104,13 +107,13 @@
     }
   },
   "state": {
-    "companies_added": 0,
-    "companies_updated": 1558,
+    "companies_added": 1558,
+    "companies_updated": 0,
     "assignments_saved": 300
   },
   "api": {
-    "calls": 0,
-    "cache_hits": 2211,
-    "quota_remaining": null
+    "calls": 2272,
+    "cache_hits": 2,
+    "quota_remaining": 7728
   }
 }
