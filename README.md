@@ -412,7 +412,7 @@ python -c "import json;print(json.load(open('outputs/task1/run_summary.json'))['
 The order I would actually do it in: incremental enrichment first (it removes the 2.8 hours),
 then blocking, then Postgres.
 
-## What I would build next
+## What I would build next, and the impact
 
 - **Push straight to the CRM instead of exporting CSVs.** Upserting by domain would keep re-runs
   duplicate-free and save the team from manual imports every Monday.
