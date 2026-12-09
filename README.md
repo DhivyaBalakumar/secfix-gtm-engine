@@ -1,9 +1,10 @@
 # Secfix GTM Engine
 
-**Task 1** turns the messy market list into one week of ranked, reachable accounts for the
-three BDRs, and re-runs next week on a new file without duplicates or overwriting good data.
-**Task 2** turns a call transcript into a follow-up email and a personalised one-pager PDF,
-using only what was actually said. **Task 3** is how it was launched to the AEs.
+This repo covers three GTM workflows. **Task 1** takes a messy prospect CSV, deduplicates and
+enriches it, and hands three BDRs a week's worth of ranked accounts and contacts—designed so
+re-running it next week on a fresh export merges cleanly without duplicates or lost history.
+**Task 2** drafts a follow-up email and a one-page PDF from a call transcript, grounded strictly
+in what was said. **Task 3** is the rollout plan to get the AE team using it.
 
 ```bash
 python -m gtm task1      # the BDR account and contact lists
@@ -27,11 +28,6 @@ cp .env.example .env                                   # DATANEST_API_KEY + ANTH
 pip install fastapi uvicorn faker                      # or: pip install -r requirements.txt
 uvicorn enrichment_api.app:app --port 8000
 ```
-
-> **On `starter_kit/`:** only the files Task 1 reads are in this repo — `companies.csv`,
-> `customers.csv`, `competitors.csv` and `enrichment_api/`. Drop the full starter kit in over
-> the top to get the rest (`ICP.md`, `personas.md`, and everything Task 2 needs). The paths the
-> commands default to are unchanged either way.
 
 `.env` is git-ignored; only `.env.example` is committed. Nothing in the repo contains a key.
 
@@ -176,7 +172,7 @@ A phrase the resolver cannot pin down does not become a guess: it becomes
 
 `outputs/task2/` — the email, the one-pager PDF, the template JSON, and a review file that
 records every fact used with its quote, every fact rejected with the reason, and the resolved
-dates.
+dates. The committed Task 2 output was produced with a scripted stand-in, not a live model.
 
 - 21 facts offered → **15 used, 6 rejected**: 2 unverifiable, 4 internal
 - Email: 126 words, addresses Jana and Tobias, signed by Lena, 3 open points marked
@@ -314,7 +310,7 @@ the master table and ranks the union. Measured: with the master merge the second
 full 300; without it, the same thin file produced 172.
 
 **The capacity number is the deliverable.** 3 BDRs × 25 accounts × 4 days = 300. The list is one
-week of work, split per person and per day by a snake draft so every BDR gets a comparable mix
+week of work, split per person and per day in turn (round-robin) so every BDR gets a comparable mix
 of quality, with everything else ranked in `carried_over.csv`.
 
 **Nothing that passes the gates disappears.** An early version dropped companies with no
@@ -416,17 +412,20 @@ python -c "import json;print(json.load(open('outputs/task1/run_summary.json'))['
 The order I would actually do it in: incremental enrichment first (it removes the 2.8 hours),
 then blocking, then Postgres.
 
-## What I would build next, and the impact
+## What I would build next
 
-1. **Write to the CRM instead of a CSV** (upsert by domain, so re-runs create no duplicates).
-   Removes the manual import step and makes the BDRs' list live rather than a file.
-2. **Incremental enrichment.** Cuts the weekly run from thousands of calls to a few hundred,
-   which is what makes a daily refresh affordable.
-3. **Feed outcomes back into the score.** Today the weights are my judgement. With replies and
-   meetings per segment, they become measured — the single biggest lever on conversion.
-4. **A real intent signal** (job ads, customer security questionnaires, funding news) with a
-   "why now" line per account, so the BDR's first sentence writes itself.
-5. **Contact verification before handover**, so a BDR never opens a bounced address.
+- **Push straight to the CRM instead of exporting CSVs.** Upserting by domain would keep re-runs
+  duplicate-free and save the team from manual imports every Monday.
+- **Incremental enrichment.** Right now a full run checks too many records; only enriching new or
+  changed rows would drop API usage from thousands of calls to a few hundred and make daily
+  refreshes realistic.
+- **Tune scoring weights with real outcomes.** The current point weights are guesswork. Tracking
+  which segments actually reply or book meetings would let us adjust the scoring based on data
+  rather than gut feel.
+- **Better timing signals.** Pulling in things like security-related job postings, funding rounds,
+  or vendor security questionnaires would give BDRs a concrete reason to reach out right now.
+- **Email verification before handover.** Checking addresses before assigning accounts would save
+  reps from wasting time on bounces.
 
 ## Where I used AI, and where I did not
 

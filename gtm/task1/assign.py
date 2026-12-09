@@ -31,7 +31,7 @@ def assign(contactable, all_ranked, already_assigned, week,
     contact, which keep their flag and their reason. Nothing that passed the gates may vanish
     from the deliverables just because the vendor had no person for it.
 
-    The split is a snake draft by rank: account 1 -> BDR 1, account 2 -> BDR 2, account 3 ->
+    The split is round-robin by rank: account 1 -> BDR 1, account 2 -> BDR 2, account 3 ->
     BDR 3, account 4 -> BDR 1 ... so every BDR gets a comparable mix of quality instead of one
     of them getting the whole top of the list.
     """
