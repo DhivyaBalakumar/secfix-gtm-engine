@@ -179,7 +179,7 @@ WEIGHTS = {
 }
 
 # --- DataNest API (README: 5 req/s, 10,000/day, Bearer key starting dn_test_) ---
-API_BASE_URL = os.environ.get("DATANEST_BASE_URL", "http://localhost:8000")
+API_BASE_URL = os.environ.get("DATANEST_BASE_URL", "http://127.0.0.1:8000")
 API_KEY = os.environ.get("DATANEST_API_KEY", "")
 API_RATE_PER_SECOND = 5
 API_DAILY_QUOTA = 10_000
