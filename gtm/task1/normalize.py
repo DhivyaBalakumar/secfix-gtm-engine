@@ -83,15 +83,15 @@ def clean_domain(raw):
     if "@" in value:
         value = value.split("@")[-1]
 
+    for wrong, right in _DOMAIN_TYPOS.items():
+        value = value.replace(wrong, right)
+
     for scheme in ("https://", "http://", "//"):
         if value.startswith(scheme):
             value = value[len(scheme):]
     if value.startswith("www."):
         value = value[4:]
     value = value.split("/")[0].split("?")[0].split(":")[0]
-
-    for wrong, right in _DOMAIN_TYPOS.items():
-        value = value.replace(wrong, right)
 
     value = value.strip().strip(".")
     value = re.sub(r"\.{2,}", ".", value)
