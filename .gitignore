@@ -13,3 +13,6 @@ data/state/
 # as the deliverable. Everything else under outputs/ stays out.
 outputs/*
 !outputs/task1/
+
+*.log
+!outputs/task1/run.log
