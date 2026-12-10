@@ -22,7 +22,7 @@ pytest                   # 142 tests, no network, no API key
 python -m venv .venv && source .venv/bin/activate     # Windows: .venv\Scripts\Activate.ps1
 pip install -r requirements.txt
 playwright install chromium                            # once, for the one-pager PDF
-cp .env.example .env                                   # DATANEST_API_KEY + ANTHROPIC_API_KEY or GEMINI_API_KEY
+cp .env.example .env                                   # DATANEST_API_KEY + ANTHROPIC_API_KEY, or GEMINI_API_KEY with LLM_PROVIDER=gemini
 
 # terminal 2 — the vendor API, from inside starter_kit/
 pip install fastapi uvicorn faker                      # or: pip install -r requirements.txt
@@ -128,9 +128,8 @@ The brief's hardest rule is the one a prompt cannot enforce. Three things do:
 
 **1. Every fact must carry a quote that exists in the transcript.** The extractor is asked
 for the quote first and the summary second, and `facts.verify` checks each quote appears in
-the transcript word for word. On the sample call the model offered a Munich office and a
-failed 2024 audit; neither quote was in the transcript, so both were dropped before anything
-was written.
+the transcript word for word. With the scripted stand-in model used while building, it offered a Munich office and a
+failed 2024 audit; neither quote was in the transcript, so both were dropped before anything was written. In the committed live run, all 16 offered facts had real quotes.
 
 **2. The writer never sees the transcript.** It is given the verified fact list, the company
 record and dates that code resolved — and nothing else. So the budget, the consultancy's
@@ -143,9 +142,8 @@ own data is flagged as invented. Internal topics are matched again on the finish
 Framework names must be spelled exactly. The email must be under 150 words, in the language
 of the call, address everyone who was on it, and be signed by the AE.
 
-The model is not trusted to mark its own homework either: in the sample it labelled the
-budget, the revenue share and the CertiFlow opinion as `customer_facing: true`, and our own
-detector overruled it on all three.
+The model is not trusted to mark its own homework either: with the scripted stand-in it labelled the
+budget, the revenue share and the CertiFlow opinion as `customer_facing: true`, and our own detector overruled it on all three. The live Gemini run marked all three internal itself.
 
 ## Dates are arithmetic, not generation
 
