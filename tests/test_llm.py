@@ -34,7 +34,7 @@ def test_gemini_success(monkeypatch):
     assert client.calls == 1
     assert client.payloads == [{
         "contents": [{"parts": [{"text": "Return JSON"}]}],
-        "generationConfig": {"temperature": 0},
+        "generationConfig": {"temperature": 0, "responseMimeType": "application/json"},
     }]
 
 

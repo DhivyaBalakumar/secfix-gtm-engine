@@ -99,7 +99,7 @@ class LLMClient:
 
     def _build_payload(self, prompt, system=None, max_tokens=None, temperature=0):
         if self.provider == "gemini":
-            generation_config = {"temperature": temperature}
+            generation_config = {"temperature": temperature, "responseMimeType": "application/json"}
             if max_tokens is not None:
                 generation_config["maxOutputTokens"] = max_tokens
             payload = {
