@@ -437,3 +437,15 @@ then blocking, then Postgres.
 | Dates, language detection, the internal-information check, every validation, the one-page fit (Task 2) | **Plain code** | Each is checkable and must be identical on every run. A wrong date or a leaked budget is the worst thing this tool could produce, so neither is left to a model |
 | Deciding whether the model's own output is safe | **Plain code, overruling the model** | The model marked three internal facts as customer-facing. Its judgement is an input, not a control |
 | Vendor response shapes | **Verified against the running API**, not assumed | The field names, the `moved` answer, the 429 bodies, the `Retry-After` header and the people pagination shape were all read off the real server before any code depended on them |
+
+## Troubleshooting
+
+- **`pytest` fails on `playwright`**: the one-pager PDF needs a browser. Run `pip install -r requirements.txt` and `playwright install chromium`. Without Playwright installed, those two tests are skipped instead of failing.
+- **Task 2 writes the short template email and the log shows a 404 from Gemini**: Google has retired that model name. Pick a current free model in Google AI Studio and set `GEMINI_MODEL=<name>` in `.env`. The default is `gemini-3.5-flash-lite`.
+- **Task 2 uses the template with no error**: no key is set for the chosen provider. Set `LLM_PROVIDER` and the matching key in `.env`. The template is on purpose, and the review file says so.
+- **Gemini free tier returns 429 or 503**: the client retries with backoff, and if it keeps failing the template is used. Wait a minute and run again.
+- **Task 1 hangs on the first enrich call (Windows)**: use `DATANEST_BASE_URL=http://127.0.0.1:8000`, not `localhost`, which can resolve to IPv6 first.
+- **Task 1 reports `rate_limited` or quota errors**: the vendor allows 5 requests a second and 10,000 calls until its server restarts. About 3% of calls fail at random and are retried.
+- **`python -m gtm app` says `No module named streamlit`**: run `pip install -r requirements.txt`.
+- **Umlauts look wrong in Excel**: the CSVs are UTF-8 with a byte-order mark so Excel reads them correctly. Other tools may show the mark as an extra character.
+- **The committed `run.log` says 838 contacts but `contacts.csv` has 622**: that log line counted every contact fetched for the 405 candidate accounts, before the list was cut to the 300 assigned accounts. The CSV is right, and newer runs log the exported count.
