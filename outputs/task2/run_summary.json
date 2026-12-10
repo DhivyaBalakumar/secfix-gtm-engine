@@ -8,29 +8,30 @@
     "matched": true,
     "how": "matched on name (brandtwerk-software.de)"
   },
+  "llm": {
+    "calls": 5,
+    "retries": 2
+  },
   "facts": {
-    "usable": 15,
-    "rejected": 6,
-    "unverifiable": 2
+    "usable": 12,
+    "rejected": 4,
+    "unverifiable": 0
   },
   "dates": {
     "resolved": 2,
     "unresolved": 0
   },
   "compose": {
-    "attempts": 1,
+    "attempts": 2,
     "blocking": 0,
     "warnings": 0,
     "passed": true,
-    "note": "2 fact(s) dropped: the quote was not in the transcript"
-  },
-  "enrich": {
-    "quota_remaining": 7723
+    "note": ""
   },
   "render": {
     "pdf": true,
-    "logo": true,
+    "logo": false,
     "fits_one_page": true,
-    "tightened": 1
+    "tightened": 0
   }
 }

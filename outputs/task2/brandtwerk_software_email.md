@@ -1,20 +1,19 @@
 **To:** Jana Kessler, Tobias Wendt
 **From:** Lena Vogt
-**Subject:** Brandtwerk Software × Secfix: summary and next steps
+**Subject:** Brandtwerk × Secfix: summary and next steps
 
 Hi Jana, hi Tobias,
 
-thanks for the open conversation today. Your largest automotive customer needs TISAX AL2 before the new framework contract can be extended, and the deadline is the end of June.
+thanks for the open conversation today. Your largest customer requires TISAX AL2 by the end of June for a framework contract.
 
 What we heard:
-- Your customer requires TISAX AL2 by the end of June.
-- Security questionnaires are answered by hand; one took Tobias almost two weeks.
-- You run Microsoft 365, Azure, Entra ID and Intune, with policies from 2021 and no risk register.
+- Your biggest customer requires TISAX AL2 by the end of June.
+- Your current policies from 2021 are mostly in Confluence and partly outdated, and you track risks in Excel.
+- Your tech stack includes Microsoft 365, Azure, Entra ID, Jira, Confluence, and Intune.
 
-**Next step:** demo with Michael on Thu, 12 March 2026, 10:00. I'll send the invite.
+Next step: meeting with Michael Brandt, Jana Kessler, and Tobias Wendt on Thu, 12 March 2026, 10:00.
 
-As promised, I'll come back on the Jira integration, a price range and an automotive reference.
-[AE to confirm: Jira integration] [AE to confirm: price range] [AE to confirm: automotive reference]
+As promised, I will check with the product team regarding Jira integration and check for an automotive reference customer. [AE to confirm: Jira integration] [AE to confirm: automotive reference customer]
 
 Best,
 Lena

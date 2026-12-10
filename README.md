@@ -11,7 +11,7 @@ python -m gtm task1      # the BDR account and contact lists
 python -m gtm task2      # the follow-up email and one-pager for a call
 python -m gtm app        # the AE's review screen in a browser
 python -m gtm verify     # check both tasks' output against the brief's rules
-pytest                   # 137 tests, no network, no API key
+pytest                   # 142 tests, no network, no API key
 ```
 
 ---
@@ -22,7 +22,7 @@ pytest                   # 137 tests, no network, no API key
 python -m venv .venv && source .venv/bin/activate     # Windows: .venv\Scripts\Activate.ps1
 pip install -r requirements.txt
 playwright install chromium                            # once, for the one-pager PDF
-cp .env.example .env                                   # DATANEST_API_KEY + ANTHROPIC_API_KEY
+cp .env.example .env                                   # DATANEST_API_KEY + ANTHROPIC_API_KEY or GEMINI_API_KEY
 
 # terminal 2 — the vendor API, from inside starter_kit/
 pip install fastapi uvicorn faker                      # or: pip install -r requirements.txt
@@ -112,10 +112,10 @@ python -m gtm app                                      # the AE's review screen
 ```
 transcript ──► 1 read      language, call date, who was on the call          [code]
                2 company   look it up in what Task 1 already knows           [code]
-               3 extract   Claude lists the facts, each with a quote         [LLM]
+               3 extract   The LLM lists the facts, each with a quote        [LLM]
                4 verify    drop every fact whose quote is not in the call    [code]  ◄── the guarantee
                5 dates     resolve "next Thursday" from the call date        [code]
-               6 compose   Claude writes FROM THE FACTS ONLY                 [LLM]
+               6 compose   The LLM writes FROM THE FACTS ONLY                [LLM]
                7 check     length, invented numbers, leaks, language         [code]
                8 retry     hand the failures back once, then fall back       [both]
                9 render    fill Secfix's template, fetch the logo, PDF       [code]
@@ -172,10 +172,10 @@ A phrase the resolver cannot pin down does not become a guess: it becomes
 
 `outputs/task2/` — the email, the one-pager PDF, the template JSON, and a review file that
 records every fact used with its quote, every fact rejected with the reason, and the resolved
-dates. The committed Task 2 output was produced with a scripted stand-in, not a live model.
+dates. The committed Task 2 output was produced with a live model (Gemini, free tier, model gemini-3.5-flash-lite).
 
-- 21 facts offered → **15 used, 6 rejected**: 2 unverifiable, 4 internal
-- Email: 126 words, addresses Jana and Tobias, signed by Lena, 3 open points marked
+- 16 facts offered → **12 used, 4 rejected**: all 4 internal (revenue at stake, the consultancy quote, the budget, a price-range promise)
+- Email: 122 words, addresses Jana and Tobias, signed by Lena, 2 open points marked
 - One-pager: one page, Brandtwerk's logo top right, timeline March → June
 - Michael Brandt, the CEO who signs, is **not** a recipient: he was not on the call
 
