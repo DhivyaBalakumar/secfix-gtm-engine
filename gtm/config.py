@@ -190,8 +190,11 @@ API_TIMEOUT = 20
 STATE_DB = ROOT / "data" / "state" / "gtm.sqlite"
 
 # --- Task 2: the follow-up tool ---
+LLM_PROVIDER = os.environ.get("LLM_PROVIDER", "anthropic").strip().lower()
 ANTHROPIC_API_KEY = os.environ.get("ANTHROPIC_API_KEY", "")
 ANTHROPIC_MODEL = os.environ.get("ANTHROPIC_MODEL", "claude-sonnet-5-5")
+GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY", "")
+GEMINI_MODEL = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash")
 LLM_MAX_TOKENS = 4000
 LLM_MAX_RETRIES = 3
 LLM_BACKOFF_BASE = 1.0

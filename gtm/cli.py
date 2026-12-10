@@ -60,8 +60,12 @@ def main(argv=None):
         return 0
 
     if args.command == "task2":
-        if not config.ANTHROPIC_API_KEY:
-            parser.error("ANTHROPIC_API_KEY is not set. Put it in .env. "
+        if config.LLM_PROVIDER == "gemini":
+            has_key, key_var = bool(config.GEMINI_API_KEY), "GEMINI_API_KEY"
+        else:
+            has_key, key_var = bool(config.ANTHROPIC_API_KEY), "ANTHROPIC_API_KEY"
+        if not has_key:
+            parser.error(f"{key_var} is not set. Put it in .env. "
                          "(The tests run without one; the real tool needs it.)")
         from gtm.task2 import pipeline as task2_pipeline
         result = task2_pipeline.run(args.transcript, args.out, company_hint=args.company,
