@@ -1,7 +1,7 @@
 # Secfix GTM Engine
 
 This repo covers three GTM workflows. **Task 1** takes a messy prospect CSV, deduplicates and
-enriches it, and hands three BDRs a week's worth of ranked accounts and contacts—designed so
+enriches it, and hands three BDRs a week's worth of ranked accounts and contacts - designed so
 re-running it next week on a fresh export merges cleanly without duplicates or lost history.
 **Task 2** drafts a follow-up email and a one-page PDF from a call transcript, grounded strictly
 in what was said. **Task 3** is the rollout plan to get the AE team using it.
@@ -24,7 +24,7 @@ pip install -r requirements.txt
 playwright install chromium                            # once, for the one-pager PDF
 cp .env.example .env                                   # DATANEST_API_KEY + ANTHROPIC_API_KEY, or GEMINI_API_KEY with LLM_PROVIDER=gemini
 
-# terminal 2 — the vendor API, from inside starter_kit/
+# terminal 2 - the vendor API, from inside starter_kit/
 pip install fastapi uvicorn faker                      # or: pip install -r requirements.txt
 uvicorn enrichment_api.app:app --port 8000
 ```
@@ -55,6 +55,11 @@ Outputs land in `outputs/task1/`:
 ---
 
 ## Architecture
+
+![Task 1 pipeline in three phases: free filtering, enrichment, delivery](docs/lead-pipeline.png)
+
+The same flow as text, with the SQLite state:
+
 
 ```
 starter_kit/companies.csv ─┐
@@ -91,14 +96,14 @@ starter_kit/companies.csv ─┐
 **Reusability.** `common/` mentions no company, ICP or persona: it is "a client for a
 rate-limited JSON API with a cache" plus "upsert records by key", and Task 2 reuses both
 unchanged. `normalize.py` is pure and portable across any DACH B2B list. `score.py` is
-deliberately Secfix-specific — it *is* the ICP, and it is the file that should change per
+deliberately Secfix-specific - it *is* the ICP, and it is the file that should change per
 customer.
 
 ---
 
 # Task 2: the follow-up tool
 
-An AE pastes a transcript and gets back an email and a one-pager PDF they can send — with a
+An AE pastes a transcript and gets back an email and a one-pager PDF they can send - with a
 guarantee that nothing in them was invented.
 
 ```bash
@@ -132,7 +137,7 @@ the transcript word for word. With the scripted stand-in model used while buildi
 failed 2024 audit; neither quote was in the transcript, so both were dropped before anything was written. In the committed live run, all 16 offered facts had real quotes.
 
 **2. The writer never sees the transcript.** It is given the verified fact list, the company
-record and dates that code resolved — and nothing else. So the budget, the consultancy's
+record and dates that code resolved - and nothing else. So the budget, the consultancy's
 price, the share of revenue at stake and their opinion of another vendor are not withheld by
 instruction; they are not in the room. A test asserts the compose prompt does not contain
 them.
@@ -148,7 +153,7 @@ budget, the revenue share and the CertiFlow opinion as `customer_facing: true`, 
 ## Dates are arithmetic, not generation
 
 "Thursday the 12th, ten o'clock", said on Tuesday 3 March 2026, becomes **Thu, 12 March 2026,
-10:00** — computed in `dates.py`, never generated. A model that gets a date wrong produces a
+10:00** - computed in `dates.py`, never generated. A model that gets a date wrong produces a
 confident, wrong, customer-facing commitment, which is the worst thing this tool could do.
 
 A phrase the resolver cannot pin down does not become a guess: it becomes
@@ -168,7 +173,7 @@ A phrase the resolver cannot pin down does not become a guess: it becomes
 
 ## What it produced for the sample call
 
-`outputs/task2/` — the email, the one-pager PDF, the template JSON, and a review file that
+`outputs/task2/` - the email, the one-pager PDF, the template JSON, and a review file that
 records every fact used with its quote, every fact rejected with the reason, and the resolved
 dates. The committed Task 2 output was produced with a live model (Gemini, free tier, model gemini-3.5-flash-lite).
 
@@ -181,7 +186,7 @@ dates. The committed Task 2 output was produced with a live model (Gemini, free 
 
 `python -m gtm app` opens a Streamlit page: the email in an editable box with a live word
 count, the one-pager to download, and a tab showing every fact it used with the line from the
-call it came from — and every fact it threw away, with why. **Approve** is disabled while a
+call it came from - and every fact it threw away, with why. **Approve** is disabled while a
 check is failing, and it saves the approved version rather than sending anything. Sending
 stays a deliberate act in the AE's own inbox.
 
@@ -194,7 +199,7 @@ the 500 limit) and the 2:40 Loom script, with the reasoning for both.
 
 The short version: the message opens with the twenty minutes they get back, answers the fear
 they actually have ("it only uses what was actually said"), promises nothing sends
-automatically, and asks for one thing — try it on your next call. The Loom spends its middle
+automatically, and asks for one thing - try it on your next call. The Loom spends its middle
 minute on the `[AE to confirm: …]` markers and on showing the tool *refusing* to mention the
 budget, because that is what turns a tool they distrust into one they use.
 
@@ -208,18 +213,18 @@ Measured on the real `companies.csv` (2,978 rows), against the local DataNest AP
 | --- | --- |
 | Loaded | 2,978 rows |
 | Usable domain | 2,708 (154 blank, 116 were LinkedIn URLs, so no domain to look up) |
-| After dedupe | **2,665 companies** — 313 rows merged away |
+| After dedupe | **2,665 companies** - 313 rows merged away |
 | Excluded | 999 on CSV data, 85 more once the vendor filled in country or size: 470 wrong industry, 290 outside DACH, 170 wrong size, 43 customers by domain, 20 customers by name, 6 competitors |
 | Held for review | 21 possible customers (name matches, domain differs) |
 | Enriched | 1,522 lookups succeeded, **22 `moved` domains followed**, 0 failures, 123 skipped for having no domain |
 | Second dedupe pass | 2 further duplicates found by the vendor's own company id |
 | Contacts | 405 companies tried, 29 had nobody matching a persona, 667 people pages fetched |
-| **Monday list** | **300 accounts, 622 contacts** — 100 per BDR, 75 per day, exactly 25 per BDR per day |
+| **Monday list** | **300 accounts, 622 contacts** - 100 per BDR, 75 per day, exactly 25 per BDR per day |
 | Carried over | 1,258 companies, ranked, for following weeks |
 | API cost | ~2,200 calls on a cold run; **0 on the second run** |
 
 Scores run from 97 down to 60 across the 300. All of them are in DACH, all tech or tech-near,
-and **none of them already holds ISO 27001** — the deprioritisation works. 66 raised funding in
+and **none of them already holds ISO 27001** - the deprioritisation works. 66 raised funding in
 the last 12 months, 96 are hiring for a security role.
 
 ### An unplanned sanity check
@@ -228,7 +233,7 @@ The top-ranked company out of 2,978 is **Brandtwerk Software GmbH**, and the thr
 pipeline picked for it are **Michael Brandt (CEO)**, **Dr. Jana Kessler (CTO)** and **Tobias
 Wendt (Head of IT)**.
 
-That is the company in `call_transcript.md`, and those are exactly the three people in it — Jana
+That is the company in `call_transcript.md`, and those are exactly the three people in it - Jana
 and Tobias were on the call, and Michael is the CEO who signs. The pipeline had no knowledge of
 the transcript; it reached that company and those people from the ICP and the personas alone.
 The brief says Brandtwerk came from the Task 1 list, so this is independent confirmation that
@@ -253,8 +258,8 @@ the byte-identical guarantee.
 
 ## Decisions and trade-offs
 
-**Rules, not an LLM, for all of Task 1.** Every decision here — is this the same company, is it
-in the ICP, how does it rank — is checkable against a written rule. Rules are free, instant,
+**Rules, not an LLM, for all of Task 1.** Every decision here - is this the same company, is it
+in the ICP, how does it rank - is checkable against a written rule. Rules are free, instant,
 identical on every run, and a BDR can read the reason. An LLM would make all four worse and add
 a failure mode. The LLM belongs in Task 2, where the input is free text.
 
@@ -266,14 +271,14 @@ domain attach to a twin only when there is **exactly one** candidate; two candid
 `ambiguous_name_match` and no guess.
 
 **A second dedupe pass on the vendor's company id.** The vendor's own id is a stronger identity
-than anything in the CSV, so when two of our records resolve to the same DataNest company —
-usually because one used an old domain and the lookup answered `moved` — they really are one.
+than anything in the CSV, so when two of our records resolve to the same DataNest company  - 
+usually because one used an old domain and the lookup answered `moved` - they really are one.
 This is the only place two records that both had domains may be merged, and only on the
 vendor's authority.
 
 **Filter before spending quota.** The vendor allows 10,000 calls a day. Running the free CSV
 gates first takes 2,665 companies down to ~1,645 before a single lookup, and people are fetched
-only for the top ~400 — enough to fill 300 slots with replacements for the unreachable ones.
+only for the top ~400 - enough to fill 300 slots with replacements for the unreachable ones.
 A full cold run costs roughly 2,000 calls; the second run costs **zero**.
 
 **Fill gaps, never overwrite.** A value a human put in the CRM export is never replaced by a
@@ -293,7 +298,7 @@ lead costs one lead. 21 companies landed here.
 
 **Old CRM notes are signals, never silent exclusions.** `not interested 2024` is two years old,
 so it is a penalty and a visible flag, not a deletion. `already has ISO?` is unconfirmed
-hearsay, so it gets a small penalty — the full penalty applies only when the vendor confirms the
+hearsay, so it gets a small penalty - the full penalty applies only when the vendor confirms the
 certificate. When two merged rows disagree, both notes are kept and `conflicting_crm_notes` is
 raised.
 
@@ -323,7 +328,7 @@ the "run it twice" rule verifiable instead of a claim.
 - **A live Apollo/Clay-style adapter.** The inputs are CSVs by design here; the client already
   handles pagination and rate limits, so a new source is a new `load` function, not new plumbing.
 - **Fuzzy name matching** (`rapidfuzz`). Exact normalised keys already recover the real
-  duplicates in this data. Fuzzy matching would add false merges — the expensive kind of error —
+  duplicates in this data. Fuzzy matching would add false merges - the expensive kind of error  - 
   and needs a review queue to be safe.
 - **Rules in YAML/JSON instead of `config.py`.** More reusable, but `config.py` is already one
   file a colleague can edit, and depth beats breadth.
@@ -342,7 +347,7 @@ the "run it twice" rule verifiable instead of a claim.
 3. **IT consulting is a fit** (ICP: "IT services"), but **management consulting is not**.
    **E-commerce is not** (ICP: retail). **Banking and insurance are not**, but **fintech is**.
 4. **"Automotive Software" is a tech company** by what it builds, while the automotive/TISAX
-   urgency signal is detected from the raw label separately — so Brandtwerk-type companies get
+   urgency signal is detected from the raw label separately - so Brandtwerk-type companies get
    both the tech score and the TISAX signal.
 5. **`not interested 2024` accounts may be re-contacted** after two years, ranked lower.
 6. **BDR territories are unknown**, so the split is by rank, not by country or language.
@@ -350,7 +355,7 @@ the "run it twice" rule verifiable instead of a claim.
    stays and is ranked with lower confidence.
 8. **`wrong contact` concerns the person, not the company**, so the company stays and contacts
    are re-picked from the vendor.
-9. **A company with no vendor record is not contactable this week** — it is carried over, not
+9. **A company with no vendor record is not contactable this week** - it is carried over, not
    deleted.
 10. **A 404 from the vendor is cached**: it is a fact about their data, and re-asking next week
     would spend quota to learn the same thing.
@@ -373,7 +378,7 @@ Four independent layers. A bug has to pass all four.
 | **Output verification** | `python -m gtm verify` | The *real* run produced something invalid |
 
 Tests prove the code is right on data I invented and already know the answer to. `verify` proves
-the real run is valid on 2,978 rows nobody has checked by hand — you cannot unit-test that, but
+the real run is valid on 2,978 rows nobody has checked by hand - you cannot unit-test that, but
 you can assert what must be true of it:
 
 counts balance · no customer or competitor in the list · every account passes the ICP gates · no
@@ -383,7 +388,7 @@ most 3 contacts per company.
 
 The end-to-end dataset is 20 rows in `tests/conftest.py`, one per trap, with the expected result
 worked out by hand in the docstring. The fake vendor returns answers in the shape verified
-against the real API, and `FakeClient` replaces **only** the network — so the cache, retries and
+against the real API, and `FakeClient` replaces **only** the network - so the cache, retries and
 rate limiter under test are the production code.
 
 **To check the run-twice rule yourself:**
@@ -401,9 +406,9 @@ python -c "import json;print(json.load(open('outputs/task1/run_summary.json'))['
 | What breaks | Why | Fix |
 | --- | --- | --- |
 | **Enrichment time** | 50,000 lookups at 5/s is **2.8 hours**, and the daily quota is 10,000 | Enrich only what changed (hash each row; skip unchanged), spend quota by score order so the top of the list is always fresh, and spread the rest across days. The cache already makes re-runs free |
-| **Dedupe memory and time** | Grouping is O(n) today, but any fuzzy matching would be O(n²) — 1.25 billion comparisons | Block before comparing: only compare companies sharing a domain, a name prefix or a city, then fuzzy-match inside each block |
+| **Dedupe memory and time** | Grouping is O(n) today, but any fuzzy matching would be O(n²) - 1.25 billion comparisons | Block before comparing: only compare companies sharing a domain, a name prefix or a city, then fuzzy-match inside each block |
 | **SQLite writes** | One row at a time, with a commit per write | Batch into transactions; move to Postgres when more than one process writes |
-| **Everything in memory** | 50,000 records with vendor payloads is ~1 GB | Stream stage by stage, writing each stage to disk — the pipeline is already shaped for it |
+| **Everything in memory** | 50,000 records with vendor payloads is ~1 GB | Stream stage by stage, writing each stage to disk - the pipeline is already shaped for it |
 | **One process, one machine** | A 3-hour serial run has no checkpoint | Split enrichment into a queue with workers sharing one rate-limit budget; the run becomes resumable |
 | **Output usability** | A 50,000-row CSV is not a Monday list | It already is not: the deliverable is 300 rows. The rest belongs in the CRM, not a spreadsheet |
 
@@ -429,11 +434,11 @@ then blocking, then Postgres.
 
 | Part | Approach | Why |
 | --- | --- | --- |
-| Writing this code | **AI-assisted** (Claude), with every decision reviewed and every rule tested | The brief expects AI use. The judgement — which key is strong, what to do with a name-only customer match, what the capacity number implies — is mine, and the tests are where I checked it |
+| Writing this code | **AI-assisted** (Claude), with every decision reviewed and every rule tested | The brief expects AI use. The judgement - which key is strong, what to do with a name-only customer match, what the capacity number implies - is mine, and the tests are where I checked it |
 | Normalising, deduping, excluding, scoring, assigning | **Plain code, no LLM** | Every rule is checkable and must be identical on every run. An LLM would be slower, cost money, vary between runs, and could not show a BDR an auditable reason |
 | Industry mapping | **Plain code**: an explicit map, plus a keyword fallback | 72 labels are known and mapped; the fallback stops a new label next week from silently losing a good company. An LLM here would be unpredictable on the 73rd label |
 | Reading a call transcript (Task 2, step 3) | **LLM** | A transcript is free text and what counts as "their situation" is judgement. Rules cannot do it |
-| Writing the email and one-pager (Task 2, step 6) | **LLM, from verified facts only** | Writing well is judgement too — but it is given the fact list, never the transcript, so it cannot repeat anything internal |
+| Writing the email and one-pager (Task 2, step 6) | **LLM, from verified facts only** | Writing well is judgement too - but it is given the fact list, never the transcript, so it cannot repeat anything internal |
 | Dates, language detection, the internal-information check, every validation, the one-page fit (Task 2) | **Plain code** | Each is checkable and must be identical on every run. A wrong date or a leaked budget is the worst thing this tool could produce, so neither is left to a model |
 | Deciding whether the model's own output is safe | **Plain code, overruling the model** | The model marked three internal facts as customer-facing. Its judgement is an input, not a control |
 | Vendor response shapes | **Verified against the running API**, not assumed | The field names, the `moved` answer, the 429 bodies, the `Retry-After` header and the people pagination shape were all read off the real server before any code depended on them |
