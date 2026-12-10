@@ -222,3 +222,14 @@ def fake_client(fake_vendor, tmp_path):
     """A client that answers from the fake vendor and caches in a temporary database."""
     from gtm.common.store import Store
     return FakeClient(fake_vendor, store=Store(tmp_path / "cache.sqlite"))
+
+def pytest_collection_modifyitems(config, items):
+    """The one-pager PDF needs Playwright; skip those tests instead of failing without it."""
+    import importlib.util
+    import pytest
+    if importlib.util.find_spec("playwright") is None:
+        skip = pytest.mark.skip(reason="playwright is not installed (pip install -r requirements.txt; playwright install chromium)")
+        needs = {"test_it_writes_the_email_the_pdf_and_an_audit_trail", "test_the_onepager_fits_on_one_page"}
+        for item in items:
+            if item.name in needs:
+                item.add_marker(skip)

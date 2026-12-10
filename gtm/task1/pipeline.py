@@ -146,7 +146,8 @@ def run(companies_path, customers_path, competitors_path, out_dir,
 
         summary.write(out_dir / "run_summary.json")
         LOG.info("done: %s accounts, %s contacts, %s API calls (%s cache hits)",
-                 len(assigned), len(contact_rows), client.calls, client.cache_hits)
+                 len(assigned), len([c for c in contact_rows if c["company_id"] in {a["company_id"] for a in assigned}]),
+                 client.calls, client.cache_hits)
         return summary.data
 
     finally:

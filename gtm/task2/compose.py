@@ -138,7 +138,9 @@ def compose(context, client, max_attempts=2):
             reply = client.complete_json(prompt, system=SYSTEM)
         except LLMError as error:
             LOG.warning("compose attempt %s failed: %s", attempts, error)
-            return fallback(context), [], attempts, f"used the template fallback: {error}"
+            if attempts < max_attempts and "usable JSON" in str(error):
+                continue
+            return _trim_to_limit(fallback(context)), [], attempts, f"used the template fallback: {error}"
 
         draft = {"email": reply.get("email") or {}, "onepager": reply.get("onepager") or {}}
         problems = (checks_mod.check_email(draft["email"], context)
@@ -157,6 +159,22 @@ def compose(context, client, max_attempts=2):
     draft = fallback(context)
     return draft, last_problems, attempts, ("the model's draft failed the checks twice; "
                                             "showing the template version for review")
+
+
+def _trim_to_limit(draft):
+    """The template fallback has to respect the same length limit as a model draft."""
+    try:
+        body = draft["email"]["body"]
+    except (KeyError, TypeError):
+        return draft
+    lines = body.split("\n")
+    while len(" ".join(lines).split()) > config.EMAIL_MAX_WORDS:
+        bullets = [i for i, line in enumerate(lines) if line.startswith("- ")]
+        if len(bullets) <= 1:
+            break
+        del lines[bullets[-1]]
+    draft["email"]["body"] = "\n".join(lines)
+    return draft
 
 
 def fallback(context):
