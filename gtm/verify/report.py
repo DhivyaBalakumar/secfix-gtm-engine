@@ -16,7 +16,7 @@ def _read_csv(path):
     path = Path(path)
     if not path.exists():
         return []
-    with path.open(encoding="utf-8", newline="") as handle:
+    with path.open(encoding="utf-8-sig", newline="") as handle:
         return list(csv.DictReader(handle))
 
 

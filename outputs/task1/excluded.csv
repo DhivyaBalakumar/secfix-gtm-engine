@@ -1,4 +1,4 @@
-company_id,name,domain,country,employees_low,employees_high,industry_raw,excluded_reason,excluded_at,crm_notes,source_rows
+﻿company_id,name,domain,country,employees_low,employees_high,industry_raw,excluded_reason,excluded_at,crm_notes,source_rows
 sanugrid.de,Sanugrid AG,sanugrid.de,DE,4,4,Cyber Security,"too small (4, ICP is 10-500)",csv,,0
 kraftnet.de,KraftNet Maschinenbau SE,kraftnet.de,DE,1,10,Einzelhandel,industry not a fit (Einzelhandel),csv,,2
 kesselmind.de,KesselMind UG (haftungsbeschränkt),kesselmind.de,DE,12,12,E-Commerce,industry not a fit (E-Commerce),csv,not interested 2024 | wrong contact,4 1456

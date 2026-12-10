@@ -1,4 +1,4 @@
-company_id,name,domain,country,employees_low,employees_high,industry_raw,review_reason,review_at,crm_notes,source_rows
+﻿company_id,name,domain,country,employees_low,employees_high,industry_raw,review_reason,review_at,crm_notes,source_rows
 autodata.tech,AutoData GmbH,autodata.tech,DE,14,14,FinTech,possible existing customer: name matches AutoData but domains differ (autodata.tech vs autodata.com),csv,not interested 2024,142
 werkwave.at,WerkWave GmbH,werkwave.at,AT,111,111,Software Development,possible existing customer: name matches Werkwave UG (haftungsbeschränkt) but domains differ (werkwave.at vs werkwave.de),csv,already has ISO?,531
 hellsystems.de,HELLSYSTEMS GMBH,hellsystems.de,DE,,,Education,possible existing customer: name matches Hellsystems but domains differ (hellsystems.de vs hellsystemsanalytics.tech),csv,already has ISO?,563

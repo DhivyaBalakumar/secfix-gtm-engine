@@ -25,7 +25,7 @@ def run(mini, client, week=None, companies=None, out=None):
 
 
 def read(path):
-    with Path(path).open(encoding="utf-8", newline="") as handle:
+    with Path(path).open(encoding="utf-8-sig", newline="") as handle:
         return list(csv.DictReader(handle))
 
 

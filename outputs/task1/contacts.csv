@@ -1,4 +1,4 @@
-company_id,company,domain,first_name,last_name,title,email,email_status,linkedin_url,persona,persona_rank,last_verified_days_ago,why
+﻿company_id,company,domain,first_name,last_name,title,email,email_status,linkedin_url,persona,persona_rank,last_verified_days_ago,why
 brandtwerk-software.de,Brandtwerk Software GmbH,brandtwerk-software.de,Michael,Brandt,CEO,michael.brandt@brandtwerk-software.de,verified,https://www.linkedin.com/in/michael-brandt-412,owner,1,12,owner for a small company; email verified
 brandtwerk-software.de,Brandtwerk Software GmbH,brandtwerk-software.de,Jana,Kessler,CTO,jana.kessler@brandtwerk-software.de,verified,https://www.linkedin.com/in/jana-kessler-587,cto,2,9,cto for a small company; email verified
 brandtwerk-software.de,Brandtwerk Software GmbH,brandtwerk-software.de,Tobias,Wendt,Head of IT,tobias.wendt@brandtwerk-software.de,verified,https://www.linkedin.com/in/tobias-wendt-236,head_it,3,15,head_it for a small company; email verified
