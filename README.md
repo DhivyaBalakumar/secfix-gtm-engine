@@ -54,6 +54,17 @@ uvicorn enrichment_api.app:app --port 8000
 
 `.env` is git-ignored; only `.env.example` is committed. Nothing in the repo contains a key.
 
+### What each command needs
+
+| Command | Needs | If something is missing |
+| --- | --- | --- |
+| `python -m gtm task1` | `DATANEST_API_KEY` in `.env`, and the vendor API running on port 8000 | No key: stops at once with a message. API down: lookups fail and are logged in `run.log`, so check it before trusting the list |
+| `python -m gtm task2` | The key for your provider in `.env` (`LLM_PROVIDER=gemini` with `GEMINI_API_KEY`, or the default anthropic with `ANTHROPIC_API_KEY`), `playwright install chromium`, and the vendor API for the logo | No key: stops with a message naming it. No logo: the one-pager shows the company name instead. A failed model call twice: the plain template draft |
+| `python -m gtm app` | The same as Task 2, plus streamlit | No key: the screen still works and shows the template draft |
+| `python -m gtm verify`, `pytest` | Nothing. No network, no key | n/a |
+
+The committed Task 2 output was made with Gemini, so set `LLM_PROVIDER=gemini` to reproduce it. A cold Task 1 run takes several minutes because the vendor allows 5 requests a second. Task 1, Task 2 and the review screen all write into `outputs/` and replace the committed files. Add `--out some_folder` to keep them.
+
 ## How to run each task
 
 | Command | What it does |
@@ -490,7 +501,7 @@ Already measured: a re-run on the same file costs 0 API calls and next week's fi
 
 - **`pytest` fails on `playwright`**: the one-pager PDF needs a browser. Run `pip install -r requirements.txt` and `playwright install chromium`. Without Playwright installed, those two tests are skipped instead of failing.
 - **Task 2 writes the short template email and the log shows a 404 from Gemini**: Google has retired that model name. Pick a current free model in Google AI Studio and set `GEMINI_MODEL=<name>` in `.env`. The default is `gemini-3.5-flash-lite`.
-- **Task 2 uses the template with no error**: no key is set for the chosen provider. Set `LLM_PROVIDER` and the matching key in `.env`. The template is on purpose, and the review file says so.
+- **Task 2 writes the short template email**: the model returned 429 or 503 twice, or failed the checks twice. The template is on purpose, and the review file says why. With no key at all, `python -m gtm task2` stops with a message, and only the review screen falls back to the template.
 - **Gemini free tier returns 429 or 503**: the client retries with backoff, and if it keeps failing the template is used. Wait a minute and run again.
 - **Task 1 hangs on the first enrich call (Windows)**: use `DATANEST_BASE_URL=http://127.0.0.1:8000`, not `localhost`, which can resolve to IPv6 first.
 - **Task 1 reports `rate_limited` or quota errors**: the vendor allows 5 requests a second and 10,000 calls until its server restarts. About 3% of calls fail at random and are retried.
