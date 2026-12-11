@@ -141,7 +141,8 @@ def compose(context, client, max_attempts=2):
             LOG.warning("compose attempt %s failed: %s", attempts, error)
             if attempts < max_attempts and "usable JSON" in str(error):
                 continue
-            return _trim_to_limit(fallback(context)), [], attempts, f"used the template fallback: {error}"
+            fb = _trim_to_limit(fallback(context))
+            return fb, _check_draft(fb, context), attempts, f"used the template fallback: {error}"
 
         draft = {"email": reply.get("email") or {}, "onepager": reply.get("onepager") or {}}
         problems = (checks_mod.check_email(draft["email"], context)
@@ -157,9 +158,15 @@ def compose(context, client, max_attempts=2):
             # Hand the exact failures back. The same sentences a human would read.
             prompt = build_prompt(context) + "\n\n" + checks_mod.retry_instruction(blocking)
 
-    draft = fallback(context)
-    return draft, last_problems, attempts, ("the model's draft failed the checks twice; "
+    draft = _trim_to_limit(fallback(context))
+    return draft, _check_draft(draft, context), attempts, ("the model's draft failed the checks twice; "
                                             "showing the template version for review")
+
+
+def _check_draft(draft, context):
+    """The template draft gets exactly the checks a model draft gets."""
+    return (checks_mod.check_email(draft["email"], context)
+            + checks_mod.check_onepager(draft["onepager"], context))
 
 
 def _trim_to_limit(draft):
@@ -199,7 +206,8 @@ def fallback(context):
     names = [p["first_name"] for p in context["attendees"]]
     greeting = ("Hallo " + ", ".join(names)) if german else ("Hi " + ", hi ".join(names))
     ae_first = context["ae"].get("first_name", "")
-    framework = first("framework", "ISO 27001")
+    framework = first("framework", "")   # never invent one: the check flags it for the AE
+    label = framework or ("Ihr Framework" if german else "your framework")
     deadline_text = context["resolved_dates"].get("deadline", {}).get("short", "")
     next_step = context["resolved_dates"].get("next_step", {}).get("text", "")
 
@@ -218,8 +226,8 @@ def fallback(context):
     body_lines.append("vielen Dank für das Gespräch." if german
                       else "thanks for the conversation.")
     if deadline_text:
-        body_lines.append((f"Sie brauchen {framework} bis {deadline_text}." if german
-                           else f"You need {framework} by {deadline_text}."))
+        body_lines.append((f"Sie brauchen {label} bis {deadline_text}." if german
+                           else f"You need {label} by {deadline_text}."))
     body_lines += ["", ("Was wir mitgenommen haben:" if german else "What we heard:"), bullets]
     if next_step:
         body_lines += ["", (f"**Nächster Schritt:** {next_step}" if german
@@ -238,9 +246,9 @@ def fallback(context):
                  ("Ihre Systeme anbinden, damit Nachweise automatisch gesammelt werden."
                   if german else "Connect your systems so evidence is collected automatically.")},
         {"title": "Mit Vorlagen starten" if german else "Start from templates",
-         "text": (f"{framework}-Richtlinien als Vorlagen, angepasst an Ihr Unternehmen."
+         "text": (f"{label}-Richtlinien als Vorlagen, angepasst an Ihr Unternehmen."
                   if german else
-                  f"{framework} policies as templates, adapted to your company.")},
+                  f"{label} policies as templates, adapted to your company.")},
         {"title": "Experte an Ihrer Seite" if german else "Expert at your side",
          "text": ("Ihr fester Compliance-Experte von Secfix begleitet Sie alle zwei Wochen."
                   if german else
@@ -250,7 +258,7 @@ def fallback(context):
     timeline = [{"when": month, "what": ""} for month in months[:5]] or []
     if timeline:
         timeline[0]["what"] = "Kickoff" if german else "Kickoff and tool connection"
-        timeline[-1]["what"] = (f"{framework} " + ("Assessment" if german else "assessment"))
+        timeline[-1]["what"] = (f"{label} " + ("Assessment" if german else "assessment"))
 
     next_steps = []
     if next_step:
