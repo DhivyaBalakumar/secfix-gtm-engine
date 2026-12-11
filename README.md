@@ -39,6 +39,7 @@ uvicorn enrichment_api.app:app --port 8000
 | `python -m gtm task1 --companies next_week.csv --week 2026-W11` | Next week's file: adds and updates, never re-assigns a worked account |
 | `python -m gtm verify` | Nine assertions against the output files; exit code 0 or 1, so it can sit in CI |
 | `pytest` | Unit, end-to-end and failure-injection tests. No test touches the real API |
+| `.\check.ps1` | Windows PowerShell: one command for git state, secrets scan, CSV encoding, README sections, tests and verify |
 
 Outputs land in `outputs/task1/`:
 
