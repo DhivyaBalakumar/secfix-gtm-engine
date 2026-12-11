@@ -129,7 +129,9 @@ def _show(result):
         st.write("")
         if st.button("Approve", type="primary", disabled=bool(blocking),
                      use_container_width=True,
-                     help="Blocked while a check is failing. Fix the text, or rerun."):
+                     help=("Blocked while a check is failing. Fix the text, or rerun."
+                           if blocking else
+                           "Saves your approved version. Nothing is sent.")):
             _approve(result, subject, body, approver)
             st.success("Approved and saved. Send it from your own inbox when you are ready.")
     if blocking:
