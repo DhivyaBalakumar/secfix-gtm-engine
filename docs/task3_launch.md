@@ -6,7 +6,7 @@ thing to do next. No architecture, no "AI-powered", no training session.
 
 ---
 
-## Slack message (#sales, 446 characters)
+## Slack message (#sales, under 500 characters)
 
 > **Follow-ups in two minutes instead of twenty** :email:
 >
@@ -16,9 +16,9 @@ thing to do next. No architecture, no "AI-powered", no training session.
 >
 > Nothing sends automatically. You read it, edit it, approve it, send it yourself.
 >
-> Try it on your next call: **<link>** · 2 min, no setup. Tell me what's wrong with it.
+> 3-min demo: **<link>** Then try it on your next call. Tell me what's wrong with it.
 
-*446 characters, inside the 500 limit. `<link>` is wherever the app is hosted.*
+*Under the 500 limit with the Loom link in place. The link is the Loom recording.*
 
 ### Why it is written this way
 

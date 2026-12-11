@@ -6,6 +6,28 @@ re-running it next week on a fresh export merges cleanly without duplicates or l
 **Task 2** drafts a follow-up email and a one-page PDF from a call transcript, grounded strictly
 in what was said. **Task 3** is the rollout plan to get the AE team using it.
 
+## In one minute
+
+**The problem.** Three BDRs each need 25 fresh accounts a day, four days a week, from a CSV
+of about 3,000 messy rows. And after every sales call an AE needs a follow-up email and a
+one-pager that never says anything that was not said on the call.
+
+**What you get**
+- **Task 1:** one clean, ranked Monday list: 300 accounts and 622 contacts, each with a
+  plain-words reason. Run it again and nothing changes and no API call is made.
+- **Task 2:** a transcript goes in, an email and a one-page PDF come out. Every fact carries
+  a quote from the call, and anything the AE still owes is marked for them.
+- **Task 3:** a Slack message and a Loom for the AEs, who are not technical.
+
+**Where to look first**
+1. `outputs/task1/accounts.csv` - the list a BDR would open on Monday.
+2. `outputs/task2/` - the Brandtwerk email and one-pager.
+3. `docs/eda.md` - what was wrong with the raw file, and the design choice each problem led to.
+4. *Decisions and trade-offs* below - why it is built this way.
+
+**The approach in one line.** Plain code for everything that can be checked, an LLM only where
+the input is free text, and code that checks the LLM.
+
 ```bash
 python -m gtm task1      # the BDR account and contact lists
 python -m gtm task2      # the follow-up email and one-pager for a call
@@ -196,8 +218,8 @@ stays a deliberate act in the AE's own inbox.
 
 # Task 3: launching it to the AEs
 
-In [`docs/task3_launch.md`](docs/task3_launch.md): the Slack message (446 characters, inside
-the 500 limit) and the 2:40 Loom script, with the reasoning for both.
+In [`docs/task3_launch.md`](docs/task3_launch.md): the Slack message (under 500 characters,
+inside the limit) and the 2:40 Loom script, with the reasoning for both.
 
 The short version: the message opens with the twenty minutes they get back, answers the fear
 they actually have ("it only uses what was actually said"), promises nothing sends
