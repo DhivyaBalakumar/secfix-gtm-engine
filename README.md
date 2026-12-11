@@ -24,6 +24,7 @@ one-pager that never says anything that was not said on the call.
 2. `outputs/task2/` - the Brandtwerk email and one-pager.
 3. `docs/eda.md` - what was wrong with the raw file, and the design choice each problem led to.
 4. *Decisions and trade-offs* below - why it is built this way.
+5. [Handover documentation on Notion](https://app.notion.com/p/Secfix-GTM-Engine-Handover-Documentation-433966c538c7818eacf2d9f170e5123f) - a plain-English guide: how to run everything, what you should see, and why each decision was made.
 
 **The approach in one line.** Plain code for everything that can be checked, an LLM only where
 the input is free text, and code that checks the LLM.
@@ -217,6 +218,8 @@ stays a deliberate act in the AE's own inbox.
 ---
 
 # Task 3: launching it to the AEs
+
+Handover documentation (Notion, plain-English guide with run steps and expected output): https://app.notion.com/p/Secfix-GTM-Engine-Handover-Documentation-433966c538c7818eacf2d9f170e5123f
 
 In [`docs/task3_launch.md`](docs/task3_launch.md): the Slack message (under 500 characters,
 inside the limit) and the 2:40 Loom script, with the reasoning for both.
