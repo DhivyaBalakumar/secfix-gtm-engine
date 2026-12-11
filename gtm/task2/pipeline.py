@@ -84,6 +84,21 @@ def resolve_dates(facts, info, today):
     return resolved, unresolved
 
 
+_OPEN_TOPICS = (
+    ("price", ("price", "preis", "cost", "kosten")),
+    ("reference", ("reference", "referenz")),
+    ("integration", ("integrat",)),
+)
+
+
+def _is_bundle(item):
+    # "Send a follow-up with the price range and a reference" is the follow-up itself, not
+    # an open point: each part is already listed on its own line.
+    text = item.lower()
+    topics = [name for name, words in _OPEN_TOPICS if any(w in text for w in words)]
+    return len(topics) >= 2 and ("follow-up" in text or "follow up" in text)
+
+
 def run(transcript_path, out_dir, company_hint=None, llm=None, vendor_client=None,
         store=None, today=None, state_db=None):
     """-> a result dict with the draft, the checks and the file paths."""
@@ -135,7 +150,7 @@ def run(transcript_path, out_dir, company_hint=None, llm=None, vendor_client=Non
                                         "referenz", "check", "klär", "integration"))]
     for key, phrase in unresolved:
         open_items.append(f"the date for {key.replace('_', ' ')} (\"{phrase[:40]}\")")
-    open_items = list(dict.fromkeys(open_items))[:6]
+    open_items = [item for item in dict.fromkeys(open_items) if not _is_bundle(item)][:6]
 
     deadline_date = resolved.get("deadline", {}).get("date")
     context = {

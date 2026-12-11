@@ -9,11 +9,10 @@
     "how": "matched on name (brandtwerk-software.de)"
   },
   "llm": {
-    "calls": 5,
-    "retries": 2
+    "calls": 3
   },
   "facts": {
-    "usable": 12,
+    "usable": 19,
     "rejected": 4,
     "unverifiable": 0
   },
@@ -28,9 +27,12 @@
     "passed": true,
     "note": ""
   },
+  "enrich": {
+    "quota_remaining": 9999
+  },
   "render": {
     "pdf": true,
-    "logo": false,
+    "logo": true,
     "fits_one_page": true,
     "tightened": 0
   }

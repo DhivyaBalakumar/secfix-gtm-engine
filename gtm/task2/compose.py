@@ -66,7 +66,8 @@ THE ONE-PAGER
 
 RULES
 - Never write a number that is not in the facts or the dates above.
-- Never mention budget, revenue, prices, quotes, or any other vendor.
+- Never mention budget, revenue, amounts of money, quotes, or any other vendor. The one
+  exception: an "[AE to confirm: price range]" marker, when a price item is listed above.
 - Never promise anything that is not in the facts.
 
 Return ONLY this JSON:

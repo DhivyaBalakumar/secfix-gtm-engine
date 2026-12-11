@@ -4,26 +4,26 @@
   "approved": false,
   "draft": {
     "email": {
-      "subject": "Brandtwerk × Secfix: summary and next steps",
-      "body": "Hi Jana, hi Tobias,\n\nthanks for the open conversation today. Your largest customer requires TISAX AL2 by the end of June for a framework contract.\n\nWhat we heard:\n- Your biggest customer requires TISAX AL2 by the end of June.\n- Your current policies from 2021 are mostly in Confluence and partly outdated, and you track risks in Excel.\n- Your tech stack includes Microsoft 365, Azure, Entra ID, Jira, Confluence, and Intune.\n\nNext step: meeting with Michael Brandt, Jana Kessler, and Tobias Wendt on Thu, 12 March 2026, 10:00.\n\nAs promised, I will check with the product team regarding Jira integration and check for an automotive reference customer. [AE to confirm: Jira integration] [AE to confirm: automotive reference customer]\n\nBest,\nLena"
+      "subject": "Brandtwerk Software × Secfix: summary and next steps",
+      "body": "Hi Jana, hi Tobias,\n\nthanks for the open conversation today. Your largest customer requires TISAX AL2 by the end of June for a new framework contract.\n\nWhat we heard:\n- Your biggest customer requires TISAX AL2 by the end of June.\n- Security questionnaires take you nearly two weeks to complete.\n- You have partly outdated policies from 2021 in Confluence and track risks in Excel.\n\n**Next step:** platform demo with CEO Michael Brandt on Thu, 12 March 2026, 10:00, attended by Jana Kessler and Tobias Wendt.\n\nAs promised, I am sending you a summary, timeline, [AE to confirm: Jira connection], [AE to confirm: price range], and [AE to confirm: automotive reference call].\n\nBest,\nLena"
     },
     "onepager": {
       "framework": "TISAX AL2",
       "deadline": "end of June",
-      "situation": "Brandtwerk Software GmbH, Ingolstadt, DE, 85 employees, automotive supplier building software for vehicle diagnostics and test benches. Some policies from 2021 in Confluence, no risk register yet.",
-      "why_now": "Their biggest customer requires TISAX AL2 by the end of June for a framework contract.",
+      "situation": "Brandtwerk Software GmbH, Ingolstadt, DE, 80 employees, automotive supplier. They build software for vehicle diagnostics and test benches, have policies mostly in Confluence from 2021, and track risks in Excel.",
+      "why_now": "Their biggest customer requires TISAX AL2 by the end of June for a new framework contract.",
       "steps": [
         {
           "title": "Connect tools",
-          "text": "Connect Microsoft 365, Azure, Entra ID, and Intune to collect evidence automatically."
+          "text": "Connect Microsoft 365, Azure, Entra ID, Jira, Confluence, and Intune so evidence is collected automatically."
         },
         {
-          "title": "Update policies",
-          "text": "Revise the outdated Confluence policies and set up a proper risk register."
+          "title": "Build compliance foundation",
+          "text": "Update policies and build a risk register to replace the Excel tracking."
         },
         {
           "title": "Secfix compliance expert",
-          "text": "A dedicated Secfix compliance expert guides your team and prepares you for the TISAX assessment."
+          "text": "A dedicated Secfix compliance expert guides your team through the process to prepare you for the assessment."
         }
       ],
       "timeline": [
@@ -33,30 +33,27 @@
         },
         {
           "when": "April",
-          "what": "Policies and risk assessment"
+          "what": "Update policies and setup risk register"
         },
         {
           "when": "May",
-          "what": "Tasks and internal checks in the platform"
+          "what": "Tasks and evidence collection in the platform"
         },
         {
           "when": "June",
-          "what": "Ready for the TISAX AL2 assessment"
+          "what": "TISAX AL2 assessment"
         }
       ],
       "next_steps": [
         {
           "when": "Thu, 12 March 2026, 10:00",
-          "what": "Meeting with Michael Brandt, Jana Kessler, and Tobias Wendt"
-        },
-        {
-          "when": "Lena",
-          "what": "Check regarding Jira integration and automotive reference customer"
+          "what": "Platform demo with CEO Michael Brandt, attended by Jana Kessler and Tobias Wendt"
         }
       ],
       "open_questions": [
-        "[AE to confirm: Jira integration]",
-        "[AE to confirm: automotive reference customer]"
+        "[AE to confirm: Jira connection]",
+        "[AE to confirm: price range]",
+        "[AE to confirm: automotive reference call]"
       ]
     }
   },
@@ -65,109 +62,152 @@
     {
       "id": "f1",
       "kind": "company_profile",
-      "value": "Brandtwerk is based in Ingolstadt and was founded in 2014.",
+      "value": "The company is based in Ingolstadt and was founded in 2014.",
       "quote": "We're based in Ingolstadt, founded 2014."
     },
     {
       "id": "f2",
       "kind": "company_profile",
-      "value": "Brandtwerk builds software for vehicle diagnostics and test benches for automotive suppliers and a large German car manufacturer.",
+      "value": "They build software for vehicle diagnostics and test benches for automotive suppliers and a large German car manufacturer.",
       "quote": "We build software for vehicle diagnostics and test benches, so our customers are automotive suppliers and also one of the large German car manufacturers directly."
     },
     {
       "id": "f3",
       "kind": "company_profile",
-      "value": "Brandtwerk has around 85 employees and plans to reach about 120 by the end of next year.",
+      "value": "They currently have around 85 employees and plan to reach about 120 by the end of next year.",
       "quote": "We're around 85 people now, and the plan is to be at about 120 by the end of next year."
     },
     {
       "id": "f4",
+      "kind": "company_profile",
+      "value": "They raised a Series A last spring.",
+      "quote": "We raised a Series A last spring, so we're growing quite fast."
+    },
+    {
+      "id": "f5",
       "kind": "trigger",
-      "value": "Their biggest customer requires TISAX assessment level 2 by the end of June for a framework contract.",
+      "value": "Their biggest customer requires TISAX assessment level 2 by the end of June for a new framework contract.",
       "quote": "Our biggest customer, the car manufacturer, told us that for the new framework contract we need TISAX, assessment level 2, by the end of June."
     },
     {
-      "id": "f6",
+      "id": "f7",
       "kind": "deadline",
-      "value": "The deadline to be ready is the end of June.",
+      "value": "They must have TISAX by the end of June.",
       "quote": "End of June."
     },
     {
-      "id": "f7",
+      "id": "f8",
+      "kind": "pain",
+      "value": "Security questionnaires from enterprise prospects, including one with around 200 questions, took Tobias almost two weeks to complete.",
+      "quote": "Two enterprise prospects sent us security questionnaires in the last months. One had something like two hundred questions. Tobias spent almost two weeks on it."
+    },
+    {
+      "id": "f9",
       "kind": "current_state",
-      "value": "They have some policies from 2021 stored mostly in Confluence, which are partly outdated.",
+      "value": "They have some policies from 2021 mostly in Confluence that are partly outdated.",
       "quote": "We have some policies from 2021, when a customer asked for them. Mostly in Confluence, partly outdated."
     },
     {
-      "id": "f8",
+      "id": "f10",
       "kind": "current_state",
       "value": "They do not have a risk register and track some things in Excel.",
       "quote": "A risk register, no. We track some things in Excel."
     },
     {
-      "id": "f9",
+      "id": "f11",
       "kind": "tools",
-      "value": "Their tech stack includes Microsoft 365, Azure, Entra ID, Jira, Confluence, Windows laptops managed with Intune, and a few Macs.",
+      "value": "They use Microsoft 365, Azure, Entra ID, Jira, Confluence, and Intune for Windows laptops alongside a few Macs.",
       "quote": "Microsoft 365, Azure for hosting, Entra ID for identities. Jira and Confluence for development. Laptops are mostly Windows, managed with Intune, a few Macs."
     },
     {
-      "id": "f11",
+      "id": "f14",
       "kind": "framework",
-      "value": "TISAX is the framework in scope first, with ISO 27001 likely next year.",
-      "quote": "TISAX first. ISO 27001 probably next year, some of the enterprise prospects asked about it."
-    },
-    {
-      "id": "f12",
-      "kind": "promise",
-      "value": "Lena will check with the product team regarding Jira integration and include it in the follow-up.",
-      "quote": "I'm honestly not one hundred percent sure about Jira right now, I don't want to promise something wrong. I'll check with our product team and put it in the follow-up."
+      "value": "TISAX is the framework in scope first.",
+      "quote": "TISAX first."
     },
     {
       "id": "f15",
-      "kind": "promise",
-      "value": "Lena will check for an automotive reference customer and come back to them.",
-      "quote": "I'll check who could do a short reference call with you and come back to you."
+      "kind": "framework",
+      "value": "ISO 27001 is planned for next year.",
+      "quote": "ISO 27001 probably next year, some of the enterprise prospects asked about it."
     },
     {
       "id": "f16",
+      "kind": "framework",
+      "value": "SOC 2 was mentioned by a US customer but is not a current topic.",
+      "quote": "And one US customer mentioned SOC 2, but that's not a topic for now."
+    },
+    {
+      "id": "f17",
+      "kind": "open_question",
+      "value": "Whether the platform connects to Jira.",
+      "quote": "I'll check with our product team and put it in the follow-up."
+    },
+    {
+      "id": "f18",
+      "kind": "promise",
+      "value": "The seller promised to include a price range in the follow-up.",
+      "quote": "I'll include a price range in the follow-up."
+    },
+    {
+      "id": "f20",
+      "kind": "company_profile",
+      "value": "CEO Michael Brandt signs and needs to review before a decision.",
+      "quote": "Our CEO, Michael Brandt. He signs. He'll want to see it before we decide."
+    },
+    {
+      "id": "f21",
+      "kind": "promise",
+      "value": "The seller promised to check for an automotive reference call and get back to them.",
+      "quote": "I'll check who could do a short reference call with you and come back to you."
+    },
+    {
+      "id": "f22",
       "kind": "next_step",
-      "value": "The next meeting is scheduled for Thursday the 12th at ten o'clock with Michael Brandt, Jana Kessler, and Tobias Wendt.",
-      "quote": "Thursday the 12th, ten o'clock works for me. Tobias?"
+      "value": "A demo meeting with CEO Michael Brandt is scheduled for Thursday the 12th at 10:00, attended by Jana Kessler and Tobias Wendt.",
+      "quote": "Thursday the 12th, ten o'clock works for me."
+    },
+    {
+      "id": "f23",
+      "kind": "promise",
+      "value": "The seller promised to send a follow-up today or tomorrow containing a summary, timeline, Jira answer, price range, and reference.",
+      "quote": "And I'll send you a follow-up today or tomorrow with a short summary, the timeline, the answer on Jira, a price range and the reference."
     }
   ],
   "rejected_facts": [
     {
-      "id": "f5",
+      "id": "f6",
       "kind": "internal",
-      "value": "Failing to get TISAX means the contract cannot be extended, putting about a third of their revenue at stake.",
+      "value": "The contract at stake represents roughly a third of their revenue.",
       "quote": "If we don't have it, they can't extend the contract. That's roughly a third of our revenue.",
       "reason": "marked internal by the extractor"
     },
     {
-      "id": "f10",
+      "id": "f12",
       "kind": "internal",
-      "value": "A consultancy quoted around forty-five thousand euros and six months timeline.",
-      "quote": "Around forty-five thousand euros and they said six months, which is too late for June.",
+      "value": "They received a consultancy quote of around 45,000 euros for a six-month timeline.",
+      "quote": "We got a quote from a consultancy. Around forty-five thousand euros and they said six months, which is too late for June.",
       "reason": "marked internal by the extractor"
     },
     {
       "id": "f13",
       "kind": "internal",
-      "value": "Lena will include a price range in the follow-up email.",
-      "quote": "I'll include a price range in the follow-up.",
+      "value": "They evaluated CertiFlow but felt it was too focused on SOC 2 and the US.",
+      "quote": "And we had a demo with CertiFlow. Nice tool, but it felt very focused on SOC 2 and the US, and we want someone who knows TISAX and can support us in German if needed.",
       "reason": "marked internal by the extractor"
     },
     {
-      "id": "f14",
+      "id": "f19",
       "kind": "internal",
-      "value": "Brandtwerk has approved budget for this year based on the consultancy quote.",
+      "value": "They have budget approved for this year using the consultancy quote as a reference point.",
       "quote": "Just so you know, we have budget approved for this year. The consultancy quote is our reference point.",
       "reason": "marked internal by the extractor"
     }
   ],
   "open_items": [
-    "Lena will check with the product team regarding Jira integration and include it in the follow-up.",
-    "Lena will check for an automotive reference customer and come back to them."
+    "Whether the platform connects to Jira.",
+    "The seller promised to include a price range in the follow-up.",
+    "The seller promised to check for an automotive reference call and get back to them."
   ],
   "dates": {
     "_today": "Wed, 4 March 2026",

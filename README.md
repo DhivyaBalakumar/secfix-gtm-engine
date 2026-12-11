@@ -11,7 +11,7 @@ python -m gtm task1      # the BDR account and contact lists
 python -m gtm task2      # the follow-up email and one-pager for a call
 python -m gtm app        # the AE's review screen in a browser
 python -m gtm verify     # check both tasks' output against the brief's rules
-pytest                   # 145 tests, no network, no API key
+pytest                   # 151 tests, no network, no API key
 ```
 
 ---
@@ -135,7 +135,7 @@ The brief's hardest rule is the one a prompt cannot enforce. Three things do:
 **1. Every fact must carry a quote that exists in the transcript.** The extractor is asked
 for the quote first and the summary second, and `facts.verify` checks each quote appears in
 the transcript word for word. With the scripted stand-in model used while building, it offered a Munich office and a
-failed 2024 audit; neither quote was in the transcript, so both were dropped before anything was written. In the committed live run, all 16 offered facts had real quotes.
+failed 2024 audit; neither quote was in the transcript, so both were dropped before anything was written. In the committed live run, all 23 offered facts had real quotes.
 
 **2. The writer never sees the transcript.** It is given the verified fact list, the company
 record and dates that code resolved - and nothing else. So the budget, the consultancy's
@@ -178,8 +178,9 @@ A phrase the resolver cannot pin down does not become a guess: it becomes
 records every fact used with its quote, every fact rejected with the reason, and the resolved
 dates. The committed Task 2 output was produced with a live model (Gemini, free tier, model gemini-3.5-flash-lite).
 
-- 16 facts offered → **12 used, 4 rejected**: all 4 internal (revenue at stake, the consultancy quote, the budget, a price-range promise)
-- Email: 122 words, addresses Jana and Tobias, signed by Lena, 2 open points marked
+- 23 facts offered → **19 used, 4 rejected**: all 4 internal (revenue at stake, the consultancy quote, the opinion of another vendor, the budget)
+- Email: 115 words, addresses Jana and Tobias, signed by Lena, next step with date and time, 3 open points marked
+- A promised price range is marked `[AE to confirm: price range]` for the AE; only actual amounts stay internal
 - One-pager: one page, Brandtwerk's logo top right, timeline March → June
 - Michael Brandt, the CEO who signs, is **not** a recipient: he was not on the call
 

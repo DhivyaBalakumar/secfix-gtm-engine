@@ -58,6 +58,23 @@ def looks_internal(text):
     return None
 
 
+_PRICE_WORDS = re.compile(
+    r"\b(price|prices|pricing|preis|preise|preisspanne|kosten|cost|costs)\b", re.IGNORECASE)
+_AMOUNT_WORDS = re.compile(
+    r"\b(thousand|tausend|euros?|eur|usd|dollars?)\b|[\u20ac$]", re.IGNORECASE)
+
+
+def _is_price_promise(kind, value, quote):
+    # "I'll include a price range in the follow-up" is something the AE promised and must
+    # keep; the brief wants it marked [AE to confirm: ...]. An actual amount is different
+    # and stays internal: any digit or money word means this is not just a promise.
+    if kind not in ("promise", "open_question"):
+        return False
+    text = f"{value} {quote}"
+    return bool(_PRICE_WORDS.search(text)) and not re.search(r"\d", text) \
+        and not _AMOUNT_WORDS.search(text)
+
+
 def verify(raw_facts, transcript_text):
     """Check what the model claims against the transcript. -> (usable, rejected).
 
@@ -98,8 +115,11 @@ def verify(raw_facts, transcript_text):
             continue
         model_says_public = fact.get("customer_facing", True)
         if not model_says_public:
-            rejected.append({**record, "reason": "extractor marked it not customer-facing"})
-            continue
+            if _is_price_promise(kind, value, quote):
+                LOG.info("kept a price promise the extractor marked internal: %s", value[:70])
+            else:
+                rejected.append({**record, "reason": "extractor marked it not customer-facing"})
+                continue
         hit = looks_internal(value) or looks_internal(quote)
         if hit:
             rejected.append({**record, "reason": f"internal topic in the text ({hit!r})"})

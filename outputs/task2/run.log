@@ -1,7 +1,6 @@
-16:55:20 INFO    transcript: Brandtwerk Software GmbH, en, 2 attendees
-16:55:20 INFO    company: matched on name (brandtwerk-software.de)
-16:55:31 INFO    facts: 12 usable, 4 rejected
-16:55:35 INFO    attempt 1 rejected by 2 blocking check(s): framework_spelling, framework_spelling
-16:55:40 INFO    no logo for Brandtwerk Software GmbH (status 0); the one-pager will show the name instead
-16:55:43 INFO    wrote outputs\task2\brandtwerk_software_onepager.pdf (1 attempt(s), fits one page: True)
-16:55:43 INFO    done: 0 checks blocking, 0 warnings, 5 LLM call(s)
+07:36:53 INFO    transcript: Brandtwerk Software GmbH, en, 2 attendees
+07:36:53 INFO    company: matched on name (brandtwerk-software.de)
+07:36:58 INFO    facts: 19 usable, 4 rejected
+07:37:01 INFO    attempt 1 rejected by 2 blocking check(s): framework_spelling, framework_spelling
+07:37:08 INFO    wrote outputs\task2\brandtwerk_software_onepager.pdf (1 attempt(s), fits one page: True)
+07:37:08 INFO    done: 0 checks blocking, 0 warnings, 3 LLM call(s)

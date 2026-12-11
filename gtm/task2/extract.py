@@ -35,6 +35,11 @@ their budget or what they can afford, their revenue or what share of it is at st
 prices or quotes from anyone, their opinion of other vendors or products, and anything
 the seller said only to a colleague.
 
+One exception: when the seller PROMISES to send or include a price range or pricing
+later (for example "I'll include a price range in the follow-up"), that is a promise, not
+a price. Use kind "promise" and customer_facing true. Only actual amounts and quotes
+stay internal.
+
 What each kind means:
 - company_profile: what the company builds, where it is based, how many people work there
 - current_state: where their compliance or documentation stands today
@@ -44,7 +49,9 @@ What each kind means:
 - pain: what is costing them time or effort today
 - tools: the systems they use, which we would connect
 - next_step: what was agreed as the next meeting, including when, and who should attend
-- promise: something the seller said they would send, check or come back on
+- promise: something the seller said they would send, check or come back on.
+  Give each promise its own fact. Do not add one fact that merely restates the
+  follow-up email itself.
 - open_question: something the seller could not answer on the call
 - internal: anything in the "not customer facing" list above
 
@@ -80,6 +87,22 @@ def extract(transcript_text, language, client):
     if invented:
         note = f"{len(invented)} fact(s) dropped: the quote was not in the transcript"
         LOG.warning("%s", note)
+        # One more try, naming the quotes that did not match. A real fact (such as the dated
+        # next step) is easy to lose to a single badly copied quote.
+        try:
+            again = client.complete_json(prompt + "\n\n" + retry_prompt(invented), system=SYSTEM)
+        except LLMError as error:
+            LOG.warning("fact extraction retry failed: %s", error)
+            again = None
+        raw_again = again.get("facts") if isinstance(again, dict) else None
+        if isinstance(raw_again, list):
+            usable2, rejected2 = facts_mod.verify(raw_again, transcript_text)
+            if len(usable2) >= len(usable):
+                usable, rejected = usable2, rejected2
+                invented = [r for r in rejected
+                            if r.get("reason") == "quote is not in the transcript"]
+                note = (f"{len(invented)} fact(s) dropped: the quote was not in the transcript"
+                        if invented else "a badly quoted fact was fixed on the second try")
     return usable, rejected, note
 
 
