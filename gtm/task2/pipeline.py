@@ -172,6 +172,13 @@ def run(transcript_path, out_dir, company_hint=None, llm=None, vendor_client=Non
 
     # ---- 6 + 7 + 8. write, check, retry, or fall back ----
     draft, problems, attempts, note = compose_mod.compose(context, llm)
+    for fact in facts:
+        if fact.get("unsupported_numbers"):
+            problems.append(checks_mod.problem(
+                checks_mod.WARNING, "fact_number_not_in_quote",
+                f"The fact {fact['value'][:60]!r} contains "
+                f"{', '.join(fact['unsupported_numbers'])}, which is not in its quote. "
+                f"Check it against the call."))
     blocking, warnings, ok = checks_mod.summarise(problems)
     summary.set("compose", attempts=attempts, blocking=len(blocking),
                 warnings=len(warnings), passed=ok, note=note or extract_note)

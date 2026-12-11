@@ -125,12 +125,18 @@ def verify(raw_facts, transcript_text):
             rejected.append({**record, "reason": f"internal topic in the text ({hit!r})"})
             continue
 
+        record["unsupported_numbers"] = _unsupported_numbers(value, quote)
         usable.append(record)
 
     LOG.info("facts: %s usable, %s rejected", len(usable), len(rejected))
     for item in rejected:
         LOG.debug("rejected fact (%s): %s", item.get("reason"), item.get("value", "")[:80])
     return usable, rejected
+
+
+def _unsupported_numbers(value, quote):
+    """Numbers the fact claims that its own quote does not contain."""
+    return sorted(_numbers(value) - _numbers(quote))
 
 
 def by_kind(facts, kind):
