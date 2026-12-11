@@ -16,7 +16,7 @@ thing to do next. No architecture, no "AI-powered", no training session.
 >
 > Nothing sends automatically. You read it, edit it, approve it, send it yourself.
 >
-> 3-min demo: **<link>** Then try it on your next call. Tell me what's wrong with it.
+> 3-min demo: **https://www.loom.com/share/d3f210d4bcc843729c5ae75dabe3f8e5** Then try it on your next call. Tell me what's wrong with it.
 
 *Under the 500 limit with the Loom link in place. The link is the Loom recording.*
 

@@ -219,6 +219,20 @@ stays a deliberate act in the AE's own inbox.
 
 # Task 3: launching it to the AEs
 
+Loom for the AEs (under 3 minutes): https://www.loom.com/share/d3f210d4bcc843729c5ae75dabe3f8e5
+
+Slack message to the AE team (under 500 characters):
+
+> **Follow-ups in two minutes instead of twenty** :email:
+>
+> Paste your call transcript, get a ready-to-send email and a personalised one-pager PDF.
+> It only uses what was actually said - anything you promised to check comes back as
+> `[AE to confirm: …]` instead of a made-up answer.
+>
+> Nothing sends automatically. You read it, edit it, approve it, send it yourself.
+>
+> 3-min demo: **https://www.loom.com/share/d3f210d4bcc843729c5ae75dabe3f8e5** Then try it on your next call. Tell me what's wrong with it.
+
 Handover documentation (Notion, plain-English guide with run steps and expected output): https://app.notion.com/p/Secfix-GTM-Engine-Handover-Documentation-433966c538c7818eacf2d9f170e5123f
 
 In [`docs/task3_launch.md`](docs/task3_launch.md): the Slack message (under 500 characters,
