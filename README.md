@@ -11,7 +11,7 @@ python -m gtm task1      # the BDR account and contact lists
 python -m gtm task2      # the follow-up email and one-pager for a call
 python -m gtm app        # the AE's review screen in a browser
 python -m gtm verify     # check both tasks' output against the brief's rules
-pytest                   # 142 tests, no network, no API key
+pytest                   # 145 tests, no network, no API key
 ```
 
 ---
@@ -207,7 +207,7 @@ budget, because that is what turns a tool they distrust into one they use.
 
 ## What Task 1 actually produced
 
-Measured on the real `companies.csv` (2,978 rows), against the local DataNest API.
+Measured on the real `companies.csv` (2,978 rows), against the local DataNest API. The mess behind these numbers is profiled in [docs/eda.md](docs/eda.md) (run `python scripts/eda.py`).
 
 | Stage | Result |
 | --- | --- |
@@ -416,6 +416,8 @@ The order I would actually do it in: incremental enrichment first (it removes th
 then blocking, then Postgres.
 
 ## What I would build next, and the impact
+
+Already measured: a re-run on the same file costs 0 API calls and next week's file about 455 instead of ~2,200, so a weekly refresh is cheap. The ideas below build on that.
 
 - **Push straight to the CRM instead of exporting CSVs.** Upserting by domain would keep re-runs
   duplicate-free and save the team from manual imports every Monday.
