@@ -18,6 +18,7 @@ from pathlib import Path
 import streamlit as st
 
 from gtm import config
+from gtm.task2 import checks as checks_mod
 from gtm.task2 import pipeline
 
 OUT_DIR = config.ROOT / "outputs" / "task2"
@@ -91,6 +92,13 @@ def _show(result):
         st.caption(f"{words} words - the brief allows {config.EMAIL_MAX_WORDS}."
                    + ("  ⚠️ too long" if words > config.EMAIL_MAX_WORDS else ""))
         st.caption("Anything in square brackets is for you to fill in or delete before sending.")
+        edited_blocking = [p for p in checks_mod.check_email(
+            {"subject": subject, "body": body}, result["context"])
+            if p["level"] == "blocking"]
+        for item in edited_blocking:
+            st.error(f"**{item['code']}** - {item['message']}")
+        if not edited_blocking:
+            st.caption("Your version of the email passes the automated checks.")
 
     with onepager_tab:
         pdf_path = result["paths"].get("onepager_pdf")
@@ -120,6 +128,9 @@ def _show(result):
         st.subheader("Dates")
         st.json(result["review"]["dates"])
 
+    onepager_blocking = [p for p in checks_mod.check_onepager(
+        draft["onepager"], result["context"]) if p["level"] == "blocking"]
+    blocked = bool(onepager_blocking or edited_blocking)
     st.divider()
     left, right = st.columns([3, 1])
     with left:
@@ -127,14 +138,14 @@ def _show(result):
     with right:
         st.write("")
         st.write("")
-        if st.button("Approve", type="primary", disabled=bool(blocking),
+        if st.button("Approve", type="primary", disabled=blocked,
                      use_container_width=True,
                      help=("Blocked while a check is failing. Fix the text, or rerun."
-                           if blocking else
+                           if blocked else
                            "Saves your approved version. Nothing is sent.")):
             _approve(result, subject, body, approver)
             st.success("Approved and saved. Send it from your own inbox when you are ready.")
-    if blocking:
+    if blocked:
         st.caption("Approval is blocked while a check is failing.")
 
 
