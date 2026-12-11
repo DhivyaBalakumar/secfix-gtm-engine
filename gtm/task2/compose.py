@@ -32,7 +32,7 @@ WHO IT IS FROM: {ae_name} ({ae_title}), Secfix.
 WHO IT IS TO: {recipients}.
 COMPANY: {company_line}
 
-VERIFIED FACTS FROM THE CALL — these are all you know:
+VERIFIED FACTS FROM THE CALL - these are all you know:
 {facts}
 
 DATES, already worked out. Use these exact strings, do not compute your own:
@@ -42,7 +42,7 @@ THINGS THE SELLER COULD NOT ANSWER. Each must appear as "[AE to confirm: <short 
 never as an answer:
 {open_items}
 
-HOUSE STYLE — two follow-ups we sent after earlier calls:
+HOUSE STYLE - two follow-ups we sent after earlier calls:
 {examples}
 
 THE EMAIL

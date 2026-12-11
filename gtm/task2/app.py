@@ -71,11 +71,11 @@ def _show(result):
     if blocking:
         st.error(f"{len(blocking)} check(s) failed. Read these before sending.")
         for item in blocking:
-            st.write(f"- **{item['code']}** — {item['message']}")
+            st.write(f"- **{item['code']}** - {item['message']}")
     else:
         st.success("All automated checks passed. Still your call: read it before you send.")
     for item in warnings:
-        st.warning(f"**{item['code']}** — {item['message']}")
+        st.warning(f"**{item['code']}** - {item['message']}")
 
     note = result["summary"].get("compose", {}).get("note")
     if note:
@@ -88,7 +88,7 @@ def _show(result):
         subject = st.text_input("Subject", draft["email"].get("subject", ""))
         body = st.text_area("Body", draft["email"].get("body", ""), height=420)
         words = len(body.split())
-        st.caption(f"{words} words — the brief allows {config.EMAIL_MAX_WORDS}."
+        st.caption(f"{words} words - the brief allows {config.EMAIL_MAX_WORDS}."
                    + ("  ⚠️ too long" if words > config.EMAIL_MAX_WORDS else ""))
         st.caption("Anything in square brackets is for you to fill in or delete before sending.")
 
@@ -99,7 +99,7 @@ def _show(result):
                                file_name=Path(pdf_path).name, mime="application/pdf")
             fits = result["summary"].get("render", {}).get("fits_one_page", True)
             st.caption("Fits on one page." if fits
-                       else "⚠️ Longer than one page — shorten the situation text.")
+                       else "⚠️ Longer than one page - shorten the situation text.")
         else:
             st.warning("The PDF could not be rendered. The email above is still usable.")
         st.json(draft["onepager"])
@@ -108,14 +108,14 @@ def _show(result):
         st.subheader("Facts it used")
         st.caption("Each one is quoted from the transcript. Nothing else reached the writer.")
         for fact in result["review"]["facts"]:
-            with st.expander(f"{fact['kind']} — {fact['value'][:70]}"):
+            with st.expander(f"{fact['kind']} - {fact['value'][:70]}"):
                 st.write(fact["value"])
                 st.caption(f"from the call: “{fact['quote']}”")
 
         st.subheader("Facts it threw away")
         st.caption("Dropped before writing: unverifiable, or not for the customer's eyes.")
         for item in result["review"]["rejected_facts"]:
-            st.write(f"- *{item.get('reason')}* — {item.get('value', '')[:90]}")
+            st.write(f"- *{item.get('reason')}* - {item.get('value', '')[:90]}")
 
         st.subheader("Dates")
         st.json(result["review"]["dates"])
