@@ -189,7 +189,7 @@ A phrase the resolver cannot pin down does not become a guess: it becomes
 | --- | --- |
 | A draft fails a check | One retry with the exact failures handed back |
 | It fails twice | The template draft, built in Python from the same verified facts, flagged for review |
-| No API key, or the API is down | The same template draft. Never an error page |
+| No API key (review screen) or the API is down | The same template draft. Never an error page |
 | The company is not in Task 1's data | It still works, from the transcript alone, and says the one-pager has no company data behind it |
 | Two companies share a name | It refuses to choose and asks for a domain, rather than putting another company's employee count on a PDF |
 | The logo link is dead (real vendor data has those) | The template shows the company name instead |

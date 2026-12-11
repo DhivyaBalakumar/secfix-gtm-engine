@@ -12,3 +12,8 @@ playwright>=1.40
 streamlit>=1.30
 
 # After installing, once:  playwright install chromium
+
+# The local vendor API in starter_kit/ (uvicorn enrichment_api.app:app --port 8000)
+fastapi
+uvicorn
+faker
